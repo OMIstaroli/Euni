@@ -8,7 +8,7 @@ export default async function AdminLayout({ children }: { children: React.ReactN
       <div className="flex items-center gap-3 rounded-lg bg-brand-soft px-4 py-2 text-sm">
         <span className="font-semibold text-brand">Admin</span>
         <Link href="/admin" className="hover:underline">Universities</Link>
-        <span className="ml-auto text-slate-500">Changes show to students immediately.</span>
+        <span className="ml-auto text-slate-700">Changes show to students immediately.</span>
       </div>
       {children}
     </div>

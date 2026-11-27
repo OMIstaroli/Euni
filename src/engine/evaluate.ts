@@ -272,6 +272,7 @@ export function evaluate(root: GroupNode, p: ProfileSnapshot): EvaluationSummary
     root: result,
     metCount: mandatory.filter((c) => c.bucket === "met").length,
     outstandingCount: mandatory.filter((c) => c.bucket === "outstanding").length,
-    ready: mandatory.every((c) => c.bucket === "met"),
+    // No requirements entered means "unknown", never "ready".
+    ready: mandatory.length > 0 && mandatory.every((c) => c.bucket === "met"),
   };
 }

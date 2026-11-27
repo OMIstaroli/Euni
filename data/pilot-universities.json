@@ -1,0 +1,1381 @@
+{
+  "generated": "2026-11-27",
+  "notes": "Bachelor level only. amount null = not found on official pages. Fee categories: eu_eea, non_eu, all. No university publishes an admission rate. Human-readable version: https://claude.ai/artifact/6KUNbmn5yQ9T6g3pe8m1dQ requirements_profile uses the same 10 fields for every university (see doc tab 'University profiles').",
+  "universities": [
+    {
+      "name": "University of Amsterdam",
+      "local_name": "Universiteit van Amsterdam",
+      "country": "NL",
+      "city": "Amsterdam",
+      "website": "https://www.uva.nl",
+      "application_portal": "Studielink",
+      "admission_system": "Numerus fixus programmes: apply via Studielink by 15 January; ranking numbers 15 April. Other programmes: commonly 1 May (confirmed only for UvA Political Science bilingual track).",
+      "tuition": [
+        {
+          "category": "eu_eea",
+          "amount": 2771,
+          "currency": "EUR",
+          "academic_year": "2027-28",
+          "period": "year",
+          "source": {
+            "url": "https://www.uva.nl/en/education/fees-and-funding/tuition-fees/tuition-fees.html",
+            "checked": "2026-11-27",
+            "note": "second UvA page lists 2,694 as 2027-28; verify"
+          }
+        },
+        {
+          "category": "non_eu",
+          "amount": 15730,
+          "currency": "EUR",
+          "academic_year": "2027-28",
+          "period": "year",
+          "note": "Economics & Business; Social & Behavioural 16,670; Humanities/Law 17,600; PPLE 19,200; Science 21,900; Medicine 34,500; AUC 21,160",
+          "source": {
+            "url": "https://www.uva.nl/en/education/fees-and-funding/tuition-fees/tuition-fees.html",
+            "checked": "2026-11-27"
+          }
+        }
+      ],
+      "scholarships": [],
+      "programmes": [
+        {
+          "name": "Political Science (English track)",
+          "teaching_languages": [
+            "en"
+          ],
+          "selection_type": "numerus_fixus",
+          "places": 325,
+          "selection_note": "unweighted lottery",
+          "application_close": "15 January",
+          "source": {
+            "url": "https://www.uva.nl/en/programmes/bachelors/political-science/application-and-admission/selection-procedure/lottery-procedure.html",
+            "checked": "2026-11-27"
+          }
+        },
+        {
+          "name": "Liberal Arts and Sciences (Amsterdam University College)",
+          "teaching_languages": [
+            "en"
+          ],
+          "tuition": [
+            {
+              "category": "eu_eea",
+              "amount": 5780,
+              "currency": "EUR",
+              "academic_year": "2027-28",
+              "period": "year"
+            },
+            {
+              "category": "non_eu",
+              "amount": 21160,
+              "currency": "EUR",
+              "academic_year": "2027-28",
+              "period": "year"
+            }
+          ],
+          "source": {
+            "url": "https://www.uva.nl/en/education/fees-and-funding/tuition-fees/tuition-fees.html",
+            "checked": "2026-11-27"
+          }
+        }
+      ],
+      "admission_rate": null,
+      "gaps": [
+        "scholarships",
+        "general deadlines",
+        "English test scores"
+      ],
+      "requirements_profile": {
+        "route_and_portal": "Studielink, then UvAnetID uploads",
+        "key_dates": "Numerus fixus 15 Jan (Political Science English, Psychology); others 1 May",
+        "qualifications_and_grades": "Per programme; not loaded",
+        "subject_prerequisites": "Psychology: Mathematics (level not loaded)",
+        "tests_and_selection": "Political Science English: lottery; Psychology: selection + ranking number",
+        "language": "Required; scores not loaded",
+        "documents": "Uploaded after Studielink",
+        "essays_references_interview": "Not published",
+        "places": "Political Science English: 325",
+        "application_fee": "Non-refundable fee for international diplomas; amount not loaded",
+        "checked": "2026-11-27"
+      }
+    },
+    {
+      "name": "Leiden University",
+      "local_name": "Universiteit Leiden",
+      "country": "NL",
+      "city": "Leiden / The Hague",
+      "website": "https://www.universiteitleiden.nl",
+      "application_portal": "Studielink",
+      "admission_system": "Numerus fixus programmes: apply via Studielink by 15 January; ranking numbers 15 April. Other programmes: commonly 1 May (confirmed only for UvA Political Science bilingual track). Leiden uses an online matching module.",
+      "tuition": [
+        {
+          "category": "eu_eea",
+          "amount": 2771,
+          "currency": "EUR",
+          "academic_year": "2027-28",
+          "period": "year",
+          "source": {
+            "url": "https://www.universiteitleiden.nl/en/education/admission-and-application/bachelors/tuition-fee",
+            "checked": "2026-11-27"
+          }
+        },
+        {
+          "category": "non_eu",
+          "amount": 14700,
+          "currency": "EUR",
+          "academic_year": "2027-28",
+          "period": "year",
+          "note": "most faculties; Science 19,200; Medicine 31,400; Leiden University College 18,050 + 3,070 institutional fee",
+          "source": {
+            "url": "https://www.universiteitleiden.nl/en/education/admission-and-application/bachelors/tuition-fee",
+            "checked": "2026-11-27"
+          }
+        }
+      ],
+      "scholarships": [],
+      "programmes": [
+        {
+          "name": "International Studies",
+          "teaching_languages": [
+            "en"
+          ],
+          "source": {
+            "url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/international-studies/admission-and-application/tuition-fees",
+            "checked": "2026-11-27"
+          }
+        },
+        {
+          "name": "Liberal Arts and Sciences (Leiden University College The Hague)",
+          "teaching_languages": [
+            "en"
+          ]
+        }
+      ],
+      "admission_rate": null,
+      "gaps": [
+        "scholarships",
+        "deadlines",
+        "English test scores"
+      ],
+      "requirements_profile": {
+        "route_and_portal": "Studielink; uSis for numerus fixus",
+        "key_dates": "Numerus fixus: 15 Jan, transcripts 31 Jan, ranking 15 Apr",
+        "qualifications_and_grades": "VWO-equivalent diploma; colloquium doctum for 21+ (deadline 1 Nov)",
+        "subject_prerequisites": "Science programmes have subject rules",
+        "tests_and_selection": "No entrance test; numerus fixus selection; max 2 fixus applications",
+        "language": "IELTS 6.0 all bands, TOEFL 80 (20 each) / 4.5, Cambridge 169, PTE 61; exemptions for English-medium schooling, IB English, Abitur English",
+        "documents": "Not listed",
+        "essays_references_interview": "Only colloquium doctum: CV + motivation letter",
+        "places": "Not published",
+        "application_fee": "Not published",
+        "checked": "2026-11-27"
+      }
+    },
+    {
+      "name": "Maastricht University",
+      "local_name": "Universiteit Maastricht",
+      "country": "NL",
+      "city": "Maastricht",
+      "website": "https://www.maastrichtuniversity.nl",
+      "application_portal": "Studielink",
+      "admission_system": "Numerus fixus programmes: apply via Studielink by 15 January; ranking numbers 15 April. Other programmes: commonly 1 May (confirmed only for UvA Political Science bilingual track).",
+      "tuition": [
+        {
+          "category": "eu_eea",
+          "amount": 2771,
+          "currency": "EUR",
+          "academic_year": "2027-28",
+          "period": "year",
+          "note": "national statutory rate (not stated on Maastricht pages read)"
+        },
+        {
+          "category": "non_eu",
+          "amount": 13400,
+          "currency": "EUR",
+          "academic_year": "2027-28",
+          "period": "year",
+          "note": "International Business, Economics and Business Economics, European Studies, Psychology 13,400; Computer Science 18,700; University College Maastricht 20,471; Medicine up to 32,000",
+          "source": {
+            "url": "https://www.maastrichtuniversity.nl/file/overzicht-instellingstarieven-bachelors-en-masters-2027-28pdf",
+            "checked": "2026-11-27"
+          }
+        }
+      ],
+      "scholarships": [],
+      "programmes": [
+        {
+          "name": "International Business",
+          "teaching_languages": [
+            "en"
+          ]
+        },
+        {
+          "name": "European Studies",
+          "teaching_languages": [
+            "en"
+          ]
+        },
+        {
+          "name": "Liberal Arts and Sciences (University College Maastricht)",
+          "teaching_languages": [
+            "en"
+          ]
+        }
+      ],
+      "admission_rate": null,
+      "gaps": [
+        "scholarships",
+        "selection/numerus fixus per programme",
+        "deadlines"
+      ],
+      "requirements_profile": {
+        "route_and_portal": "Studielink, then MyApplication",
+        "key_dates": "2026 cycle: non-EU 1 Apr, EU 1 May; early 15 Jan for some",
+        "qualifications_and_grades": "VWO-equivalent diploma",
+        "subject_prerequisites": "Programme-specific (Economics: Maths; online course/exam to clear)",
+        "tests_and_selection": "Entrance exam only if requirements missing; matching questionnaire",
+        "language": "Language result if applicable",
+        "documents": "Photo, passport, transcript/diploma, subject evidence, language result, verification form",
+        "essays_references_interview": "European Studies: matching questionnaire; Economics: 5-question essay",
+        "places": "Not published",
+        "application_fee": "Handling fee for non-EU diplomas; amount not stated",
+        "checked": "2026-11-27"
+      }
+    },
+    {
+      "name": "Erasmus University Rotterdam",
+      "local_name": "Erasmus Universiteit Rotterdam",
+      "country": "NL",
+      "city": "Rotterdam",
+      "website": "https://www.eur.nl",
+      "application_portal": "Studielink",
+      "admission_system": "Numerus fixus programmes: apply via Studielink by 15 January; ranking numbers 15 April. Other programmes: commonly 1 May (confirmed only for UvA Political Science bilingual track).",
+      "tuition": [
+        {
+          "category": "eu_eea",
+          "amount": 2694,
+          "currency": "EUR",
+          "academic_year": "2026-27",
+          "period": "year",
+          "note": "statutory; several faculties charge EU students an institutional 8,300 in some programmes",
+          "source": {
+            "url": "https://www.eur.nl/en/essb/tuition-fee-2026-2027",
+            "checked": "2026-11-27"
+          }
+        },
+        {
+          "category": "non_eu",
+          "amount": 13500,
+          "currency": "EUR",
+          "academic_year": "2026-27",
+          "period": "year",
+          "note": "most faculties; RSM 14,000; EUC 16,300; Erasmus MC 32,200; reported +8.8% for 2027-28",
+          "source": {
+            "url": "https://www.eur.nl/en/essb/tuition-fee-2026-2027",
+            "checked": "2026-11-27"
+          }
+        }
+      ],
+      "scholarships": [
+        {
+          "name": "RSM Entrepreneurial Spirit Scholarship",
+          "provider": "Rotterdam School of Management",
+          "eligibility": "EU/EEA nationals only, merit-based, limited",
+          "coverage": null,
+          "link": "https://www.rsm.nl/nl/education/scholarships/iba-scholarships/",
+          "checked": "2026-11-27"
+        }
+      ],
+      "programmes": [
+        {
+          "name": "International Business Administration",
+          "teaching_languages": [
+            "en"
+          ],
+          "tuition": [
+            {
+              "category": "eu_eea",
+              "amount": 2771,
+              "currency": "EUR",
+              "academic_year": "2027-28",
+              "period": "year"
+            },
+            {
+              "category": "non_eu",
+              "amount": 15200,
+              "currency": "EUR",
+              "academic_year": "2027-28",
+              "period": "year"
+            }
+          ],
+          "source": {
+            "url": "https://www.rsm.nl/nl/education/scholarships/iba-scholarships/",
+            "checked": "2026-11-27"
+          }
+        },
+        {
+          "name": "Liberal Arts and Sciences (Erasmus University College)",
+          "teaching_languages": [
+            "en"
+          ]
+        }
+      ],
+      "admission_rate": null,
+      "gaps": [
+        "deadlines",
+        "English test scores"
+      ],
+      "requirements_profile": {
+        "route_and_portal": "Studielink + RSM online application form",
+        "key_dates": "2027: opens 1 Oct 2026; Studielink 15 Jan; RSM form 31 Jan; ranking 15 Apr; diploma 1 Aug",
+        "qualifications_and_grades": "Romanian Bacalaureat (theoretical) accepted",
+        "subject_prerequisites": "Romania: Maths-CS or Natural Sciences profile, maths grade 9+, else maths exam",
+        "tests_and_selection": "Numerus fixus; rank 75% grades + 25% motivation",
+        "language": "English test required for Romanians; scores not read",
+        "documents": "Signed grade lists, diploma statement; certified diploma by 1 Aug",
+        "essays_references_interview": "Two motivation questions (25% of rank)",
+        "places": "IBA: 650",
+        "application_fee": "Not published",
+        "checked": "2026-11-27"
+      }
+    },
+    {
+      "name": "University of Groningen",
+      "local_name": "Rijksuniversiteit Groningen",
+      "country": "NL",
+      "city": "Groningen",
+      "website": "https://www.rug.nl",
+      "application_portal": "Studielink",
+      "admission_system": "Numerus fixus programmes: apply via Studielink by 15 January; ranking numbers 15 April. Other programmes: commonly 1 May (confirmed only for UvA Political Science bilingual track).",
+      "tuition": [
+        {
+          "category": "eu_eea",
+          "amount": 2771,
+          "currency": "EUR",
+          "academic_year": "2027-28",
+          "period": "year",
+          "source": {
+            "url": "https://rug.nl/education/application-enrolment-tuition-fees/tuition-fee/bachelor?lang=en",
+            "checked": "2026-11-27"
+          }
+        },
+        {
+          "category": "non_eu",
+          "amount": 14400,
+          "currency": "EUR",
+          "academic_year": "2027-28",
+          "period": "year",
+          "note": "most faculties; Science & Engineering 19,800; Medicine & Dentistry 32,000; University College Groningen 17,700",
+          "source": {
+            "url": "https://rug.nl/education/application-enrolment-tuition-fees/tuition-fee/bachelor?lang=en",
+            "checked": "2026-11-27"
+          }
+        }
+      ],
+      "scholarships": [],
+      "programmes": [
+        {
+          "name": "Liberal Arts and Sciences (University College Groningen)",
+          "tuition": [
+            {
+              "category": "eu_eea",
+              "amount": 5494,
+              "currency": "EUR",
+              "academic_year": "2027-28",
+              "period": "year"
+            },
+            {
+              "category": "non_eu",
+              "amount": 17700,
+              "currency": "EUR",
+              "academic_year": "2027-28",
+              "period": "year"
+            }
+          ]
+        }
+      ],
+      "admission_rate": null,
+      "gaps": [
+        "scholarships",
+        "deadlines",
+        "English test scores"
+      ],
+      "requirements_profile": {
+        "route_and_portal": "Studielink, then Progress Portal",
+        "key_dates": "Fixus 15 Jan; Early Bird 28 Feb; regular 1 May; non-EU conditions 1 Jul; EU 20 Aug",
+        "qualifications_and_grades": "VWO-equivalent; Romanian Bacalaureat accepted",
+        "subject_prerequisites": "Romania: Economics needs Maths-CS or Natural Sciences profile",
+        "tests_and_selection": "No entrance test; matching for some",
+        "language": "Economics B2: IELTS 6.0, TOEFL 80, Cambridge 169; Psychology/Arts: IELTS 6.5, Cambridge 180; Romanians exempt if English examined in Bac",
+        "documents": "Certified diploma + transcript after admission",
+        "essays_references_interview": "Not published",
+        "places": "Not published",
+        "application_fee": "EUR 100 for non-Dutch diplomas",
+        "checked": "2026-11-27"
+      }
+    },
+    {
+      "name": "Bocconi University",
+      "local_name": "Università Commerciale Luigi Bocconi",
+      "country": "IT",
+      "city": "Milan",
+      "website": "https://www.unibocconi.it",
+      "application_portal": "Bocconi online application",
+      "admission_system": "55% test score (Bocconi online test, SAT, ACT) + 45% GPA of third-last and second-last school years; nothing else counts. Early session 2-29 Sep 2026; Winter session 25 Nov 2026 - 26 Jan 2027. Up to 4 preferences. Application fee EUR 100.",
+      "places": {
+        "first_year_total": 3000,
+        "note": "approximate"
+      },
+      "tuition": [
+        {
+          "category": "all",
+          "amount": 17700,
+          "currency": "EUR",
+          "academic_year": "2027-28",
+          "period": "year",
+          "note": "same for EU and non-EU; income-based waivers 20%-100%",
+          "source": {
+            "url": "https://www.unibocconi.it/en/fees",
+            "checked": "2026-11-27"
+          }
+        }
+      ],
+      "scholarships": [
+        {
+          "name": "Bocconi4Access to Education / Boost Your Future",
+          "provider": "Bocconi",
+          "eligibility": "merit and family economic situation; EU and non-EU",
+          "coverage": "100%, 80%, 60%, 40% or 20% tuition waiver",
+          "link": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs",
+          "checked": "2026-11-27"
+        }
+      ],
+      "programmes": [],
+      "requirements": {
+        "documents": [
+          "ID or passport",
+          "transcripts of third-last and second-last school years",
+          "test score report"
+        ],
+        "essays": false,
+        "letters": false
+      },
+      "admission_rate": null,
+      "gaps": [
+        "English certificate list"
+      ],
+      "requirements_profile": {
+        "route_and_portal": "apply.unibocconi.it; up to 4 preferences",
+        "key_dates": "Early 2-29 Sep 2026; Winter 25 Nov 2026-26 Jan 2027",
+        "qualifications_and_grades": "Grades of third-last and second-last school years",
+        "subject_prerequisites": "Not published",
+        "tests_and_selection": "55% test (Bocconi/SAT/ACT) + 45% grades",
+        "language": "By enrolment: IELTS 6.5 (6.0), TOEFL 88, CAE/FCE 173, CPE 180, Duolingo 110",
+        "documents": "ID, two years' transcripts, test report",
+        "essays_references_interview": "None considered",
+        "places": "~3,000",
+        "application_fee": "EUR 100",
+        "checked": "2026-11-27"
+      }
+    },
+    {
+      "name": "Politecnico di Milano",
+      "local_name": "Politecnico di Milano",
+      "country": "IT",
+      "city": "Milan",
+      "website": "https://www.polimi.it",
+      "application_portal": "Polimi online services",
+      "admission_system": "TOL entrance test (pass 30/100) or TOLC-I, CEnT-S, SAT. Early round 2026-27: TOL/TOLC-I >=75 or SAT >=620 per section, enrolment 4 May - 11 Jun 2026; standard rankings June-July. 12-13 years of schooling (IB needs 13). English proof for English-taught programmes.",
+      "tuition": [
+        {
+          "category": "eu_eea",
+          "amount": 157.04,
+          "currency": "EUR",
+          "academic_year": "2026-27",
+          "period": "year",
+          "note": "minimum, ISEE up to EUR 22,000; maximum about 3,943",
+          "source": {
+            "url": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/laurea-laurea-magistrale-and-single-cycle-programmes",
+            "checked": "2026-11-27"
+          }
+        }
+      ],
+      "scholarships": [
+        {
+          "name": "Scholarships for international BSc programmes 2026-27",
+          "provider": "Politecnico di Milano",
+          "eligibility": "foreign citizenship and foreign qualification, first enrolment in new English-taught BSc (Cremona, Piacenza)",
+          "coverage": "EUR 5,000 gross incl. tuition waiver; 14 awards",
+          "deadline": "4 June 2026 (closed)",
+          "link": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/Call_for_scholarships_for_international_BSc_programs_a.y._26-27.pdf",
+          "checked": "2026-11-27"
+        }
+      ],
+      "programmes": [
+        {
+          "name": "Engineering Science",
+          "teaching_languages": [
+            "en"
+          ],
+          "note": "pending ministry approval"
+        },
+        {
+          "name": "Industrial Engineering",
+          "teaching_languages": [
+            "en"
+          ],
+          "city": "Piacenza"
+        },
+        {
+          "name": "Process Engineering",
+          "teaching_languages": [
+            "en"
+          ],
+          "city": "Cremona"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/Engineering_BSc_call_for_admission_2026-27__English_.pdf",
+          "checked": "2026-11-27"
+        }
+      ],
+      "admission_rate": null,
+      "gaps": [
+        "non-EU fee rule for bachelors",
+        "places"
+      ],
+      "requirements_profile": {
+        "route_and_portal": "Polimi online services; Universitaly for visa applicants",
+        "key_dates": "2026: early 4 May-11 Jun; rankings 22 Jun-13 Jul",
+        "qualifications_and_grades": "12-13 years of schooling (IB 13)",
+        "subject_prerequisites": "Not published",
+        "tests_and_selection": "TOL (pass 30/100) or TOLC-I, CEnT-S, SAT; early round TOL 75 / SAT 620 each",
+        "language": "English proof for English programmes; TOL English exemption",
+        "documents": "Not published",
+        "essays_references_interview": "None",
+        "places": "Not published",
+        "application_fee": "Not published",
+        "checked": "2026-11-27"
+      }
+    },
+    {
+      "name": "University of Bologna",
+      "local_name": "Alma Mater Studiorum Università di Bologna",
+      "country": "IT",
+      "city": "Bologna",
+      "website": "https://www.unibo.it",
+      "application_portal": "Studenti Online",
+      "admission_system": "Programme-specific. Example International Studies: TOLC-E (min 8/36) + English B2, or SAT (Reading & Writing >=500); application fee EUR 20.",
+      "tuition": [
+        {
+          "category": "eu_eea",
+          "amount": 157.04,
+          "currency": "EUR",
+          "academic_year": "2026-27",
+          "period": "year",
+          "note": "ISEE up to EUR 27,000 pays only 157.04; standard first-cycle maximum EUR 2,040 (some 2,550-2,805)",
+          "source": {
+            "url": "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/tuition-fees-and-exemptions/fees-and-exemptions-amounts-deadlines",
+            "checked": "2026-11-27"
+          }
+        }
+      ],
+      "scholarships": [
+        {
+          "name": "ER.GO regional grants",
+          "provider": "ER.GO (Emilia-Romagna)",
+          "eligibility": "need-based (ISEE)",
+          "coverage": "grants, housing, meals",
+          "link": "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/tuition-fees-and-exemptions/fees-and-exemptions-amounts-deadlines",
+          "checked": "2026-11-27"
+        }
+      ],
+      "programmes": [
+        {
+          "name": "International Studies",
+          "city": "Forlì",
+          "teaching_languages": [
+            "en"
+          ],
+          "selection_type": "entrance_exam",
+          "places": 180,
+          "places_note": "20 reserved for non-EU residents abroad",
+          "source": {
+            "url": "https://corsi.unibo.it/1cycle/InternationalStudies/how-to-enrol",
+            "checked": "2026-11-27"
+          }
+        }
+      ],
+      "admission_rate": null,
+      "gaps": [
+        "other English programmes"
+      ],
+      "requirements_profile": {
+        "route_and_portal": "Programme application online; Universitaly (non-EU); matriculation in person",
+        "key_dates": "International Studies 2026: TOLC-E round to 29 Apr, SAT round to 3 Jul",
+        "qualifications_and_grades": "12+ years of schooling",
+        "subject_prerequisites": "Not published",
+        "tests_and_selection": "International Studies: TOLC-E min 8/36 or SAT R&W 500",
+        "language": "English B2 (certificate from 1 Feb 2023 or English-medium diploma)",
+        "documents": "Diploma + translation, statement of value / CIMEA, home entrance-exam certificate",
+        "essays_references_interview": "None",
+        "places": "International Studies: 180 (20 non-EU abroad)",
+        "application_fee": "EUR 20",
+        "checked": "2026-11-27"
+      }
+    },
+    {
+      "name": "University of Padua",
+      "local_name": "Università degli Studi di Padova",
+      "country": "IT",
+      "city": "Padua",
+      "website": "https://www.unipd.it",
+      "application_portal": "apply.unipd.it",
+      "admission_system": "Online application at apply.unipd.it; minimum 12 years of schooling; first call for 2027-28 ran 15 Sep - 15 Nov 2026.",
+      "tuition": [
+        {
+          "category": "eu_eea",
+          "amount": 0,
+          "currency": "EUR",
+          "academic_year": "2026-27",
+          "period": "year",
+          "note": "0 to about 3,000 by income; no tax up to EUR 30,000 ISEE",
+          "source": {
+            "url": "https://www.unipd.it/en/tuition-fees",
+            "checked": "2026-11-27"
+          }
+        },
+        {
+          "category": "non_eu",
+          "amount": 2790,
+          "currency": "EUR",
+          "academic_year": "2026-27",
+          "period": "year",
+          "note": "non-EU not resident in Italy, flat: 2,790 (humanities) or 2,990 (sciences); poor countries 930/996.66",
+          "source": {
+            "url": "https://www.unipd.it/en/tuition-fees",
+            "checked": "2026-11-27"
+          }
+        }
+      ],
+      "scholarships": [
+        {
+          "name": "Padua International Excellence Scholarship",
+          "provider": "University of Padua",
+          "eligibility": "non-Italian citizen, foreign diploma, not resident in Italy, English-taught programme",
+          "coverage": "EUR 8,000 per year + fee waiver, up to 76 places",
+          "link": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+          "checked": "2026-11-27"
+        },
+        {
+          "name": "Full fee waiver for international students",
+          "provider": "University of Padua",
+          "eligibility": "international students, selected on record, CV and language",
+          "coverage": "tuition except regional tax and stamp; 100 places",
+          "link": "https://www.unipd.it/en/esoneri-totali-studenti-internazionali",
+          "checked": "2026-11-27"
+        }
+      ],
+      "programmes": [
+        {
+          "name": "Psychological Science",
+          "teaching_languages": [
+            "en"
+          ]
+        },
+        {
+          "name": "Information Engineering",
+          "teaching_languages": [
+            "en"
+          ]
+        },
+        {
+          "name": "Economics, Governance and Decision-Making",
+          "teaching_languages": [
+            "en"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.unipd.it/en/how-apply",
+          "checked": "2026-11-27"
+        }
+      ],
+      "admission_rate": null,
+      "gaps": [
+        "tests and English level",
+        "places"
+      ],
+      "requirements_profile": {
+        "route_and_portal": "apply.unipd.it",
+        "key_dates": "2027-28 first call 15 Sep-15 Nov 2026; Psychology (non-EU) 2026: 7 Jan-7 Mar",
+        "qualifications_and_grades": "12+ years of schooling",
+        "subject_prerequisites": "None (test covers maths, biology)",
+        "tests_and_selection": "Psychology: online English test 50 questions, min 10/50; engineering (Italian): TOLC-I",
+        "language": "English B2 by 31 Jul",
+        "documents": "Passport, transcript, diploma, translations, English certificate, CV; legalised diploma or CIMEA at enrolment",
+        "essays_references_interview": "CV; possible interview",
+        "places": "Psychology: 80",
+        "application_fee": "EUR 60 + EUR 205 on acceptance (Psychology)",
+        "checked": "2026-11-27"
+      }
+    },
+    {
+      "name": "Trinity College Dublin",
+      "local_name": "Trinity College Dublin",
+      "country": "IE",
+      "city": "Dublin",
+      "website": "https://www.tcd.ie",
+      "application_portal": "CAO (EU) / Trinity direct (non-EU)",
+      "admission_system": "EU applicants via CAO (points); non-EU apply directly. EU fee status requires 3 of last 5 years residency in EU/EEA/UK/CH (Free Fees Initiative). Application fee EUR 55.",
+      "tuition": [
+        {
+          "category": "eu_eea",
+          "amount": 2350,
+          "currency": "EUR",
+          "academic_year": "2027-28",
+          "period": "year",
+          "note": "student contribution; tuition covered by Free Fees Initiative if eligible; plus levies EUR 212.75 (2026-27)",
+          "source": {
+            "url": "https://www.tcd.ie/courses/undergraduate/fees/",
+            "checked": "2026-11-27",
+            "note": "summary figure; verify"
+          }
+        },
+        {
+          "category": "non_eu",
+          "amount": 23250,
+          "currency": "EUR",
+          "academic_year": "2027-28",
+          "period": "year",
+          "note": "arts/business/law; science/engineering 30,450; range 15,510-62,000",
+          "source": {
+            "url": "https://www.tcd.ie/courses/undergraduate/fees/",
+            "checked": "2026-11-27",
+            "note": "summary figure; verify"
+          }
+        }
+      ],
+      "scholarships": [],
+      "programmes": [],
+      "admission_rate": null,
+      "gaps": [
+        "CAO points",
+        "scholarships"
+      ],
+      "requirements_profile": {
+        "route_and_portal": "EU: CAO; non-EU: direct online",
+        "key_dates": "Born before 15 Jan 2011 for 2027 entry; CAO dates not on page",
+        "qualifications_and_grades": "Matriculation: 6 subjects incl English, Maths, second language; IB 3HL@5 + 3SL@4; A levels 2 at C",
+        "subject_prerequisites": "English, Maths, second language; course extras",
+        "tests_and_selection": "CAO points; non-EU bands; US SAT 1250-1400 / ACT 27-32",
+        "language": "IELTS 6.5 (no band <6), CAE 180, PTE 69, Duolingo 120",
+        "documents": "Not published",
+        "essays_references_interview": "Only US without tests: personal statement + 2 references",
+        "places": "Not published",
+        "application_fee": "EUR 55",
+        "checked": "2026-11-27"
+      }
+    },
+    {
+      "name": "University College Dublin",
+      "local_name": "University College Dublin",
+      "country": "IE",
+      "city": "Dublin",
+      "website": "https://www.ucd.ie",
+      "application_portal": "CAO (EU) / UCD direct (non-EU)",
+      "admission_system": "EU applicants via CAO (points); non-EU apply directly. EU fee status requires 3 of last 5 years residency in EU/EEA/UK/CH (Free Fees Initiative).",
+      "tuition": [
+        {
+          "category": "eu_eea",
+          "amount": null,
+          "currency": "EUR",
+          "academic_year": "2026-27",
+          "period": "year",
+          "note": "fee table in UCD SIS not readable; student centre levy EUR 254",
+          "source": {
+            "url": "https://www.ucd.ie/students/fees/eucoursefees/euundergraduatefees202627",
+            "checked": "2026-11-27"
+          }
+        }
+      ],
+      "scholarships": [],
+      "programmes": [],
+      "admission_rate": null,
+      "gaps": [
+        "all fees",
+        "programmes",
+        "scholarships"
+      ],
+      "requirements_profile": {
+        "route_and_portal": "EU: CAO (opens Nov); non-EU: ucd.ie/apply rolling",
+        "key_dates": "Offer rounds early Jul, early Aug, mid-Aug",
+        "qualifications_and_grades": "Min 2 H5 + 4 O6/H7 (Leaving Cert equivalent)",
+        "subject_prerequisites": "Commerce: English, third language, Maths O2/H6",
+        "tests_and_selection": "CAO points (Commerce 554 in 2026); HPAT for Medicine",
+        "language": "Proof required; scores not read",
+        "documents": "Certified transcripts, translations, English proof",
+        "essays_references_interview": "None for CAO",
+        "places": "Limited non-EU",
+        "application_fee": "Not published",
+        "checked": "2026-11-27"
+      }
+    },
+    {
+      "name": "University of Galway",
+      "local_name": "Ollscoil na Gaillimhe",
+      "country": "IE",
+      "city": "Galway",
+      "website": "https://www.universityofgalway.ie",
+      "application_portal": "CAO (EU) / Galway online portal (non-EU)",
+      "admission_system": "EU applicants via CAO (points); non-EU apply directly. EU fee status requires 3 of last 5 years residency in EU/EEA/UK/CH (Free Fees Initiative). Non-EU: portal opens 1 Oct 2026 for Sept 2027; fee EUR 35; personal statement (~800 words), 2 recommendation letters, IELTS/TOEFL; rolling decisions 4-6 weeks.",
+      "tuition": [
+        {
+          "category": "eu_eea",
+          "amount": 5748,
+          "currency": "EUR",
+          "academic_year": "2027-28",
+          "period": "year",
+          "note": "total incl. student contribution and levy; 5,748-8,218 by course",
+          "source": {
+            "url": "https://www.universityofgalway.ie/student-fees/how-much/undergraduate-fees/",
+            "checked": "2026-11-27"
+          }
+        },
+        {
+          "category": "non_eu",
+          "amount": 20650,
+          "currency": "EUR",
+          "academic_year": "2027-28",
+          "period": "year",
+          "note": "20,650 (History) to 30,250 (Occupational Therapy)",
+          "source": {
+            "url": "https://www.universityofgalway.ie/student-fees/how-much/undergraduate-fees/",
+            "checked": "2026-11-27"
+          }
+        }
+      ],
+      "scholarships": [],
+      "requirements": {
+        "essays": "personal statement (non-EU)",
+        "letters": 2
+      },
+      "programmes": [
+        {
+          "name": "Psychology (GY104)",
+          "tuition": [
+            {
+              "category": "non_eu",
+              "amount": 22650,
+              "currency": "EUR",
+              "academic_year": "2027-28",
+              "period": "year"
+            }
+          ]
+        },
+        {
+          "name": "History (GY105)",
+          "tuition": [
+            {
+              "category": "non_eu",
+              "amount": 20650,
+              "currency": "EUR",
+              "academic_year": "2027-28",
+              "period": "year"
+            }
+          ]
+        },
+        {
+          "name": "Geography and Geosystems (GY134)",
+          "tuition": [
+            {
+              "category": "non_eu",
+              "amount": 28450,
+              "currency": "EUR",
+              "academic_year": "2027-28",
+              "period": "year"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://universityofgalway.ie/global-galway/studyinireland/howtoapply/non-eu-ug",
+          "checked": "2026-11-27"
+        }
+      ],
+      "admission_rate": null,
+      "gaps": [
+        "scholarships"
+      ],
+      "requirements_profile": {
+        "route_and_portal": "EU: CAO; non-EU: online portal",
+        "key_dates": "Portal opened 1 Oct 2026; rolling 4-6 weeks",
+        "qualifications_and_grades": "Transcripts or predicted results; bands in separate PDF",
+        "subject_prerequisites": "Some courses: higher Maths or second language",
+        "tests_and_selection": "US: SAT/ACT usually",
+        "language": "IELTS/TOEFL (scores not read)",
+        "documents": "Transcripts, passport, personal statement, 2 references, English test",
+        "essays_references_interview": "Non-EU: personal statement ~800 words + 2 references",
+        "places": "Not published",
+        "application_fee": "EUR 35 (up to 2 programmes)",
+        "checked": "2026-11-27"
+      }
+    },
+    {
+      "name": "IE University",
+      "local_name": "IE Universidad",
+      "country": "ES",
+      "city": "Madrid / Segovia",
+      "website": "https://www.ie.edu/university",
+      "application_portal": "IE online application",
+      "admission_system": "Own admissions test (or SAT/LNAT), video/written assessment, interview, committee; rolling rounds; admission fee EUR 150; reservation fee EUR 3,000-5,000.",
+      "tuition": [
+        {
+          "category": "all",
+          "amount": 27300,
+          "currency": "EUR",
+          "academic_year": "2027-28",
+          "period": "year",
+          "note": "most bachelors; BBA 29,880; Design/Architecture 28,020; Global BBA 45,120; same for EU and non-EU",
+          "source": {
+            "url": "https://www.ie.edu/university/admission/fees-scholarships/",
+            "checked": "2026-11-27"
+          }
+        }
+      ],
+      "scholarships": [
+        {
+          "name": "IE merit-based aid and loans",
+          "provider": "IE University",
+          "eligibility": null,
+          "coverage": null,
+          "link": "https://www.ie.edu/financial-aid/undergraduate/",
+          "checked": "2026-11-27",
+          "note": "details not read"
+        }
+      ],
+      "programmes": [
+        {
+          "name": "Global Bachelor in Business Administration",
+          "teaching_languages": [
+            "en"
+          ],
+          "tuition": [
+            {
+              "category": "all",
+              "amount": 45120,
+              "currency": "EUR",
+              "academic_year": "2027-28",
+              "period": "year"
+            }
+          ]
+        }
+      ],
+      "admission_rate": null,
+      "gaps": [
+        "round deadlines"
+      ],
+      "requirements_profile": {
+        "route_and_portal": "IE online application or Common App",
+        "key_dates": "2027: Early 18 Sep 2026; R1 6 Nov 2026; R2 15 Jan 2027; R3 5 Mar 2027; rolling from May",
+        "qualifications_and_grades": "Diplomas from 60+ systems; last two years' transcripts + current grades",
+        "subject_prerequisites": "Some programmes require subjects",
+        "tests_and_selection": "IE Admissions Test (+ maths for STEM) or SAT 1300 / ACT 28 / LNAT 22; video/written assessment; interview",
+        "language": "TOEFL 100, IELTS 7.0, Duolingo 130, CAE/CPE",
+        "documents": "Form, transcripts, CV, 1 recommendation, personal expression, English proof; portfolio for design",
+        "essays_references_interview": "Personal expression, CV, 1 reference, interview for selected",
+        "places": "No fixed quota per round",
+        "application_fee": "EUR 150",
+        "checked": "2026-11-27"
+      }
+    },
+    {
+      "name": "Pompeu Fabra University",
+      "local_name": "Universitat Pompeu Fabra",
+      "country": "ES",
+      "city": "Barcelona",
+      "website": "https://www.upf.edu",
+      "application_portal": "Catalan pre-enrolment (accesuniversitat.gencat.cat) - assumption, not checked",
+      "admission_system": "Spanish university access (PAU or credential recognition) - not checked on UPF pages",
+      "tuition": [
+        {
+          "category": "eu_eea",
+          "amount": 1202.32,
+          "currency": "EUR",
+          "academic_year": "2025-26",
+          "period": "year",
+          "note": "most bachelors, approximate first-year",
+          "source": {
+            "url": "https://www.upf.edu/web/graus/preus",
+            "checked": "2026-11-27"
+          }
+        },
+        {
+          "category": "non_eu",
+          "amount": 6800.32,
+          "currency": "EUR",
+          "academic_year": "2025-26",
+          "period": "year",
+          "source": {
+            "url": "https://www.upf.edu/web/graus/preus",
+            "checked": "2026-11-27"
+          }
+        }
+      ],
+      "scholarships": [],
+      "programmes": [],
+      "admission_rate": null,
+      "gaps": [
+        "English programmes",
+        "admission requirements",
+        "2026-27 fees"
+      ],
+      "requirements_profile": {
+        "route_and_portal": "Not confirmed (regional pre-enrolment likely, unchecked)",
+        "key_dates": "Not published",
+        "qualifications_and_grades": "Not published (UNEDasiss likely, assumption)",
+        "subject_prerequisites": "Not published",
+        "tests_and_selection": "Not published",
+        "language": "Not published",
+        "documents": "Not published",
+        "essays_references_interview": "Not published",
+        "places": "Not published",
+        "application_fee": "Not published",
+        "checked": "2026-11-27"
+      }
+    },
+    {
+      "name": "Carlos III University of Madrid",
+      "local_name": "Universidad Carlos III de Madrid",
+      "country": "ES",
+      "city": "Getafe / Leganés / Madrid",
+      "website": "https://www.uc3m.es",
+      "application_portal": "UC3M application",
+      "admission_system": "Spanish university access; cut-off marks per programme (not collected)",
+      "tuition": [
+        {
+          "category": "eu_eea",
+          "amount": 1015.2,
+          "currency": "EUR",
+          "academic_year": "2026-27",
+          "period": "year",
+          "note": "60 credits, most programmes; up to 1,240.80",
+          "source": {
+            "url": "https://uc3m.es/bachelor-degree/admission/application/enrollment/prices",
+            "checked": "2026-11-27"
+          }
+        },
+        {
+          "category": "non_eu",
+          "amount": 6822.6,
+          "currency": "EUR",
+          "academic_year": "2026-27",
+          "period": "year",
+          "note": "60 credits; up to 8,186.40",
+          "source": {
+            "url": "https://uc3m.es/bachelor-degree/admission/application/enrollment/prices/non-eu",
+            "checked": "2026-11-27"
+          }
+        }
+      ],
+      "scholarships": [],
+      "programmes": [
+        {
+          "name": "International Studies",
+          "teaching_languages": [
+            "en"
+          ],
+          "places": 60,
+          "language_requirement": "English B2",
+          "source": {
+            "url": "https://uc3m.es/bachelor-degree/international-studies",
+            "checked": "2026-11-27"
+          }
+        },
+        {
+          "name": "Philosophy, Politics and Economics",
+          "teaching_languages": [
+            "en",
+            "es"
+          ],
+          "places": 60,
+          "places_note": "15 per university across UC3M, UAM, UAB, UPF",
+          "source": {
+            "url": "https://uc3m.es/bachelor-degree/fpe",
+            "checked": "2026-11-27"
+          }
+        }
+      ],
+      "admission_rate": null,
+      "gaps": [
+        "international admission route",
+        "cut-off marks"
+      ],
+      "requirements_profile": {
+        "route_and_portal": "UNEDasiss accreditation, then UC3M pre-enrolment; Early Admission route",
+        "key_dates": "UNED deadlines + July extraordinary call; Early Admission June",
+        "qualifications_and_grades": "Accredited Bachillerato-equivalent; Early Admission: outstanding grades, non-resident",
+        "subject_prerequisites": "UNED PCE subject exams; best two count",
+        "tests_and_selection": "Admission grade /14 = 0.2*GPA+4 + 0.1*PCE + weighted PCE; Early Admission 90% grades/10% merits, 8% of places",
+        "language": "B2 in teaching language (Early Admission); UNED Spanish accreditation for Spanish-taught",
+        "documents": "UNED accreditation document",
+        "essays_references_interview": "Not published",
+        "places": "International Studies: 60",
+        "application_fee": "Not published",
+        "checked": "2026-11-27"
+      }
+    },
+    {
+      "name": "University of Bucharest",
+      "local_name": "Universitatea din București",
+      "country": "RO",
+      "city": "Bucharest",
+      "website": "https://unibuc.ro",
+      "application_portal": "faculty online admission",
+      "admission_system": "Romanian/EU: free state-funded (buget) places or fee-paying places, ranked mostly by Bacalaureat. Non-EU: fees in EUR, Ministry of Education Letter of Acceptance, then study visa. International: application fee EUR 100, English B1, minimum grade 7/10. Summer 2026 session 1-24 July.",
+      "places": {
+        "bachelor_total": 11044,
+        "state_funded": 4828,
+        "year": 2026,
+        "source": {
+          "url": "https://unibuc.ro/universitatea-din-bucuresti-scoate-la-concurs-peste-20-000-de-locuri-la-sesiunea-de-vara-a-admiterii-2026-dintre-care-peste-8-000-la-buget/?lang=en",
+          "checked": "2026-11-27"
+        }
+      },
+      "tuition": [
+        {
+          "category": "non_eu",
+          "amount": null,
+          "currency": "EUR",
+          "academic_year": null,
+          "period": "year",
+          "note": "not published yet ('updated soon')",
+          "source": {
+            "url": "https://international.unibuc.ro/?p=2951",
+            "checked": "2026-11-27"
+          }
+        }
+      ],
+      "scholarships": [],
+      "programmes": [],
+      "admission_rate": null,
+      "gaps": [
+        "fees",
+        "English programmes"
+      ],
+      "requirements_profile": {
+        "route_and_portal": "Faculty platform (e.g. mopas-admission.unibuc.ro)",
+        "key_dates": "2026: July 1-17 (results 30 Jul); Sep 1-8 (results 16 Sep)",
+        "qualifications_and_grades": "Bacalaureat or equivalent; CNRED recognition by 1 Oct; international min 7/10",
+        "subject_prerequisites": "None (Bac exams break ties)",
+        "tests_and_selection": "Political Science: pass/fail essay, then Bac average",
+        "language": "English B1 for international; essay-judged for English programmes",
+        "documents": "Essay, form, Bac diploma, recognition, birth + medical certificates, photos, ID, fee proof",
+        "essays_references_interview": "Political essay; no references/interview",
+        "places": "2026: 11,044 (4,828 state-funded)",
+        "application_fee": "RON 200 (Political Science); EUR 100 international",
+        "checked": "2026-11-27"
+      }
+    },
+    {
+      "name": "Babeș-Bolyai University",
+      "local_name": "Universitatea Babeș-Bolyai",
+      "country": "RO",
+      "city": "Cluj-Napoca",
+      "website": "https://www.ubbcluj.ro",
+      "application_portal": "faculty online admission",
+      "admission_system": "Romanian/EU: free state-funded (buget) places or fee-paying places, ranked mostly by Bacalaureat. Non-EU: fees in EUR, Ministry of Education Letter of Acceptance, then study visa. Non-EU file processing fee EUR 50.",
+      "tuition": [
+        {
+          "category": "eu_eea",
+          "amount": 4000,
+          "currency": "RON",
+          "academic_year": "2026-27",
+          "period": "year",
+          "note": "fee-paying places: 4,000 (History) to 6,400 (Computer Science)",
+          "source": {
+            "url": "https://www.ubbcluj.ro/en/taxe/files/2026-2027/EN%20Regulament%20privind%20taxe%20de%20admitere_scolarizare_finalizare%20a%20studiilor%202026-2027.pdf",
+            "checked": "2026-11-27"
+          }
+        },
+        {
+          "category": "non_eu",
+          "amount": null,
+          "currency": "EUR",
+          "academic_year": null,
+          "period": "year",
+          "note": "monthly rates per field reported from an unverified summary",
+          "source": {
+            "url": "https://www.ubbcluj.ro/en/taxe/files/2026-2027/EN%20Regulament%20privind%20taxe%20de%20admitere_scolarizare_finalizare%20a%20studiilor%202026-2027.pdf",
+            "checked": "2026-11-27"
+          }
+        }
+      ],
+      "scholarships": [],
+      "programmes": [
+        {
+          "name": "Artificial Intelligence",
+          "teaching_languages": [
+            "en"
+          ]
+        },
+        {
+          "name": "Information Engineering",
+          "teaching_languages": [
+            "en",
+            "hu"
+          ]
+        }
+      ],
+      "admission_rate": null,
+      "gaps": [
+        "admission rules",
+        "non-EU fees"
+      ],
+      "requirements_profile": {
+        "route_and_portal": "Online platform per faculty",
+        "key_dates": "2026: July + September sessions (Law: 13-17 Jul, exam 20 Jul)",
+        "qualifications_and_grades": "Bacalaureat or equivalent; EU/EEA/CH/UK like Romanians; min 5",
+        "subject_prerequisites": "Faculty-specific tests",
+        "tests_and_selection": "Formulas by faculty (CS 100% test; Law 50/50; Chemistry 80% Bac/20% test)",
+        "language": "Exam in programme language; certificate for other languages",
+        "documents": "Form, Bac diploma + transcript, birth cert, ID, medical, language cert, receipts",
+        "essays_references_interview": "Pass/fail motivation letter in many faculties; oral tests in some",
+        "places": "State-funded + paid; reserved quotas",
+        "application_fee": "Per faculty (RON 350 Math-CS; RON 400 Law)",
+        "checked": "2026-11-27"
+      }
+    },
+    {
+      "name": "Carol Davila University of Medicine and Pharmacy",
+      "local_name": "Universitatea de Medicină și Farmacie Carol Davila",
+      "country": "RO",
+      "city": "Bucharest",
+      "website": "https://umfcd.ro",
+      "application_portal": "UMFCD online registration",
+      "admission_system": "English programmes: online registration, 15-30 min English interview, ranking by interview + school results; English B2; registration fee RON 2,500; physical file in person; non-EU need Letter of Acceptance.",
+      "places": {
+        "max_capacity": {
+          "Medicine (English)": 300,
+          "Dental Medicine (English)": 72
+        }
+      },
+      "tuition": [],
+      "scholarships": [],
+      "programmes": [
+        {
+          "name": "Medicine (English)",
+          "teaching_languages": [
+            "en"
+          ],
+          "duration_years": 6,
+          "ects": 360
+        },
+        {
+          "name": "Dental Medicine (English)",
+          "teaching_languages": [
+            "en"
+          ],
+          "duration_years": 6,
+          "ects": 360
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://umfcd.ro/en/wp-content/uploads/2026/INTERNATIONAL_STUDENTS/ADMISSION_2026/DOCUMENTS/METHODOLOGY/Methodology_EN_2026-2027%20ENGLISH.pdf",
+          "checked": "2026-11-27"
+        }
+      ],
+      "admission_rate": null,
+      "gaps": [
+        "tuition"
+      ],
+      "requirements_profile": {
+        "route_and_portal": "Online registration + physical file in person",
+        "key_dates": "Two sessions; calendar annex not included",
+        "qualifications_and_grades": "Secondary diploma; school results ranked",
+        "subject_prerequisites": "Not published",
+        "tests_and_selection": "Online English interview 15-30 min + school results",
+        "language": "English B2 (<=2 years) or English-medium school",
+        "documents": "Full file in person; non-EU Letter of Acceptance + visa",
+        "essays_references_interview": "Interview",
+        "places": "Up to 300 Medicine, 72 Dental",
+        "application_fee": "RON 2,500",
+        "checked": "2026-11-27"
+      }
+    },
+    {
+      "name": "Bucharest University of Economic Studies",
+      "local_name": "Academia de Studii Economice din București (ASE)",
+      "country": "RO",
+      "city": "Bucharest",
+      "website": "https://www.ase.ro",
+      "application_portal": "ASE online admission",
+      "admission_system": "Admission average = 70% Bacalaureat + 30% high-school average; motivation essay (pass/fail); English certificate or online test (50/100). Entrance tests only for CSIE and Law. Business faculty 2026: registration 9-16 July, final results 30 July.",
+      "places": {
+        "ase_bachelor_total": 7890,
+        "note": "about half state-funded, 2026",
+        "faculty_of_business_administration": 482
+      },
+      "tuition": [
+        {
+          "category": "eu_eea",
+          "amount": 10000,
+          "currency": "RON",
+          "academic_year": "2026-27",
+          "period": "year",
+          "note": "Faculty of Business Administration, fee-paying place; state places free",
+          "source": {
+            "url": "https://en.fabiz.ase.ro/admission/",
+            "checked": "2026-11-27"
+          }
+        },
+        {
+          "category": "non_eu",
+          "amount": 3500,
+          "currency": "EUR",
+          "academic_year": "2026-27",
+          "period": "year",
+          "note": "Faculty of Business Administration; registration EUR 350",
+          "source": {
+            "url": "https://en.fabiz.ase.ro/admission/",
+            "checked": "2026-11-27"
+          }
+        }
+      ],
+      "requirements": {
+        "essays": "motivation essay 300-500 words",
+        "language_tests": "IELTS 6.0, TOEFL 87 or online test"
+      },
+      "scholarships": [],
+      "programmes": [
+        {
+          "name": "Business Administration in English",
+          "teaching_languages": [
+            "en"
+          ]
+        }
+      ],
+      "admission_rate": null,
+      "gaps": [
+        "other faculties' fees"
+      ],
+      "requirements_profile": {
+        "route_and_portal": "ASE online platform",
+        "key_dates": "Business faculty 2026: 9-16 Jul, results 30 Jul",
+        "qualifications_and_grades": "Bacalaureat; non-EU within 3 years, min 6 (English programmes)",
+        "subject_prerequisites": "Not published",
+        "tests_and_selection": "70% Bac + 30% high-school average; tests only for Cybernetics/Informatics and Law",
+        "language": "IELTS 6.0, TOEFL 87 or ASE test 50/100",
+        "documents": "Online upload; non-EU enrolment set incl. Letter of Acceptance",
+        "essays_references_interview": "Motivation essay 300-500 words, pass/fail",
+        "places": "ASE 7,890; Business faculty 482",
+        "application_fee": "RON 200 + 50/option; non-EU EUR 350 registration",
+        "checked": "2026-11-27"
+      }
+    }
+  ]
+}

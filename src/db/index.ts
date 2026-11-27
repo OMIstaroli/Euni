@@ -6,7 +6,8 @@ const url = process.env.DATABASE_URL ?? "postgres://euni:euni@localhost:5432/eun
 
 // Reuse one connection pool across hot reloads in development.
 const g = globalThis as unknown as { _euniSql?: ReturnType<typeof postgres> };
-const sql = g._euniSql ?? postgres(url, { max: 10 });
+// prepare: false works with connection poolers (Neon's pooled URL, PgBouncer).
+const sql = g._euniSql ?? postgres(url, { max: process.env.VERCEL ? 1 : 10, prepare: false });
 if (process.env.NODE_ENV !== "production") g._euniSql = sql;
 
 export const db = drizzle(sql, { schema });

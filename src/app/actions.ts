@@ -7,7 +7,11 @@ import { z } from "zod";
 import { db, schema } from "@/db";
 import { QUALIFICATION_TYPES } from "@/engine";
 import { toggleConfirmation } from "@/lib/applications";
-import { requireStudent, signInAs, signOut } from "@/lib/session";
+import { ageOn } from "@/engine/grades";
+import { appUrl, devPreview, sendEmail } from "@/lib/email";
+import { deleteFile, saveFile } from "@/lib/storage";
+import { newToken } from "@/lib/tokens";
+import { MIN_AGE, redeemLoginLink, requireStudent, sendLoginLink, signOut } from "@/lib/session";
 
 // ---------- helpers ----------
 
@@ -28,14 +32,63 @@ function done() {
 // ---------- session ----------
 
 export async function signInAction(fd: FormData) {
-  const { email } = form({ email: z.email() }, fd);
-  await signInAs(email);
-  redirect("/profile");
+  const parsed = z.email().safeParse(String(fd.get("email") ?? "").trim());
+  if (!parsed.success) redirect("/login?error=" + encodeURIComponent("Enter a valid email address"));
+  let target: string;
+  try {
+    const { devLink } = await sendLoginLink(parsed.data);
+    target = "/login?sent=1" + (devLink ? "&dev=" + encodeURIComponent(devLink) : "");
+  } catch (e) {
+    target = "/login?error=" + encodeURIComponent(e instanceof Error ? e.message : "Could not send the link");
+  }
+  redirect(target);
+}
+
+export async function verifyAction(fd: FormData) {
+  const ok = await redeemLoginLink(String(fd.get("token") ?? ""));
+  redirect(ok ? "/" : "/login?error=" + encodeURIComponent("That link has expired or was already used. Ask for a new one."));
 }
 
 export async function signOutAction() {
   await signOut();
   redirect("/login");
+}
+
+export async function welcomeAction(fd: FormData) {
+  const me = await requireStudent({ allowNotOnboarded: true });
+  const d = form({ birthDate: z.iso.date(), residenceCountry: z.string().length(2), citizenships: list, terms: checkbox }, fd);
+  const fail = (m: string) => redirect("/welcome?error=" + encodeURIComponent(m));
+  if (!d.terms) fail("Please accept the terms and privacy notice to continue");
+  if (d.citizenships.length === 0) fail("Add at least one citizenship");
+  const today = new Date().toISOString().slice(0, 10);
+  if (ageOn(d.birthDate, today) < MIN_AGE) {
+    // Under the minimum age: store nothing and end the session.
+    await db.delete(schema.students).where(eq(schema.students.id, me.id));
+    await signOut();
+    redirect("/too-young");
+  }
+  await db
+    .update(schema.students)
+    .set({
+      birthDate: d.birthDate,
+      residenceCountry: d.residenceCountry.toUpperCase(),
+      citizenships: d.citizenships.map((c) => c.toUpperCase()),
+      updatedAt: new Date(),
+    })
+    .where(eq(schema.students.id, me.id));
+  await db.insert(schema.consents).values({ studentId: me.id, kind: "terms", grantedBy: "student" });
+  redirect("/profile");
+}
+
+/** GDPR right to erasure: deletes the student and everything they own (cascade), including files. */
+export async function deleteAccountAction(fd: FormData) {
+  const me = await requireStudent({ allowNotOnboarded: true });
+  if (String(fd.get("confirm") ?? "").trim().toUpperCase() !== "DELETE") redirect("/account?error=" + encodeURIComponent('Type DELETE to confirm'));
+  const docs = await db.select({ key: schema.documents.storageKey }).from(schema.documents).where(eq(schema.documents.studentId, me.id));
+  await Promise.all(docs.map((d) => deleteFile(d.key).catch(() => undefined)));
+  await db.delete(schema.students).where(eq(schema.students.id, me.id));
+  await signOut();
+  redirect("/login?deleted=1");
 }
 
 // ---------- 1. personal details ----------
@@ -166,35 +219,50 @@ export async function saveEssay(fd: FormData) {
 
 // ---------- 7. recommendations ----------
 
+/** Run a profile change; on a validation problem, show it on the profile page in plain words. */
+async function onProfile(section: string, fn: () => Promise<string | void>) {
+  let target = `/profile#${section}`;
+  try {
+    const extra = await fn();
+    if (extra) target = `/profile?${extra}#${section}`;
+  } catch (e) {
+    const msg = e instanceof z.ZodError ? e.issues.map((i) => `${i.path.join(".")}: ${i.message}`).join("; ") : e instanceof Error ? e.message : "Something went wrong";
+    target = `/profile?error=${encodeURIComponent(msg)}#${section}`;
+  }
+  done();
+  redirect(target);
+}
+
 export async function addRecommendation(fd: FormData) {
   const me = await requireStudent();
-  const d = form({ recommenderName: z.string().min(1), recommenderEmail: z.email(), role: z.enum(["teacher", "counsellor", "employer", "other"]), subject: opt }, fd);
-  // TODO: email the recommender a link with submitToken. Phase 1 scaffold only records the request.
-  await db.insert(schema.recommendations).values({
-    studentId: me.id, ...d, status: "sent", requestedAt: new Date(), submitToken: crypto.randomUUID(),
+  await onProfile("recommendations", async () => {
+    const d = form({ recommenderName: z.string().min(1), recommenderEmail: z.email(), role: z.enum(["teacher", "counsellor", "employer", "other"]), subject: opt }, fd);
+    const { token, hash } = newToken();
+    await db.insert(schema.recommendations).values({ studentId: me.id, ...d, status: "sent", requestedAt: new Date(), submitToken: hash });
+    const link = appUrl(`/recommend/${token}`);
+    const student = [me.firstName, me.lastName].filter(Boolean).join(" ") || me.email;
+    await sendEmail(
+      d.recommenderEmail,
+      `${student} asked you for a recommendation letter`,
+      `Dear ${d.recommenderName},\n\n${student} is applying to universities in Europe through Euni and has asked you for a letter of recommendation.\n\nYou can upload or write your letter here, no account needed:\n${link}\n\nPlease note: under EU data protection law the student may be able to read your letter.\n\nThank you,\nEuni`,
+    );
+    if (devPreview()) return `devLink=${encodeURIComponent(link)}`;
   });
-  done();
 }
 
-/** DEV-ONLY: simulate the recommender submitting, until the recommender link exists. */
-export async function devMarkRecommendationSubmitted(fd: FormData) {
-  const me = await requireStudent();
-  const id = z.uuid().parse(fd.get("id"));
-  await db
-    .update(schema.recommendations)
-    .set({ status: "submitted", submittedAt: new Date() })
-    .where(and(eq(schema.recommendations.id, id), eq(schema.recommendations.studentId, me.id)));
-  done();
-}
-
-// ---------- documents (metadata only for now) ----------
+// ---------- documents ----------
 
 export async function addDocument(fd: FormData) {
   const me = await requireStudent();
-  const d = form({ type: z.string(), fileName: z.string().min(1), language: opt, certifiedCopy: checkbox, officialTranslation: checkbox }, fd);
-  // TODO: upload the file to EU object storage and keep its key. Scaffold stores metadata only.
-  await db.insert(schema.documents).values({ studentId: me.id, ...d, storageKey: `pending/${crypto.randomUUID()}` });
-  done();
+  await onProfile("documents", async () => {
+    const d = form({ type: z.string(), language: opt, certifiedCopy: checkbox, officialTranslation: checkbox }, fd);
+    const file = fd.get("file");
+    if (!(file instanceof File)) throw new Error("Choose a file to upload");
+    const saved = await saveFile(me.id, file);
+    await db.insert(schema.documents).values({
+      studentId: me.id, ...d, fileName: file.name.slice(0, 200), storageKey: saved.key, contentType: saved.contentType, sizeBytes: saved.size,
+    });
+  });
 }
 
 // ---------- delete any profile item the student owns ----------
@@ -224,6 +292,10 @@ export async function deleteItem(fd: FormData) {
       .where(and(eq(schema.subjectResults.id, id), eq(schema.qualifications.studentId, me.id)));
     if (row) await db.delete(schema.subjectResults).where(eq(schema.subjectResults.id, id));
   } else {
+    if (kind === "document") {
+      const [doc] = await db.select().from(schema.documents).where(and(eq(schema.documents.id, id), eq(schema.documents.studentId, me.id)));
+      if (doc) await deleteFile(doc.storageKey).catch(() => undefined);
+    }
     const t = OWNED[kind];
     await db.delete(t).where(and(eq(t.id, id), eq(t.studentId, me.id)));
   }

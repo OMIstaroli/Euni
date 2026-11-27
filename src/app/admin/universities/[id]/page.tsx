@@ -4,9 +4,11 @@ import { asc, eq, inArray } from "drizzle-orm";
 import { db, schema } from "@/db";
 import { Button, Card, Field } from "@/components/ui";
 import {
-  deleteProgramme, deleteScholarship, deleteUniversity, saveIntake, saveProgramme, saveScholarship, saveUniversity,
+  addFee, deleteFee, deleteProgramme, deleteScholarship, deleteUniversity, saveIntake, saveProgramme, saveScholarship, saveUniversity,
 } from "../../actions";
 import { Checked, COUNTRY_OPTIONS, DeleteButton, Details, ErrorBanner, Grid, SELECTION_OPTIONS, SourceFields } from "../../ui";
+
+const FEE_LABEL: Record<string, string> = { national: "Home country students", eu_eea: "EU / EEA students", non_eu: "Non-EU students", all: "All students" };
 
 type Programme = typeof schema.programmes.$inferSelect;
 type Scholarship = typeof schema.scholarships.$inferSelect;
@@ -25,6 +27,8 @@ function ProgrammeFields({ p }: { p?: Programme }) {
         <select name="selectionType" defaultValue={p?.selectionType ?? ""}><option value="">Unknown</option>{SELECTION_OPTIONS.map(([k, l]) => <option key={k} value={k}>{l}</option>)}</select>
       </Field>
       <Field label="Places (if published)"><input name="places" type="number" defaultValue={p?.places ?? ""} /></Field>
+      <Field label="Campus city (if different)"><input name="city" defaultValue={p?.city ?? ""} /></Field>
+      <Field label="Notes" className="md:col-span-2"><input name="notes" defaultValue={p?.notes ?? ""} /></Field>
       <SourceFields sourceUrl={p?.sourceUrl} verifiedAt={p?.verifiedAt} />
     </Grid>
   );
@@ -37,11 +41,10 @@ function ScholarshipFields({ s }: { s?: Scholarship }) {
       <Field label="Provider">
         <select name="provider" defaultValue={s?.provider ?? "university"}><option value="university">University</option><option value="government">Government</option><option value="foundation">Foundation</option></select>
       </Field>
-      <Field label="Covers">
-        <select name="coverage" defaultValue={s?.coverage ?? "tuition_waiver"}><option value="tuition_waiver">Tuition waiver</option><option value="stipend">Stipend</option><option value="both">Both</option></select>
-      </Field>
+      <Field label="What it covers"><input name="coverage" defaultValue={s?.coverage ?? ""} placeholder="Full tuition waiver, or EUR 5,000 a year" required /></Field>
       <Field label="Amount (as published)"><input name="amount" defaultValue={s?.amount ?? ""} placeholder="Full tuition, or 5,000 EUR per year" /></Field>
-      <Field label="Deadline"><input name="deadline" type="date" defaultValue={s?.deadline ?? ""} /></Field>
+      <Field label="Deadline (date)"><input name="deadline" type="date" defaultValue={s?.deadline ?? ""} /></Field>
+      <Field label="Deadline (in words, if no exact date)"><input name="deadlineNote" defaultValue={s?.deadlineNote ?? ""} /></Field>
       <Field label="Link"><input name="link" type="url" defaultValue={s?.link ?? ""} /></Field>
       <Field label="Who can get it" className="md:col-span-2"><textarea name="conditions" rows={2} defaultValue={s?.conditions ?? ""} placeholder="Non-EU students with excellent grades" /></Field>
       <label className="flex items-center gap-2 pt-6"><input type="checkbox" name="separateApplication" className="w-auto" defaultChecked={s?.separateApplication} /> Needs a separate application</label>
@@ -61,6 +64,7 @@ export default async function AdminUniversity({ params, searchParams }: { params
     ? await db.select().from(schema.intakes).where(inArray(schema.intakes.programmeId, programmes.map((p) => p.id))).orderBy(asc(schema.intakes.startDate))
     : [];
   const scholarships = await db.select().from(schema.scholarships).where(eq(schema.scholarships.universityId, id));
+  const fees = await db.select().from(schema.tuitionFees).where(eq(schema.tuitionFees.universityId, id));
 
   return (
     <>
@@ -84,8 +88,34 @@ export default async function AdminUniversity({ params, searchParams }: { params
             <Field label="Website"><input name="website" type="url" defaultValue={u.website ?? ""} /></Field>
             <Field label="Where students apply"><input name="applicationPortal" defaultValue={u.applicationPortal ?? ""} /></Field>
             <SourceFields sourceUrl={u.sourceUrl} verifiedAt={u.verifiedAt} />
+            <Field label="How admission works (plain words)" className="md:col-span-3"><textarea name="admissionSummary" rows={3} defaultValue={u.admissionSummary ?? ""} /></Field>
           </Grid>
           <div><Button>Save</Button></div>
+        </form>
+      </Card>
+
+      <Card title="Tuition fees (whole university)">
+        <p className="mb-2 text-sm text-slate-600">Used for every programme unless the programme&apos;s intake has its own fee.</p>
+        <ul className="mb-3">
+          {fees.map((f) => (
+            <li key={f.id} className="flex items-center justify-between border-b border-slate-100 py-2 text-sm last:border-0">
+              <span><b>{FEE_LABEL[f.feeCategory] ?? f.feeCategory}</b>: {f.amount} {f.currency} per {f.period}{f.academicYear && ` (${f.academicYear})`}{f.note && ` · ${f.note}`}</span>
+              <DeleteButton action={deleteFee} id={f.id} back={back} />
+            </li>
+          ))}
+        </ul>
+        <form action={addFee} className="flex flex-col gap-3 rounded-lg bg-slate-50 p-3">
+          <input type="hidden" name="universityId" value={u.id} />
+          <input type="hidden" name="back" value={back} />
+          <Grid>
+            <Field label="For"><select name="feeCategory">{Object.entries(FEE_LABEL).map(([k, l]) => <option key={k} value={k}>{l}</option>)}</select></Field>
+            <Field label="Amount (0 if free)"><input name="amount" type="number" step="0.01" required /></Field>
+            <Field label="Per"><select name="period"><option value="year">Year</option><option value="programme">Whole programme</option></select></Field>
+            <Field label="Academic year"><input name="academicYear" placeholder="2027-28" /></Field>
+            <Field label="Note"><input name="note" /></Field>
+            <SourceFields />
+          </Grid>
+          <div><Button variant="ghost">Add fee</Button></div>
         </form>
       </Card>
 
@@ -106,13 +136,13 @@ export default async function AdminUniversity({ params, searchParams }: { params
                 <span className="text-slate-500">Intakes:</span>
                 {intakes.filter((i) => i.programmeId === p.id).map((i) => (
                   <Link key={i.id} href={`/admin/intakes/${i.id}`} className="rounded bg-brand-soft px-2 py-0.5 text-brand hover:underline">
-                    Starts {i.startDate} · fees and requirements
+                    {i.label ?? `Starts ${i.startDate}`} · fees and requirements
                   </Link>
                 ))}
                 <form action={saveIntake} className="flex items-center gap-2">
                   <input type="hidden" name="programmeId" value={p.id} />
                   <input type="hidden" name="back" value={back} />
-                  <input name="startDate" type="date" required className="w-40" aria-label="Start date of new intake" />
+                  <input name="label" required className="w-40" aria-label="Name of new intake" placeholder="Entry 2027-28" />
                   <Button variant="ghost">Add intake</Button>
                 </form>
               </div>

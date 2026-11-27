@@ -33,7 +33,7 @@ export default async function Home() {
             {Object.entries(sections).map(([k, v]) => (
               <li key={k} className="flex items-center justify-between">
                 <Link href={`/profile#${k}`} className="hover:underline">{LABELS[k]}</Link>
-                <span className={`text-xs ${v === "complete" ? "text-green-700" : v === "in_progress" ? "text-amber-700" : "text-slate-400"}`}>
+                <span className={`text-xs ${v === "complete" ? "text-green-700" : v === "in_progress" ? "text-amber-700" : "text-slate-500"}`}>
                   {v.replace("_", " ")}
                 </span>
               </li>

@@ -4,6 +4,7 @@ import { and, eq } from "drizzle-orm";
 import { db, schema } from "@/db";
 import { Button, Card, StatusBadge } from "@/components/ui";
 import type { NodeResult } from "@/engine";
+import { RequirementsProfile } from "@/components/requirements-profile";
 import { evaluateApplication } from "@/lib/applications";
 import { requireStudent } from "@/lib/session";
 import { removeFromList, setSubmissionState, toggleConfirmAction } from "../../actions";
@@ -66,17 +67,28 @@ export default async function ApplicationPage({ params }: { params: Promise<{ id
         <Link href="/my-list" className="text-sm text-brand hover:underline">My list</Link>
         <h1 className="text-2xl font-bold">{row.uni.name}</h1>
         <div className="text-slate-600">{row.programme.name}</div>
-        <div className="text-sm text-slate-500">Deadline {row.intake.applicationCloses ?? "unknown"} · submit on {row.uni.applicationPortal}</div>
+        <div className="text-sm text-slate-600">{row.intake.label ? `${row.intake.label} · ` : ""}Deadline {row.intake.applicationCloses ?? "not entered yet"} · submit on {row.uni.applicationPortal}</div>
       </div>
 
+      {!row.intake.requirementsComplete && (
+        <p role="note" className="rounded-lg border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900">
+          We have only entered some of this programme&apos;s requirements so far. Check the full list on the{" "}
+          {row.uni.website ? <a href={row.uni.website} className="underline">university website</a> : "university website"} before you apply.
+        </p>
+      )}
+      {row.uni.requirementsProfile && (
+        <Card title="What the university asks for">
+          <RequirementsProfile profile={row.uni.requirementsProfile} />
+        </Card>
+      )}
       <div className="grid gap-4 md:grid-cols-3">
         <Card><div className="text-3xl font-bold text-amber-700">{outstanding.length}</div><div className="text-sm">outstanding</div></Card>
         <Card><div className="text-3xl font-bold text-green-700">{met.length}</div><div className="text-sm">met</div></Card>
         <Card>
           <form action={setSubmissionState} className="flex flex-col gap-2">
             <input type="hidden" name="applicationId" value={id} />
-            <label>Where are you with this application?</label>
-            <select name="state" defaultValue={row.app.submissionState}>
+            <label htmlFor="state">Where are you with this application?</label>
+            <select id="state" name="state" defaultValue={row.app.submissionState}>
               <option value="not_started">Not started</option><option value="in_progress">In progress</option>
               <option value="ready">Ready</option><option value="submitted">Submitted on the portal</option><option value="decision">Decision received</option>
             </select>

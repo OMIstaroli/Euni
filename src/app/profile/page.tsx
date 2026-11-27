@@ -8,7 +8,7 @@ import { requireStudent } from "@/lib/session";
 import {
   addActivity, addAdmissionTest, addAward, addDocument, addFamilyMember, addLanguageCert,
   addQualification, addRecommendation, addSchool, addSubjectResult, deleteItem,
-  devMarkRecommendationSubmitted, saveEssay, savePersonal,
+  saveEssay, savePersonal,
 } from "../actions";
 
 function Remove({ kind, id }: { kind: string; id: string }) {
@@ -44,8 +44,9 @@ const SECTIONS = [
   ["activities", "Activities"], ["awards", "Awards"], ["essays", "Essays"], ["recommendations", "Recommendations"], ["documents", "Documents"],
 ] as const;
 
-export default async function ProfilePage() {
+export default async function ProfilePage({ searchParams }: { searchParams: Promise<{ error?: string; devLink?: string }> }) {
   const me = await requireStudent();
+  const { error, devLink } = await searchParams;
   const s = schema;
   const [family, schools, quals, certs, tests, acts, awards, essays, recs, docs] = await Promise.all([
     db.select().from(s.familyMembers).where(eq(s.familyMembers.studentId, me.id)),
@@ -76,6 +77,12 @@ export default async function ProfilePage() {
       <div className="flex flex-col gap-6">
         <h1 className="text-2xl font-bold">My common profile</h1>
         <p className="-mt-4 text-sm text-slate-500">Fill this once. Euni checks it against every university on your list.</p>
+        {error && <p role="alert" className="rounded-lg border border-red-200 bg-red-50 p-3 text-sm text-red-800">Not saved: {error}</p>}
+        {devLink && (
+          <p role="status" className="rounded-lg bg-amber-50 p-3 text-xs text-amber-800">
+            Development only (no email service set up). The recommender&apos;s link: <a href={devLink} className="break-all underline">{devLink}</a>
+          </p>
+        )}
 
         <Card title="1. Personal details" id="personal">
           <form action={savePersonal} className="grid grid-cols-1 gap-3 md:grid-cols-2">
@@ -221,18 +228,13 @@ export default async function ProfilePage() {
         <Card title="7. Letters of recommendation" id="recommendations">
           <p className="mb-2 text-xs text-slate-500">Recommenders will be told that you may read their letter (GDPR right of access).</p>
           <ul>{recs.map((r) => (
-            <li key={r.id} className="flex items-center justify-between border-b border-slate-100 py-2 text-sm">
-              <span><b>{r.recommenderName}</b> · {r.role} · {r.status}</span>
-              <span className="flex gap-1">
-                {r.status !== "submitted" && (
-                  <form action={devMarkRecommendationSubmitted}>
-                    <input type="hidden" name="id" value={r.id} />
-                    <Button variant="ghost">Dev: mark received</Button>
-                  </form>
-                )}
-                <Remove kind="recommendation" id={r.id} />
+            <Row key={r.id} kind="recommendation" id={r.id}>
+              <b>{r.recommenderName}</b> · {r.role} · <span className={r.status === "submitted" ? "text-green-700" : r.status === "declined" ? "text-red-700" : "text-amber-700"}>
+                {r.status === "submitted" ? "letter received" : r.status === "declined" ? "declined" : "waiting for the letter"}
               </span>
-            </li>
+              {r.letterDocumentId && <> · <a href={`/files/${r.letterDocumentId}`} className="text-brand underline">read letter</a></>}
+              {r.letterText && <details className="mt-1"><summary className="cursor-pointer text-brand">Read letter</summary><p className="mt-1 whitespace-pre-wrap text-slate-700">{r.letterText}</p></details>}
+            </Row>
           ))}</ul>
           <AddForm action={addRecommendation} cta="Request letter">
             <Field label="Name"><input name="recommenderName" required /></Field>
@@ -243,13 +245,13 @@ export default async function ProfilePage() {
         </Card>
 
         <Card title="Documents" id="documents">
-          <p className="mb-2 text-xs text-amber-700">Scaffold: records the document details only. File upload to EU storage is the next step.</p>
+          <p className="mb-2 text-xs text-slate-500">PDF, JPG or PNG, up to 4 MB. Files are stored in the EU and only you can open them.</p>
           <ul>{docs.map((d) => (
-            <Row key={d.id} kind="document" id={d.id}><b>{d.fileName}</b> · {d.type}{d.certifiedCopy && " · certified copy"}{d.officialTranslation && " · official translation"}</Row>
+            <Row key={d.id} kind="document" id={d.id}><a href={`/files/${d.id}`} className="font-medium text-brand underline">{d.fileName}</a> · {d.type}{d.certifiedCopy && " · certified copy"}{d.officialTranslation && " · official translation"}</Row>
           ))}</ul>
           <AddForm action={addDocument} cta="Add document">
-            <Field label="Type"><select name="type">{["transcript","diploma","passport","cv","portfolio","certificate","translation"].map((t) => <option key={t}>{t}</option>)}</select></Field>
-            <Field label="File name"><input name="fileName" required /></Field>
+            <Field label="Type"><select name="type">{["transcript","diploma","passport","cv","portfolio","certificate","translation","recommendation"].map((t) => <option key={t}>{t}</option>)}</select></Field>
+            <Field label="File"><input name="file" type="file" required accept=".pdf,.jpg,.jpeg,.png" /></Field>
             <label className="flex items-center gap-2"><input type="checkbox" name="certifiedCopy" className="w-auto" /> Certified copy</label>
             <label className="flex items-center gap-2"><input type="checkbox" name="officialTranslation" className="w-auto" /> Official translation</label>
           </AddForm>

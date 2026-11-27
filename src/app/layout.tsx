@@ -15,8 +15,9 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   return (
     <html lang="en">
       <body>
+        <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-2 focus:z-50 focus:rounded focus:bg-white focus:px-3 focus:py-2">Skip to content</a>
         <header className="sticky top-0 z-10 border-b border-slate-200 bg-white/90 backdrop-blur">
-          <nav className="mx-auto flex max-w-5xl items-center gap-1 px-4 py-2">
+          <nav aria-label="Main" className="mx-auto flex max-w-5xl items-center gap-1 px-4 py-2">
             <Link href="/" className="mr-4 text-xl font-bold text-brand">Euni</Link>
             {student && (
               <>
@@ -24,6 +25,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
                 <NavLink href="/universities">Universities</NavLink>
                 <NavLink href="/my-list">My list</NavLink>
                 {isAdmin(student.email) && <NavLink href="/admin">Admin</NavLink>}
+                <NavLink href="/account">Account</NavLink>
                 <form action={signOutAction} className="ml-auto">
                   <button className="text-sm text-slate-500 hover:text-slate-800">Sign out ({student.email})</button>
                 </form>
@@ -31,7 +33,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
             )}
           </nav>
         </header>
-        <main className="mx-auto max-w-5xl px-4 py-8">{children}</main>
+        <main id="main" className="mx-auto max-w-5xl px-4 py-8">{children}</main>
       </body>
     </html>
   );

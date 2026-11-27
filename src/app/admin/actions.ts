@@ -63,6 +63,7 @@ export async function saveUniversity(fd: FormData) {
       city: req(fd, "city", "City"),
       website: s(fd, "website"),
       applicationPortal: s(fd, "applicationPortal"),
+      admissionSummary: s(fd, "admissionSummary"),
       ...sourced(fd),
     };
     if (id) {
@@ -94,6 +95,8 @@ export async function saveProgramme(fd: FormData) {
       ects: n(fd, "ects"),
       selectionType: s(fd, "selectionType"),
       places: n(fd, "places"),
+      city: s(fd, "city"),
+      notes: s(fd, "notes"),
       ...sourced(fd),
     };
     if (id) await db.update(schema.programmes).set(values).where(eq(schema.programmes.id, id));
@@ -113,13 +116,16 @@ export async function saveIntake(fd: FormData) {
   await run(fd, async () => {
     const id = s(fd, "id");
     const values = {
-      startDate: req(fd, "startDate", "Start date"),
+      label: s(fd, "label"),
+      startDate: s(fd, "startDate"),
       applicationOpens: s(fd, "applicationOpens"),
       applicationCloses: s(fd, "applicationCloses"),
       applicationRoute: s(fd, "applicationRoute"),
       applicationFee: n(fd, "applicationFee"),
+      requirementsComplete: fd.get("requirementsComplete") === "on",
       ...sourced(fd),
     };
+    if (!values.label && !values.startDate) throw new Error("Give the intake a name (e.g. Entry 2027-28) or a start date");
     if (id) {
       await db.update(schema.intakes).set(values).where(eq(schema.intakes.id, id));
     } else {
@@ -140,8 +146,14 @@ export async function addFee(fd: FormData) {
   await run(fd, async () => {
     const amount = n(fd, "amount");
     if (amount === null) throw new Error("Amount is required (0 for free)");
+    const intakeId = s(fd, "intakeId");
+    const universityId = s(fd, "universityId");
+    if (!intakeId && !universityId) throw new Error("Fee needs an intake or a university");
     await db.insert(schema.tuitionFees).values({
-      intakeId: req(fd, "intakeId", "Intake"),
+      intakeId,
+      universityId: intakeId ? null : universityId,
+      academicYear: s(fd, "academicYear"),
+      note: s(fd, "note"),
       feeCategory: req(fd, "feeCategory", "Fee category"),
       amount,
       currency: s(fd, "currency") ?? "EUR",
@@ -168,6 +180,7 @@ export async function saveScholarship(fd: FormData) {
       coverage: s(fd, "coverage") ?? "tuition_waiver",
       amount: s(fd, "amount"),
       deadline: s(fd, "deadline"),
+      deadlineNote: s(fd, "deadlineNote"),
       separateApplication: fd.get("separateApplication") === "on",
       conditions: s(fd, "conditions"),
       link: s(fd, "link"),

@@ -18,10 +18,11 @@ export function Card({ title, children, id, aside }: { title?: string; children:
 
 export function Field({ label, children, className = "" }: { label: string; children: ReactNode; className?: string }) {
   return (
-    <div className={`flex flex-col gap-1 ${className}`}>
-      <label>{label}</label>
+    // Wrapping the control in its <label> ties the two together for screen readers.
+    <label className={`flex flex-col gap-1 ${className}`}>
+      <span>{label}</span>
       {children}
-    </div>
+    </label>
   );
 }
 

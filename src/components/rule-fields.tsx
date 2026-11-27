@@ -26,11 +26,11 @@ const DOCS = ["transcript", "diploma", "passport", "cv", "portfolio", "certifica
 
 function F({ label, hint, children }: { label: string; hint?: string; children: React.ReactNode }) {
   return (
-    <div className="flex flex-col gap-1">
-      <label>{label}</label>
+    <label className="flex flex-col gap-1">
+      <span>{label}</span>
       {children}
-      {hint && <span className="text-xs text-slate-500">{hint}</span>}
-    </div>
+      {hint && <span className="text-xs font-normal text-slate-600">{hint}</span>}
+    </label>
   );
 }
 function Check({ name, label, on }: { name: string; label: string; on?: boolean }) {
@@ -58,12 +58,14 @@ export function RuleFields({ initial }: { initial?: Rule }) {
       <div className="grid gap-3 md:grid-cols-2">
         {type === "qualification" && (
           <div className="md:col-span-2">
-            <label>Accepted qualifications</label>
+            <fieldset>
+            <legend className="text-sm font-medium text-slate-700">Accepted qualifications</legend>
             <div className="mt-1 grid grid-cols-2 gap-1">
               {QUALS.map(([k, l]) => (
                 <Check key={k} name={`q_${k}`} label={l} on={(r?.acceptedTypes as string[] | undefined)?.includes(k)} />
               ))}
             </div>
+            </fieldset>
           </div>
         )}
         {type === "min_overall" && (

@@ -122,7 +122,7 @@ function Tree({ rows, parentId, ctx }: { rows: Req[]; parentId: string | null; c
   );
 }
 
-const FEE_LABEL: Record<string, string> = { national: "Home country students", eu_eea: "EU / EEA students", non_eu: "Non-EU students" };
+const FEE_LABEL: Record<string, string> = { national: "Home country students", eu_eea: "EU / EEA students", non_eu: "Non-EU students", all: "All students" };
 
 export default async function AdminIntake({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ error?: string }> }) {
   const { id } = await params;
@@ -148,7 +148,7 @@ export default async function AdminIntake({ params, searchParams }: { params: Pr
       <div>
         <Link href={`/admin/universities/${uni.id}`} className="text-sm text-brand hover:underline">{uni.name}</Link>
         <h1 className="text-2xl font-bold">{programme.name}</h1>
-        <div className="text-slate-600">Intake starting {intake.startDate}</div>
+        <div className="text-slate-600">{intake.label ?? `Intake starting ${intake.startDate}`}</div>
       </div>
       <ErrorBanner error={error} />
 
@@ -157,22 +157,25 @@ export default async function AdminIntake({ params, searchParams }: { params: Pr
           <input type="hidden" name="id" value={intake.id} />
           <input type="hidden" name="back" value={back} />
           <Grid>
-            <Field label="Programme starts"><input name="startDate" type="date" defaultValue={intake.startDate} required /></Field>
+            <Field label="Intake name"><input name="label" defaultValue={intake.label ?? ""} placeholder="Entry 2027-28" /></Field>
+            <Field label="Programme starts"><input name="startDate" type="date" defaultValue={intake.startDate ?? ""} /></Field>
             <Field label="Applications open"><input name="applicationOpens" type="date" defaultValue={intake.applicationOpens ?? ""} /></Field>
             <Field label="Applications close"><input name="applicationCloses" type="date" defaultValue={intake.applicationCloses ?? ""} /></Field>
             <Field label="How to apply"><input name="applicationRoute" defaultValue={intake.applicationRoute ?? ""} placeholder="Studielink, then university portal" /></Field>
             <Field label="Application fee (EUR)"><input name="applicationFee" type="number" defaultValue={intake.applicationFee ?? ""} /></Field>
             <SourceFields sourceUrl={intake.sourceUrl} verifiedAt={intake.verifiedAt} />
+            <label className="flex items-center gap-2 pt-6 md:col-span-2"><input type="checkbox" name="requirementsComplete" className="w-auto" defaultChecked={intake.requirementsComplete} /> All requirements are entered (removes the &quot;partly entered&quot; warning for students)</label>
           </Grid>
           <div><Button>Save</Button></div>
         </form>
       </Card>
 
-      <Card title="Tuition fees">
+      <Card title="Tuition fees for this programme">
+        <p className="mb-2 text-sm text-slate-600">Only if it differs from the university-wide fee set on the university page.</p>
         <ul className="mb-3">
           {fees.map((f) => (
             <li key={f.id} className="flex items-center justify-between border-b border-slate-100 py-2 text-sm last:border-0">
-              <span><b>{FEE_LABEL[f.feeCategory] ?? f.feeCategory}</b>: {f.amount} {f.currency} per {f.period}{f.sourceUrl && <> · <a href={f.sourceUrl} className="text-brand underline">source</a></>}</span>
+              <span><b>{FEE_LABEL[f.feeCategory] ?? f.feeCategory}</b>: {f.amount} {f.currency} per {f.period}{f.academicYear && ` (${f.academicYear})`}{f.note && ` · ${f.note}`}{f.sourceUrl && <> · <a href={f.sourceUrl} className="text-brand underline">source</a></>}</span>
               <DeleteButton action={deleteFee} id={f.id} back={back} />
             </li>
           ))}
@@ -184,8 +187,10 @@ export default async function AdminIntake({ params, searchParams }: { params: Pr
             <Field label="For">
               <select name="feeCategory">{Object.entries(FEE_LABEL).map(([k, l]) => <option key={k} value={k}>{l}</option>)}</select>
             </Field>
-            <Field label="Amount (0 if free)"><input name="amount" type="number" required /></Field>
+            <Field label="Amount (0 if free)"><input name="amount" type="number" step="0.01" required /></Field>
             <Field label="Per"><select name="period"><option value="year">Year</option><option value="programme">Whole programme</option></select></Field>
+            <Field label="Academic year"><input name="academicYear" placeholder="2027-28" /></Field>
+            <Field label="Note"><input name="note" /></Field>
             <SourceFields />
           </Grid>
           <div><Button variant="ghost">Add fee</Button></div>

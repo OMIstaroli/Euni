@@ -57,6 +57,23 @@ export const students = pgTable("students", {
   updatedAt: updatedAt(),
 });
 
+// Sign-in: one-time links sent by email, and server-side sessions.
+// Only SHA-256 hashes of tokens are stored, never the tokens themselves.
+export const loginTokens = pgTable("login_tokens", {
+  tokenHash: text("token_hash").primaryKey(),
+  email: text("email").notNull(),
+  createdAt: createdAt(),
+  expiresAt: timestamp("expires_at", { withTimezone: true }).notNull(),
+  usedAt: timestamp("used_at", { withTimezone: true }),
+});
+
+export const sessions = pgTable("sessions", {
+  tokenHash: text("token_hash").primaryKey(),
+  studentId: uuid("student_id").notNull().references(() => students.id, { onDelete: "cascade" }),
+  createdAt: createdAt(),
+  expiresAt: timestamp("expires_at", { withTimezone: true }).notNull(),
+});
+
 export const consents = pgTable("consents", {
   id: id(),
   studentId: uuid("student_id").notNull().references(() => students.id, { onDelete: "cascade" }),
@@ -204,6 +221,8 @@ export const recommendations = pgTable("recommendations", {
   submittedAt: timestamp("submitted_at", { withTimezone: true }),
   /** Recommenders submit through an emailed link holding this token (no account needed). */
   submitToken: text("submit_token"),
+  letterText: text("letter_text"),
+  declinedAt: timestamp("declined_at", { withTimezone: true }),
   letterDocumentId: uuid("letter_document_id").references((): AnyPgColumn => documents.id, { onDelete: "set null" }),
 });
 
@@ -217,6 +236,8 @@ export const documents = pgTable("documents", {
   officialTranslation: boolean("official_translation").notNull().default(false),
   storageKey: text("storage_key").notNull(), // object storage key (EU region)
   fileName: text("file_name").notNull(),
+  contentType: text("content_type"),
+  sizeBytes: integer("size_bytes"),
   createdAt: createdAt(),
 });
 
@@ -233,6 +254,12 @@ export const universities = pgTable("universities", {
   city: text("city").notNull(),
   website: text("website"),
   applicationPortal: text("application_portal"), // Studielink, CAO, Universitaly...
+  /** Plain-words summary of how admission works (selection method, deadlines, tests). */
+  admissionSummary: text("admission_summary"),
+  /** What our research could not find yet, e.g. "scholarships", "English test scores". */
+  dataGaps: text("data_gaps").array().notNull().default([]),
+  /** Researched requirements in plain words, one entry per topic (documents, language, key dates...). */
+  requirementsProfile: jsonb("requirements_profile").$type<Record<string, string>>(),
   ...sourced,
 });
 
@@ -248,17 +275,22 @@ export const programmes = pgTable("programmes", {
   ects: integer("ects"),
   selectionType: text("selection_type"), // open | numerus_fixus | selective | entrance_exam
   places: integer("places"),
+  city: text("city"), // when the programme runs on another campus
+  notes: text("notes"),
   ...sourced,
 });
 
 export const intakes = pgTable("intakes", {
   id: id(),
   programmeId: uuid("programme_id").notNull().references(() => programmes.id, { onDelete: "cascade" }),
-  startDate: date("start_date").notNull(),
+  label: text("label"), // e.g. "Entry 2027-28"
+  startDate: date("start_date"),
   applicationOpens: date("application_opens"),
   applicationCloses: date("application_closes"),
   applicationRoute: text("application_route"),
   applicationFee: numeric("application_fee", { mode: "number" }),
+  /** False until the team has entered every requirement; students see a warning meanwhile. */
+  requirementsComplete: boolean("requirements_complete").notNull().default(false),
   ...sourced,
 });
 
@@ -273,10 +305,14 @@ export const admissionStats = pgTable("admission_stats", {
   ...sourced,
 });
 
+/** A fee belongs to one intake, or to a whole university (the default for its programmes). */
 export const tuitionFees = pgTable("tuition_fees", {
   id: id(),
-  intakeId: uuid("intake_id").notNull().references(() => intakes.id, { onDelete: "cascade" }),
-  feeCategory: text("fee_category").notNull(), // national | eu_eea | non_eu
+  intakeId: uuid("intake_id").references(() => intakes.id, { onDelete: "cascade" }),
+  universityId: uuid("university_id").references(() => universities.id, { onDelete: "cascade" }),
+  feeCategory: text("fee_category").notNull(), // national | eu_eea | non_eu | all
+  academicYear: text("academic_year"),
+  note: text("note"),
   amount: numeric("amount", { mode: "number" }).notNull(),
   currency: text("currency").notNull().default("EUR"),
   period: text("period").notNull().default("year"),
@@ -291,6 +327,7 @@ export const scholarships = pgTable("scholarships", {
   coverage: text("coverage").notNull(), // tuition_waiver | stipend | both
   amount: text("amount"),
   deadline: date("deadline"),
+  deadlineNote: text("deadline_note"),
   separateApplication: boolean("separate_application").notNull().default(false),
   conditions: text("conditions"), // human-readable summary; machine rules live in requirements
   link: text("link"),
