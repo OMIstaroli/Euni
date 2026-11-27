@@ -1,4 +1,5 @@
 "use server";
+import { userMessage } from "@/lib/errors";
 
 import { and, eq, isNull } from "drizzle-orm";
 import { redirect } from "next/navigation";
@@ -40,7 +41,7 @@ export async function submitLetter(fd: FormData) {
       .set({ status: "submitted", submittedAt: new Date(), letterText: text || null, letterDocumentId, submitToken: null })
       .where(eq(schema.recommendations.id, rec.id));
   } catch (e) {
-    target = `${back}?error=${encodeURIComponent(e instanceof Error ? e.message : "Something went wrong")}`;
+    target = `${back}?error=${encodeURIComponent(userMessage(e))}`;
   }
   redirect(target);
 }

@@ -1,12 +1,12 @@
-import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
-import path from "node:path";
+import { eq } from "drizzle-orm";
 import { DeleteObjectCommand, GetObjectCommand, PutObjectCommand, S3Client } from "@aws-sdk/client-s3";
+import { db, schema } from "@/db";
 
 /**
  * File storage for transcripts, passports, letters.
- * Production: any S3-compatible bucket in an EU region (Scaleway, OVH, AWS eu-central-1...),
+ * Default: files are stored in the database (file_blobs table), so there is no extra service to set up.
+ * Optional, for larger scale: any S3-compatible bucket in an EU region (Scaleway, OVH, AWS eu-central-1...),
  * set S3_BUCKET, S3_REGION, S3_ENDPOINT, S3_ACCESS_KEY_ID, S3_SECRET_ACCESS_KEY.
- * Development: files go to ./uploads on disk.
  * Files are never public: they are served only through /files/[id], which checks ownership.
  */
 // 4 MB keeps uploads under Vercel's 4.5 MB request limit.
@@ -28,12 +28,6 @@ function s3() {
   });
   return client;
 }
-const localDir = () => path.join(/*turbopackIgnore: true*/ process.cwd(), process.env.UPLOAD_DIR ?? "uploads");
-const localPath = (key: string) => {
-  const p = path.resolve(/*turbopackIgnore: true*/ localDir(), key);
-  if (!p.startsWith(localDir() + path.sep)) throw new Error("Bad storage key");
-  return p;
-};
 
 /** Checks type and size, stores the file, and returns its storage key. */
 export async function saveFile(ownerId: string, file: File): Promise<{ key: string; contentType: string; size: number }> {
@@ -46,9 +40,7 @@ export async function saveFile(ownerId: string, file: File): Promise<{ key: stri
   if (s3Configured()) {
     await s3().send(new PutObjectCommand({ Bucket: process.env.S3_BUCKET, Key: key, Body: body, ContentType: file.type, ServerSideEncryption: process.env.S3_SSE === "AES256" ? "AES256" : undefined }));
   } else {
-    if (process.env.NODE_ENV === "production" && !process.env.UPLOAD_DIR) throw new Error("File storage is not configured (S3_BUCKET)");
-    await mkdir(path.dirname(localPath(key)), { recursive: true });
-    await writeFile(localPath(key), body);
+    await db.insert(schema.fileBlobs).values({ key, bytes: body });
   }
   return { key, contentType: file.type, size: file.size };
 }
@@ -58,11 +50,13 @@ export async function readFileBytes(key: string): Promise<Uint8Array> {
     const r = await s3().send(new GetObjectCommand({ Bucket: process.env.S3_BUCKET, Key: key }));
     return await r.Body!.transformToByteArray();
   }
-  return await readFile(localPath(key));
+  const [row] = await db.select({ bytes: schema.fileBlobs.bytes }).from(schema.fileBlobs).where(eq(schema.fileBlobs.key, key));
+  if (!row) throw new Error("File not found");
+  return new Uint8Array(row.bytes);
 }
 
 export async function deleteFile(key: string) {
   if (key.startsWith("pending/")) return;
   if (s3Configured()) await s3().send(new DeleteObjectCommand({ Bucket: process.env.S3_BUCKET, Key: key }));
-  else await rm(localPath(key), { force: true });
+  else await db.delete(schema.fileBlobs).where(eq(schema.fileBlobs.key, key));
 }

@@ -1,4 +1,5 @@
 "use server";
+import { userMessage } from "@/lib/errors";
 
 import { and, eq } from "drizzle-orm";
 import { revalidatePath } from "next/cache";
@@ -39,7 +40,7 @@ export async function signInAction(fd: FormData) {
     const { devLink } = await sendLoginLink(parsed.data);
     target = "/login?sent=1" + (devLink ? "&dev=" + encodeURIComponent(devLink) : "");
   } catch (e) {
-    target = "/login?error=" + encodeURIComponent(e instanceof Error ? e.message : "Could not send the link");
+    target = "/login?error=" + encodeURIComponent(userMessage(e, "Could not send the link. Please try again."));
   }
   redirect(target);
 }
@@ -226,7 +227,7 @@ async function onProfile(section: string, fn: () => Promise<string | void>) {
     const extra = await fn();
     if (extra) target = `/profile?${extra}#${section}`;
   } catch (e) {
-    const msg = e instanceof z.ZodError ? e.issues.map((i) => `${i.path.join(".")}: ${i.message}`).join("; ") : e instanceof Error ? e.message : "Something went wrong";
+    const msg = e instanceof z.ZodError ? e.issues.map((i) => `${i.path.join(".")}: ${i.message}`).join("; ") : userMessage(e);
     target = `/profile?error=${encodeURIComponent(msg)}#${section}`;
   }
   done();

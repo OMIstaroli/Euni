@@ -18,8 +18,11 @@ import {
   text,
   timestamp,
   uuid,
+  customType,
   type AnyPgColumn,
 } from "drizzle-orm/pg-core";
+
+const bytea = customType<{ data: Buffer }>({ dataType: () => "bytea" });
 import type { AppliesTo, Rule } from "@/engine/types";
 import type { ComparisonProfile } from "@/lib/comparison";
 
@@ -239,6 +242,14 @@ export const documents = pgTable("documents", {
   fileName: text("file_name").notNull(),
   contentType: text("content_type"),
   sizeBytes: integer("size_bytes"),
+  createdAt: createdAt(),
+});
+
+// File contents, used when no S3 bucket is configured (the default: one service fewer to set up).
+// Keyed by documents.storage_key. Uploads are capped at 4 MB.
+export const fileBlobs = pgTable("file_blobs", {
+  key: text("key").primaryKey(),
+  bytes: bytea("bytes").notNull(),
   createdAt: createdAt(),
 });
 

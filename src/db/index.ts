@@ -2,7 +2,7 @@ import { drizzle } from "drizzle-orm/postgres-js";
 import postgres from "postgres";
 import * as schema from "./schema";
 
-const url = process.env.DATABASE_URL ?? "postgres://euni:euni@localhost:5432/euni";
+const url = process.env.DATABASE_URL ?? process.env.POSTGRES_URL ?? "postgres://euni:euni@localhost:5432/euni";
 
 // Reuse one connection pool across hot reloads in development.
 const g = globalThis as unknown as { _euniSql?: ReturnType<typeof postgres> };

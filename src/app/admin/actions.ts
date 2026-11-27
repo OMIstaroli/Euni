@@ -1,4 +1,5 @@
 "use server";
+import { userMessage } from "@/lib/errors";
 
 import { eq } from "drizzle-orm";
 import { revalidatePath } from "next/cache";
@@ -43,7 +44,7 @@ async function run(fd: FormData, fn: () => Promise<string | void>) {
     const next = await fn();
     if (next) target = next;
   } catch (e) {
-    const msg = e instanceof Error ? e.message : "Something went wrong";
+    const msg = userMessage(e);
     target = `${back}${back.includes("?") ? "&" : "?"}error=${encodeURIComponent(msg)}`;
   }
   revalidatePath("/", "layout");

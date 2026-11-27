@@ -1,54 +1,61 @@
 # Putting Euni online
 
-This guide is written for someone who doesn't code. It takes about an hour, and everything is clicking and copying.
-You need four free accounts. Check each service's terms for a minimum age: if it is 18, an adult on the team
-(or a parent) should create and own the account.
+Written for someone who doesn't code. About 30 minutes of clicking and copying.
 
-| Service | What it does | Where the data lives |
+You need **two sign-ups**:
+
+| Sign-up | What it does | Where the data lives |
 | --- | --- | --- |
-| GitHub | Keeps the code | (code only, no student data) |
-| Vercel | Runs the website | Frankfurt (we set this in `vercel.json`) |
-| Neon | The database | Choose **Frankfurt** when creating it |
-| Scaleway | Stores uploaded files | Choose **Paris** or **Amsterdam** |
-| An email service with EU servers (for example Brevo, France) | Sends sign-in links and letter requests | EU |
+| **Vercel** (sign in with your GitHub account) | Runs the website. The database (Neon) is added from inside Vercel, no separate account. Uploaded files are kept in the database. | Frankfurt |
+| **Brevo** (French email service) | Sends sign-in links and letter requests | EU |
 
-Check current prices and terms yourself; at pilot size all of them have free plans as far as we know.
+Both have free plans at pilot size as far as we know; check current prices and terms yourself.
+Check each service's minimum age: if it is 18, an adult on the team (or a parent) should create and own the account.
 
-## 1. GitHub
-1. Create an account and a new **empty** repository called `euni`.
-2. Connect GitHub to Claude at https://claude.ai/connect-github, then tell Claude the repository name. Claude pushes the code.
+## 1. Website and database (Vercel)
+1. Go to vercel.com and choose **Continue with GitHub**.
+2. Click **Add New > Project** and pick the **Euni** repository. Click **Deploy**.
+   The first build **fails**, because there is no database yet. That is expected.
+3. In the project, open the **Storage** tab, click **Create Database**, choose **Neon**, and set the region to
+   **Frankfurt (eu-central-1)**. Connect it to the Euni project when asked. Vercel adds the database settings for you.
 
-## 2. Database (Neon)
-1. Sign up at neon.tech and create a project. Region: **AWS Europe Central 1 (Frankfurt)**.
-2. On the dashboard, click **Connect**, tick **Connection pooling**, and copy the connection string. It starts with `postgresql://`. This is your `DATABASE_URL`.
+## 2. Email (Brevo)
+1. Sign up at brevo.com.
+2. Under **Senders, domains & dedicated IPs > Senders**, add and verify the email address the emails will come from.
+3. Under **SMTP & API > SMTP**, note the **SMTP server**, **Login**, and create an **SMTP key**.
 
-## 3. File storage (Scaleway)
-1. Sign up at scaleway.com, open **Object Storage**, create a bucket (for example `euni-files`) in **Paris**. Keep it **private**.
-2. Under **IAM > API keys**, create a key. Copy the access key and secret key.
-3. Your values: `S3_BUCKET` = the bucket name, `S3_REGION` = `fr-par`, `S3_ENDPOINT` = `https://s3.fr-par.scw.cloud`, plus the two keys.
+## 3. Settings
+In Vercel, open the project's **Settings > Environment Variables** and add these six:
 
-## 4. Email
-1. Sign up with an EU email provider and verify the address you will send from.
-2. Find the **SMTP** settings (server, port 465, login, password) and write them as
-   `smtps://LOGIN:PASSWORD@SERVER:465`. This is your `SMTP_URL`. If the password contains special characters, ask Claude to format it.
+| Name | Value |
+| --- | --- |
+| `ADMIN_EMAILS` | The team's emails, separated by commas. These people can use the Admin page. |
+| `SMTP_HOST` | `smtp-relay.brevo.com` (the SMTP server from Brevo) |
+| `SMTP_PORT` | `587` |
+| `SMTP_USER` | The Login from Brevo's SMTP page |
+| `SMTP_PASSWORD` | The SMTP key you created |
+| `EMAIL_FROM` | `Euni <the address you verified>` |
 
-## 5. Website (Vercel)
-1. Sign up at vercel.com with your GitHub account and click **Add New > Project**, then pick the `euni` repository.
-2. Before clicking Deploy, open **Environment Variables** and add every line from `.env.example`:
-   `DATABASE_URL`, `APP_URL` (use the address Vercel gives you, e.g. `https://euni.vercel.app`; you can change it after the first deploy),
-   `ADMIN_EMAILS` (the team's emails), `SMTP_URL`, `EMAIL_FROM`, `S3_BUCKET`, `S3_REGION`, `S3_ENDPOINT`, `S3_ACCESS_KEY_ID`, `S3_SECRET_ACCESS_KEY`.
-3. Click **Deploy**. The build creates the database tables automatically.
+Then open **Deployments**, click the three dots on the latest one and choose **Redeploy**.
+The build creates the database tables automatically.
 
-## 6. Load the universities
-Ask Claude to run the pilot data import against the new database (Claude needs the `DATABASE_URL` for this, shared privately),
-or run it yourself: `DATABASE_URL=... npm run db:import -- data/pilot-universities.json`.
+## 4. Load the universities
+Tell Claude the site is up. Claude can load the pilot data if you share the database connection string privately
+(Vercel > Storage > your database > `.env.local` tab, the `DATABASE_URL` line). You can also ask Claude for another way.
 
-## 7. Check it works
-1. Open the site, sign in with a team email, and click the link in the email.
+## 5. Check it works
+1. Open the site (the address is on the project's overview page), sign in with a team email, and click the link in the email.
 2. Open **Admin** and check the universities are there.
 3. Add a programme to your list, upload a test PDF, and request a recommendation letter from your own second email.
 
 ## Before real students use it
+- Emails sent from a Gmail or Outlook address can land in spam. Before launch, buy a domain (for example `euni.eu`),
+  verify it in Brevo, and send from it. You can also add the domain to Vercel so the site uses it.
 - Have someone qualified review the privacy notice (`/privacy`) and terms. Both are drafts.
-- Sign the data processing agreements each provider offers (usually a checkbox or a page in account settings).
-- Never share these keys in chat or commit them to GitHub.
+- Accept the data processing agreement each provider offers (usually a page in account settings).
+- Never share passwords or keys in chat or put them on GitHub.
+
+## Later, if it grows
+Files are stored in the database to keep setup simple. Neon's free plan has limited space, so with many students
+it is better to move files to an EU storage bucket (for example Scaleway, Paris). The code already supports this
+through the optional `S3_*` settings in `.env.example`; ask Claude when the time comes.

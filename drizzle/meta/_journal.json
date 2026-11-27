@@ -29,6 +29,13 @@
       "when": 1795806785514,
       "tag": "0003_comparison_profile",
       "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1795807695380,
+      "tag": "0004_file_blobs",
+      "breakpoints": true
     }
   ]
 }
