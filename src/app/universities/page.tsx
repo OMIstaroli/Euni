@@ -4,6 +4,7 @@ import { Button, Card, Unverified } from "@/components/ui";
 import { EU_EEA } from "@/engine";
 import { COUNTRY_NAMES, SELECTION_LABELS, feeCategoryFor, feeFor, shortDate } from "@/lib/labels";
 import { requireStudent } from "@/lib/session";
+import { ComparisonList } from "@/components/comparison";
 import { RequirementsProfile } from "@/components/requirements-profile";
 import { addToList } from "../actions";
 
@@ -72,10 +73,13 @@ export default async function UniversitiesPage({ searchParams }: { searchParams:
             </div>
 
             {u.admissionSummary && <p className="mt-3 text-sm text-slate-700"><b>How admission works:</b> {u.admissionSummary}</p>}
-            {u.requirementsProfile && (
+            {(u.comparisonProfile || u.requirementsProfile) && (
               <details className="mt-2">
                 <summary className="cursor-pointer text-sm font-medium text-brand">Admission requirements in detail</summary>
-                <div className="mt-2"><RequirementsProfile profile={u.requirementsProfile} /></div>
+                <div className="mt-2">
+                  {u.comparisonProfile ? <ComparisonList profile={u.comparisonProfile} /> : <RequirementsProfile profile={u.requirementsProfile} />}
+                </div>
+                <a href={`/compare?u=${u.id}`} className="mt-2 inline-block text-sm text-brand underline">Compare with other universities</a>
               </details>
             )}
 

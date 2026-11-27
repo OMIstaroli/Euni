@@ -4,6 +4,7 @@ import { and, eq } from "drizzle-orm";
 import { db, schema } from "@/db";
 import { Button, Card, StatusBadge } from "@/components/ui";
 import type { NodeResult } from "@/engine";
+import { ComparisonList } from "@/components/comparison";
 import { RequirementsProfile } from "@/components/requirements-profile";
 import { evaluateApplication } from "@/lib/applications";
 import { requireStudent } from "@/lib/session";
@@ -76,9 +77,9 @@ export default async function ApplicationPage({ params }: { params: Promise<{ id
           {row.uni.website ? <a href={row.uni.website} className="underline">university website</a> : "university website"} before you apply.
         </p>
       )}
-      {row.uni.requirementsProfile && (
+      {(row.uni.comparisonProfile || row.uni.requirementsProfile) && (
         <Card title="What the university asks for">
-          <RequirementsProfile profile={row.uni.requirementsProfile} />
+          {row.uni.comparisonProfile ? <ComparisonList profile={row.uni.comparisonProfile} /> : <RequirementsProfile profile={row.uni.requirementsProfile} />}
         </Card>
       )}
       <div className="grid gap-4 md:grid-cols-3">

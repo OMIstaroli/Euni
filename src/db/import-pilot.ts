@@ -15,6 +15,7 @@ import { eq, inArray } from "drizzle-orm";
 import { db, schema } from "./index";
 import { EU_EEA } from "@/engine/evaluate";
 import type { AppliesTo, Cefr, Rule } from "@/engine/types";
+import type { ComparisonProfile } from "@/lib/comparison";
 
 // ---------- input shape (what the research produced) ----------
 
@@ -32,6 +33,7 @@ interface University {
   requirements?: { documents?: string[]; essays?: string | boolean; letters?: number | boolean; language_tests?: string };
   sources?: Source[]; gaps?: string[];
   requirements_profile?: Record<string, string>;
+  comparison_profile?: ComparisonProfile;
 }
 
 // ---------- helpers ----------
@@ -141,6 +143,7 @@ export async function importPilot(data: { universities: University[] }, opts: { 
         website: u.website ?? null, applicationPortal: u.application_portal ?? null,
         admissionSummary: u.admission_system ?? null, dataGaps: u.gaps ?? [],
         requirementsProfile: u.requirements_profile ?? null,
+        comparisonProfile: u.comparison_profile ?? null,
         sourceUrl: src?.url ?? null, verifiedAt: latestChecked(u),
       })
       .returning();

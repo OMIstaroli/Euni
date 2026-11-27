@@ -21,6 +21,7 @@ import {
   type AnyPgColumn,
 } from "drizzle-orm/pg-core";
 import type { AppliesTo, Rule } from "@/engine/types";
+import type { ComparisonProfile } from "@/lib/comparison";
 
 const id = () => uuid("id").primaryKey().defaultRandom();
 const createdAt = () => timestamp("created_at", { withTimezone: true }).notNull().defaultNow();
@@ -260,6 +261,8 @@ export const universities = pgTable("universities", {
   dataGaps: text("data_gaps").array().notNull().default([]),
   /** Researched requirements in plain words, one entry per topic (documents, language, key dates...). */
   requirementsProfile: jsonb("requirements_profile").$type<Record<string, string>>(),
+  /** Same fixed rows for every university, for side-by-side comparison (see components/comparison.tsx). */
+  comparisonProfile: jsonb("comparison_profile").$type<ComparisonProfile>(),
   ...sourced,
 });
 

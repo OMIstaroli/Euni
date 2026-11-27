@@ -1,0 +1,1 @@
+ALTER TABLE "universities" ADD COLUMN "comparison_profile" jsonb;
