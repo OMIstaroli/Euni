@@ -1,0 +1,12 @@
+# Local development database. Run: docker compose up -d
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: euni
+      POSTGRES_PASSWORD: euni
+      POSTGRES_DB: euni
+    ports: ["5432:5432"]
+    volumes: [euni-db:/var/lib/postgresql/data]
+volumes:
+  euni-db:
