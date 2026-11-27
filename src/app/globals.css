@@ -5,7 +5,10 @@
   --color-brand-soft: #e8ecf8;
 }
 
-body { @apply bg-slate-50 text-slate-900 antialiased; }
-input, select, textarea { @apply rounded-md border border-slate-300 bg-white px-2 py-1.5 text-sm w-full; }
-label { @apply text-sm font-medium text-slate-700; }
-button { @apply cursor-pointer; }
+/* Base styles live in the base layer so utility classes (like w-auto) can override them. */
+@layer base {
+  body { @apply bg-slate-50 text-slate-900 antialiased; }
+  input:not([type="checkbox"]):not([type="radio"]), select, textarea { @apply rounded-md border border-slate-300 bg-white px-2 py-1.5 text-sm w-full; }
+  label { @apply text-sm font-medium text-slate-700; }
+  button { @apply cursor-pointer; }
+}

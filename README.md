@@ -23,7 +23,7 @@ npm run dev                   # http://localhost:3000
 npm test                      # requirement engine tests
 ```
 
-Sign in with any email (development sign-in, no password).
+Sign in with any email (development sign-in, no password). Emails listed in `ADMIN_EMAILS` (see `.env.example`) also get the **Admin** screen at `/admin`, where the team adds and edits universities, programmes, intakes, fees, scholarships and requirements through forms, no code needed.
 
 ## Layout
 
@@ -47,7 +47,7 @@ drizzle/         SQL migrations
 - Real sign-in (magic link), guardian consent flow for under-16s
 - File upload to EU object storage (documents store metadata only)
 - Recommender submission link (a dev button simulates a received letter)
-- Verified university data (seed data is sample only)
+- Verified university data (seed data is sample only; enter real data through /admin)
 
 ## Licence
 

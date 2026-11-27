@@ -33,3 +33,15 @@ export async function signInAs(email: string) {
 export async function signOut() {
   (await cookies()).delete(COOKIE);
 }
+
+/** Team members allowed into /admin, from the ADMIN_EMAILS setting (comma separated). */
+export function isAdmin(email: string | undefined | null) {
+  const allowed = (process.env.ADMIN_EMAILS ?? "").split(",").map((e) => e.trim().toLowerCase()).filter(Boolean);
+  return !!email && allowed.includes(email.toLowerCase());
+}
+
+export async function requireAdmin() {
+  const s = await requireStudent();
+  if (!isAdmin(s.email)) redirect("/");
+  return s;
+}

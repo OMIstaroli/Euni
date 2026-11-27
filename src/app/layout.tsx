@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import "./globals.css";
 import { NavLink } from "@/components/ui";
-import { currentStudent } from "@/lib/session";
+import { currentStudent, isAdmin } from "@/lib/session";
 import { signOutAction } from "./actions";
 
 export const metadata: Metadata = {
@@ -23,6 +23,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
                 <NavLink href="/profile">My profile</NavLink>
                 <NavLink href="/universities">Universities</NavLink>
                 <NavLink href="/my-list">My list</NavLink>
+                {isAdmin(student.email) && <NavLink href="/admin">Admin</NavLink>}
                 <form action={signOutAction} className="ml-auto">
                   <button className="text-sm text-slate-500 hover:text-slate-800">Sign out ({student.email})</button>
                 </form>

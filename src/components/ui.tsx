@@ -31,7 +31,7 @@ export function Button({ children, variant = "primary" }: { children: ReactNode;
     ghost: "border border-slate-300 text-slate-700 hover:bg-slate-100",
     danger: "text-red-700 hover:bg-red-50",
   }[variant];
-  return <button type="submit" className={`rounded-md px-3 py-1.5 text-sm font-medium ${styles}`}>{children}</button>;
+  return <button type="submit" className={`whitespace-nowrap rounded-md px-3 py-1.5 text-sm font-medium ${styles}`}>{children}</button>;
 }
 
 const STATUS_STYLE: Record<Status, { text: string; cls: string }> = {

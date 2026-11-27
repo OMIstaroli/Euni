@@ -218,6 +218,8 @@ function rollUp(group: GroupNode, children: NodeResult[], p: ProfileSnapshot): C
   if (counted.length === 0) {
     // An "one of" list where none of the options fits the student (for example a
     // Bacalaureat holder facing IB / A-level options) still needs an answer.
+    if (group.op === "ANY" && children.length > 0 && p.qualifications.length === 0)
+      return { status: "missing", reason: "Add your school qualification", fixIn: "education" };
     if (group.op === "ANY" && children.length > 0 && p.confirmations.includes(group.id))
       return { status: "met", reason: "Equivalent confirmed by you" };
     return group.op === "ANY" && children.length > 0
