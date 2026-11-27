@@ -5,6 +5,8 @@
  *   npm run db:import -- path/to/universities.json --replace  also overwrite ones that exist (deletes their
  *                                                             programmes, intakes and students' list entries!)
  *   add --remove-samples to delete the old sample universities first
+ *   add --if-empty to import only when there are no universities yet (used by the deploy build,
+ *   so a new site starts with the pilot data and later builds never touch the team's edits)
  *
  * Every fact keeps its source link and checked date. Missing figures (null) are
  * skipped, never guessed. Requirements are imported only where the research
@@ -204,6 +206,10 @@ async function main() {
   if (!file) {
     console.error("Usage: npm run db:import -- path/to/universities.json [--replace] [--remove-samples]");
     process.exit(1);
+  }
+  if (args.includes("--if-empty")) {
+    const [any] = await db.select({ id: schema.universities.id }).from(schema.universities).limit(1);
+    if (any) { console.log("Universities already exist; pilot import skipped."); process.exit(0); }
   }
   const data = JSON.parse(readFileSync(file, "utf8"));
   const report = await importPilot(data, { replace: args.includes("--replace"), removeSamples: args.includes("--remove-samples"), entryYear: 2027 });

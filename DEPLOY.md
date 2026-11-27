@@ -1,61 +1,78 @@
-# Putting Euni online
+# Putting Euni online, step by step
 
-Written for someone who doesn't code. About 30 minutes of clicking and copying.
+You don't need to know anything technical. Do **one step at a time**. Each step is one click or one small thing to type.
+If something looks different from what is written here, take a screenshot and send it to Claude in the project.
+You can't break anything.
 
-You need **two sign-ups**:
+If a website says you must be 18 or older, ask a parent, teacher or older team member to do the steps with you,
+using their own email.
 
-| Sign-up | What it does | Where the data lives |
-| --- | --- | --- |
-| **Vercel** (sign in with your GitHub account) | Runs the website. The database (Neon) is added from inside Vercel, no separate account. Uploaded files are kept in the database. | Frankfurt |
-| **Brevo** (French email service) | Sends sign-in links and letter requests | EU |
+It takes about 30 minutes. You will create two free accounts: **Vercel** (puts the website online) and **Brevo** (sends emails).
 
-Both have free plans at pilot size as far as we know; check current prices and terms yourself.
-Check each service's minimum age: if it is 18, an adult on the team (or a parent) should create and own the account.
+---
 
-## 1. Website and database (Vercel)
-1. Go to vercel.com and choose **Continue with GitHub**.
-2. Click **Add New > Project** and pick the **Euni** repository. Click **Deploy**.
-   The first build **fails**, because there is no database yet. That is expected.
-3. In the project, open the **Storage** tab, click **Create Database**, choose **Neon**, and set the region to
-   **Frankfurt (eu-central-1)**. Connect it to the Euni project when asked. Vercel adds the database settings for you.
+## Part A: Put the website online (Vercel)
 
-## 2. Email (Brevo)
-1. Sign up at brevo.com.
-2. Under **Senders, domains & dedicated IPs > Senders**, add and verify the email address the emails will come from.
-3. Under **SMTP & API > SMTP**, note the **SMTP server**, **Login**, and create an **SMTP key**.
+1. Open your browser and go to **vercel.com/signup**.
+2. If it asks what you will use Vercel for, choose **Hobby** (the free one) and type your name.
+3. Click the button **Continue with GitHub**.
+4. If GitHub asks you to log in, log in with the GitHub account that owns **Euni**.
+5. If GitHub asks "Authorize Vercel?", click the green **Authorize** button.
+6. You are now in Vercel. Click **Add New...** (top right), then **Project**.
+7. You see a list of your GitHub projects. Next to **Euni**, click **Import**.
+   - If Euni is not in the list, click **Adjust GitHub App Permissions**, choose **All repositories**, click **Save**, and come back.
+8. Don't change anything on the next page. Click **Deploy**.
+9. Wait 1 to 2 minutes. It will say the build **failed** (red). **That is normal.** The website has no database yet.
+10. Click **Continue to Dashboard** (or click the project name **euni** at the top).
 
-## 3. Settings
-In Vercel, open the project's **Settings > Environment Variables** and add these six:
+## Part B: Add the database (still in Vercel)
 
-| Name | Value |
+11. At the top of the project page, click the **Storage** tab.
+12. Click **Create Database**.
+13. Choose **Neon** and click **Continue**.
+14. For the region, choose **Frankfurt** (it may be written as "Europe Central 1" or "eu-central-1").
+15. Choose the **Free** plan and click **Continue**, then **Create**. If it asks to accept terms, accept them.
+16. If it asks which project to connect, choose **euni** and click **Connect**.
+
+Done with Vercel for now. Leave the tab open.
+
+## Part C: Set up email (Brevo)
+
+17. In a new tab, go to **brevo.com** and click **Sign up free**.
+18. Sign up with your email, then open the email Brevo sends you and click the link to confirm.
+19. Brevo asks some questions about you. Answer them; any reasonable answer is fine. Choose the **Free** plan.
+20. Click your name or the gear icon (top right), then **Senders, Domains & Dedicated IPs**, then **Senders**.
+21. Click **Add a sender**. Name: `Euni`. Email: your own email. Click **Save**.
+22. Brevo sends a code to that email. Type the code to confirm.
+23. Again click your name or the gear icon (top right), then **SMTP & API**.
+24. Click **Generate a new SMTP key**. Name it `euni`. Click **Generate**.
+25. A long code appears. **Copy it and keep this tab open.** (Don't send it in chat.)
+
+## Part D: Connect the two (back in Vercel)
+
+26. Go back to the Vercel tab. Click the **Settings** tab, then **Environment Variables** on the left.
+27. You add six lines. For each one, type the **Key** on the left and the **Value** on the right, then click **Save**:
+
+| Key (type exactly) | Value |
 | --- | --- |
-| `ADMIN_EMAILS` | The team's emails, separated by commas. These people can use the Admin page. |
-| `SMTP_HOST` | `smtp-relay.brevo.com` (the SMTP server from Brevo) |
+| `ADMIN_EMAILS` | Your email (for more people: emails with commas between them) |
+| `SMTP_HOST` | `smtp-relay.brevo.com` |
 | `SMTP_PORT` | `587` |
-| `SMTP_USER` | The Login from Brevo's SMTP page |
-| `SMTP_PASSWORD` | The SMTP key you created |
-| `EMAIL_FROM` | `Euni <the address you verified>` |
+| `SMTP_USER` | The **Login** shown on Brevo's SMTP page (it looks like an email address) |
+| `SMTP_PASSWORD` | The long code from step 25 |
+| `EMAIL_FROM` | `Euni <your email>`, for example `Euni <omi@gmail.com>` |
 
-Then open **Deployments**, click the three dots on the latest one and choose **Redeploy**.
-The build creates the database tables automatically.
+28. Click the **Deployments** tab. On the top line, click the **three dots (...)**, then **Redeploy**, then **Redeploy** again.
+29. Wait 2 minutes. When it says **Ready** (green), click **Visit**. That is your website.
+30. The universities are already loaded. Copy the website address from your browser and send it to Claude, who checks everything.
 
-## 4. Load the universities
-Tell Claude the site is up. Claude can load the pilot data if you share the database connection string privately
-(Vercel > Storage > your database > `.env.local` tab, the `DATABASE_URL` line). You can also ask Claude for another way.
+---
 
-## 5. Check it works
-1. Open the site (the address is on the project's overview page), sign in with a team email, and click the link in the email.
-2. Open **Admin** and check the universities are there.
-3. Add a programme to your list, upload a test PDF, and request a recommendation letter from your own second email.
+## Before real students use it (Claude will help with these)
+- Emails from a Gmail or Outlook address can land in spam. Later, buy a web address (a domain, like `euni.eu`) so emails arrive reliably.
+- Someone qualified should read the privacy page (`/privacy`) and terms. Both are drafts.
+- Never share passwords or codes in chat or put them on GitHub.
 
-## Before real students use it
-- Emails sent from a Gmail or Outlook address can land in spam. Before launch, buy a domain (for example `euni.eu`),
-  verify it in Brevo, and send from it. You can also add the domain to Vercel so the site uses it.
-- Have someone qualified review the privacy notice (`/privacy`) and terms. Both are drafts.
-- Accept the data processing agreement each provider offers (usually a page in account settings).
-- Never share passwords or keys in chat or put them on GitHub.
-
-## Later, if it grows
-Files are stored in the database to keep setup simple. Neon's free plan has limited space, so with many students
-it is better to move files to an EU storage bucket (for example Scaleway, Paris). The code already supports this
-through the optional `S3_*` settings in `.env.example`; ask Claude when the time comes.
+## For later (technical note)
+Uploaded files are stored in the database. With many students, move them to EU file storage (for example Scaleway)
+using the optional `S3_*` settings in `.env.example`.
