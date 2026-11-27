@@ -36,7 +36,7 @@ export function Sources({ profile }: { profile: ComparisonProfile }) {
     <p className="text-xs text-slate-600">
       {profile.checked && <>Checked {profile.checked}. </>}
       {profile.sources?.length ? <>Sources: {profile.sources.map((s, i) => (
-        <span key={s.url}>{i > 0 && ", "}<a href={s.url} className="underline">{s.title ?? `source ${i + 1}`}</a></span>
+        <span key={s.url}>{i > 0 && ", "}<a href={s.url} className="underline">{(s.title ?? "source") + (profile.sources!.filter((x) => x.title === s.title).length > 1 ? ` ${i + 1}` : "")}</a></span>
       ))}</> : null}
     </p>
   );
