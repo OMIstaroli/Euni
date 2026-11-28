@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { Button, Field } from "@/components/ui";
 import { markChecked } from "./actions";
+import { COUNTRY_NAMES } from "@/lib/labels";
 
 export function ErrorBanner({ error }: { error?: string }) {
   if (!error) return null;
@@ -54,4 +55,4 @@ export function Details({ summary, children, open }: { summary: ReactNode; child
 }
 
 export const SELECTION_OPTIONS = [["open", "Open admission"], ["numerus_fixus", "Limited places (numerus fixus)"], ["selective", "Selective"], ["entrance_exam", "Entrance exam"]];
-export const COUNTRY_OPTIONS = [["NL", "Netherlands"], ["IT", "Italy"], ["IE", "Ireland"], ["ES", "Spain"], ["RO", "Romania"]];
+export const COUNTRY_OPTIONS = Object.entries(COUNTRY_NAMES).sort((a, b) => a[1].localeCompare(b[1]));

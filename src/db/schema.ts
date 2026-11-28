@@ -245,6 +245,13 @@ export const documents = pgTable("documents", {
   createdAt: createdAt(),
 });
 
+// Small key/value store for app housekeeping, e.g. which university data version is loaded.
+export const appMeta = pgTable("app_meta", {
+  key: text("key").primaryKey(),
+  value: text("value").notNull(),
+  updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
+});
+
 // File contents, used when no S3 bucket is configured (the default: one service fewer to set up).
 // Keyed by documents.storage_key. Uploads are capped at 4 MB.
 export const fileBlobs = pgTable("file_blobs", {

@@ -5,6 +5,9 @@
  *   npm run db:import -- path/to/universities.json --replace  also overwrite ones that exist (deletes their
  *                                                             programmes, intakes and students' list entries!)
  *   add --remove-samples to delete the old sample universities first
+ *   add --sync (used by the deploy build): if the file's data_version differs from the one loaded,
+ *   delete ALL universities (and students' list entries for them) and import the file. Builds with
+ *   the same data_version never touch the database, so edits made in Admin are kept.
  *   add --if-empty to import only when there are no universities yet (used by the deploy build,
  *   so a new site starts with the pilot data and later builds never touch the team's edits)
  *
@@ -206,6 +209,19 @@ async function main() {
   if (!file) {
     console.error("Usage: npm run db:import -- path/to/universities.json [--replace] [--remove-samples]");
     process.exit(1);
+  }
+  if (args.includes("--sync")) {
+    const data = JSON.parse(readFileSync(file, "utf8"));
+    const version = String(data.data_version ?? "");
+    if (!version) throw new Error("--sync needs a data_version in the file");
+    const [row] = await db.select().from(schema.appMeta).where(eq(schema.appMeta.key, "data_version"));
+    if (row?.value === version) { console.log(`University data ${version} already loaded; nothing to do.`); process.exit(0); }
+    await db.delete(schema.universities);
+    const report = await importPilot(data, { replace: true, removeSamples: false, entryYear: 2027 });
+    await db.insert(schema.appMeta).values({ key: "data_version", value: version })
+      .onConflictDoUpdate({ target: schema.appMeta.key, set: { value: version, updatedAt: new Date() } });
+    console.log(`Loaded university data ${version}:`, JSON.stringify(report));
+    process.exit(0);
   }
   if (args.includes("--if-empty")) {
     const [any] = await db.select({ id: schema.universities.id }).from(schema.universities).limit(1);

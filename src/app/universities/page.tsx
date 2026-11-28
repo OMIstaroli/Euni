@@ -2,6 +2,7 @@ import { asc, eq, inArray } from "drizzle-orm";
 import { db, schema } from "@/db";
 import { Button, Card, Unverified } from "@/components/ui";
 import { EU_EEA } from "@/engine";
+import { rowValue } from "@/lib/comparison";
 import { COUNTRY_NAMES, SELECTION_LABELS, feeCategoryFor, feeFor, shortDate } from "@/lib/labels";
 import { currentStudent } from "@/lib/session";
 import { ComparisonList } from "@/components/comparison";
@@ -22,6 +23,7 @@ export default async function UniversitiesPage({ searchParams }: { searchParams:
     .where(country ? eq(schema.universities.country, country) : undefined)
     .orderBy(asc(schema.universities.country), asc(schema.universities.name));
   const ids = unis.map((u) => u.id);
+  const allCountries = await db.selectDistinct({ country: schema.universities.country }).from(schema.universities);
   const [programmes, fees, scholarships, mine] = await Promise.all([
     ids.length
       ? db.select({ p: schema.programmes, i: schema.intakes }).from(schema.programmes)
@@ -40,7 +42,7 @@ export default async function UniversitiesPage({ searchParams }: { searchParams:
         <h1 className="text-2xl font-bold">Universities</h1>
         <nav aria-label="Filter by country" className="flex flex-wrap gap-1 text-sm">
           <a href="/universities" aria-current={!country ? "page" : undefined} className={`rounded px-2 py-1 ${!country ? "bg-brand text-white" : "hover:bg-slate-100"}`}>All</a>
-          {Object.entries(COUNTRY_NAMES).map(([code, name]) => (
+          {[...new Set(allCountries.map((c) => c.country))].map((code) => [code, COUNTRY_NAMES[code] ?? code]).sort((a, b) => a[1].localeCompare(b[1])).map(([code, name]) => (
             <a key={code} href={`/universities?country=${code}`} aria-current={country === code ? "page" : undefined} className={`rounded px-2 py-1 ${country === code ? "bg-brand text-white" : "hover:bg-slate-100"}`}>{name}</a>
           ))}
         </nav>
@@ -67,8 +69,14 @@ export default async function UniversitiesPage({ searchParams }: { searchParams:
               </div>
               <div className="text-right text-sm">
                 <div className="text-slate-600">{me ? "Tuition for you" : "Tuition"}</div>
-                <div className="font-semibold">{uniFee ? `${money(uniFee.amount, uniFee.currency)} / ${uniFee.period}` : "Not published"}</div>
-                <div className="text-xs text-slate-600">{CAT_LABEL[cat]}{uniFee?.academicYear && `, ${uniFee.academicYear}`}</div>
+                {uniFee ? (
+                  <>
+                    <div className="font-semibold">{`${money(uniFee.amount, uniFee.currency)} / ${uniFee.period}`}</div>
+                    <div className="text-xs text-slate-600">{CAT_LABEL[cat]}{uniFee.academicYear && `, ${uniFee.academicYear}`}</div>
+                  </>
+                ) : (
+                  <div className="max-w-xs text-sm">{rowValue(u.comparisonProfile, "tuition_per_year_eu_non_eu")}</div>
+                )}
                 {uniFee?.note && <div className="max-w-xs text-xs text-slate-600">{uniFee.note}</div>}
               </div>
             </div>

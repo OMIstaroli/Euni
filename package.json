@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "vercel-build": "node scripts/check-env.mjs && drizzle-kit migrate && tsx src/db/import-pilot.ts data/pilot-universities.json --if-empty && next build",
+    "vercel-build": "node scripts/check-env.mjs && drizzle-kit migrate && tsx src/db/import-pilot.ts data/universities.json --sync && next build",
     "db:migrate": "drizzle-kit migrate",
     "start": "next start",
     "typecheck": "tsc --noEmit",

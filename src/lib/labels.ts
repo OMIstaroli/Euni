@@ -12,7 +12,9 @@ export const QUALIFICATION_LABELS: Record<QualificationType, string> = {
 };
 
 export const COUNTRY_NAMES: Record<string, string> = {
-  NL: "Netherlands", IT: "Italy", IE: "Ireland", ES: "Spain", RO: "Romania",
+  AT: "Austria", BE: "Belgium", CH: "Switzerland", DE: "Germany", DK: "Denmark", ES: "Spain", FI: "Finland",
+  FR: "France", GB: "United Kingdom", IE: "Ireland", IT: "Italy", NL: "Netherlands", NO: "Norway",
+  PL: "Poland", PT: "Portugal", RO: "Romania", SE: "Sweden",
 };
 
 export const SELECTION_LABELS: Record<string, string> = {

@@ -1,0 +1,2013 @@
+{
+ "data_version": "business-top20-2026-11-28",
+ "generated": "2026-11-28",
+ "universities": [
+  {
+   "name": "London School of Economics (LSE)",
+   "country": "GB",
+   "city": "London",
+   "website": "https://www.lse.ac.uk",
+   "application_portal": "UCAS only; no direct applications",
+   "admission_system": "Holistic review of UCAS form: grades, subjects, statement, reference",
+   "programmes": [
+    {
+     "name": "BSc Management (UCAS N200)",
+     "teaching_languages": [
+      "en"
+     ],
+     "source": {
+      "url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-management",
+      "checked": "2026-11-28"
+     }
+    }
+   ],
+   "comparison_profile": {
+    "reference_programme": "BSc Management (UCAS N200)",
+    "teaching_language": "English",
+    "length": "3 years (12 LSE units + LSE100)",
+    "apply_through": "UCAS only; no direct applications",
+    "application_window": "Until 13 Jan 2027, 18:00 GMT; no Clearing",
+    "decision_date": "Not published",
+    "diploma_accepted": "A-levels AAA incl. Maths; IB 38 with 766 HL incl. Maths; other systems via LSE country list",
+    "romanian_bacalaureat": "Not published (country list on LSE entry page not read)",
+    "maths_or_subject_rule": "A-level Maths or equivalent essential",
+    "test": "Not published",
+    "how_applicants_are_ranked": "Holistic review of UCAS form: grades, subjects, statement, reference",
+    "english_minimum": "IELTS 7.0 in every band; TOEFL iBT 100 (pre-2026 scale); Cambridge 185 in every component; needed only after an offer",
+    "documents_to_upload": "UCAS form only",
+    "essay_references_interview": "Personal statement and teacher reference via UCAS; no interview",
+    "places": "163 (2,407 applications in 2025)",
+    "application_fee": "Not published",
+    "tuition_per_year_eu_non_eu": "GBP 37,500 for EU and non-EU (overseas fee); UK home GBP 10,050 (2027-28)",
+    "scholarships": "LSE Access to Education (refugees and protected status, full cost); Uggla Family (up to 10, UK and overseas); bursaries mostly home students",
+    "row_labels": {
+     "reference_programme": "Reference programme",
+     "teaching_language": "Teaching language",
+     "length": "Length",
+     "apply_through": "Apply through",
+     "application_window": "Application window",
+     "decision_date": "Decision date",
+     "diploma_accepted": "Diploma accepted",
+     "romanian_bacalaureat": "Romanian Bacalaureat",
+     "maths_or_subject_rule": "Maths or subject rule",
+     "test": "Test",
+     "how_applicants_are_ranked": "How applicants are ranked",
+     "english_minimum": "English or language minimum",
+     "documents_to_upload": "Documents to upload",
+     "essay_references_interview": "Essay, references, interview",
+     "places": "Places",
+     "application_fee": "Application fee",
+     "tuition_per_year_eu_non_eu": "Tuition per year, EU / non-EU",
+     "scholarships": "Scholarships"
+    },
+    "checked": "2026-11-28",
+    "sources": [
+     {
+      "title": "LSE BSc Management",
+      "url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-management"
+     },
+     {
+      "title": "LSE fees and funding",
+      "url": "https://www.lse.ac.uk/study-at-lse/Undergraduate/fees-and-funding"
+     },
+     {
+      "title": "LSE English requirements",
+      "url": "https://www.lse.ac.uk/study-at-lse/Undergraduate/Prospective-Students/How-to-Apply/English-language-requirements"
+     }
+    ]
+   },
+   "gaps": [
+    "Decision date",
+    "Romanian Bacalaureat",
+    "Test",
+    "Application fee"
+   ],
+   "sources": [
+    {
+     "url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-management",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://www.lse.ac.uk/study-at-lse/Undergraduate/fees-and-funding",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://www.lse.ac.uk/study-at-lse/Undergraduate/Prospective-Students/How-to-Apply/English-language-requirements",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "University of Warwick (WBS)",
+   "country": "GB",
+   "city": "Coventry",
+   "website": "https://warwick.ac.uk",
+   "application_portal": "UCAS",
+   "admission_system": "Review of UCAS application: grades, statement, reference",
+   "programmes": [
+    {
+     "name": "Business and Management BSc (UCAS N200)",
+     "teaching_languages": [
+      "en"
+     ],
+     "source": {
+      "url": "https://warwick.ac.uk/study/undergraduate/courses/bsc-management/",
+      "checked": "2026-11-28"
+     }
+    }
+   ],
+   "comparison_profile": {
+    "reference_programme": "Business and Management BSc (UCAS N200)",
+    "teaching_language": "English",
+    "length": "3 years",
+    "apply_through": "UCAS",
+    "application_window": "1 Sep 2026 to 13 Jan 2027, 18:00",
+    "decision_date": "By 12 May 2027",
+    "diploma_accepted": "A-levels A*AA; IB 38; other overseas qualifications on a separate page",
+    "romanian_bacalaureat": "Not published",
+    "maths_or_subject_rule": "GCSE Maths grade 7/A or equivalent",
+    "test": "Not published",
+    "how_applicants_are_ranked": "Review of UCAS application: grades, statement, reference",
+    "english_minimum": "IELTS 7.0 (6.5 each); TOEFL iBT 5.0 (4.5 each, new scale); Cambridge 190 (180 each)",
+    "documents_to_upload": "UCAS form only",
+    "essay_references_interview": "Personal statement and reference; no interview normally",
+    "places": "Not published",
+    "application_fee": "Not published",
+    "tuition_per_year_eu_non_eu": "GBP 37,310 for EU and non-EU (overseas Band 2); UK home GBP 10,050 (2027-28)",
+    "scholarships": "Global Excellence Scholarship (international fee payers, partial fees); Warwick Bursary (home students only)",
+    "row_labels": {
+     "reference_programme": "Reference programme",
+     "teaching_language": "Teaching language",
+     "length": "Length",
+     "apply_through": "Apply through",
+     "application_window": "Application window",
+     "decision_date": "Decision date",
+     "diploma_accepted": "Diploma accepted",
+     "romanian_bacalaureat": "Romanian Bacalaureat",
+     "maths_or_subject_rule": "Maths or subject rule",
+     "test": "Test",
+     "how_applicants_are_ranked": "How applicants are ranked",
+     "english_minimum": "English or language minimum",
+     "documents_to_upload": "Documents to upload",
+     "essay_references_interview": "Essay, references, interview",
+     "places": "Places",
+     "application_fee": "Application fee",
+     "tuition_per_year_eu_non_eu": "Tuition per year, EU / non-EU",
+     "scholarships": "Scholarships"
+    },
+    "checked": "2026-11-28",
+    "sources": [
+     {
+      "title": "Warwick course page",
+      "url": "https://warwick.ac.uk/study/undergraduate/courses/bsc-management/"
+     },
+     {
+      "title": "Warwick key dates",
+      "url": "https://warwick.ac.uk/study/undergraduate/applying/dates/"
+     },
+     {
+      "title": "Warwick English requirements",
+      "url": "https://warwick.ac.uk/study/undergraduate/applying/english-language-requirements/"
+     },
+     {
+      "title": "WBS fees and scholarships",
+      "url": "https://www.wbs.ac.uk/courses/undergraduate/management/fees/scholarships"
+     }
+    ]
+   },
+   "gaps": [
+    "Romanian Bacalaureat",
+    "Test",
+    "Places",
+    "Application fee"
+   ],
+   "sources": [
+    {
+     "url": "https://warwick.ac.uk/study/undergraduate/courses/bsc-management/",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://warwick.ac.uk/study/undergraduate/applying/dates/",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://warwick.ac.uk/study/undergraduate/applying/english-language-requirements/",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://www.wbs.ac.uk/courses/undergraduate/management/fees/scholarships",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "University College London (UCL)",
+   "country": "GB",
+   "city": "London",
+   "website": "https://www.ucl.ac.uk",
+   "application_portal": "UCAS",
+   "admission_system": "Past and predicted grades plus personal statement",
+   "programmes": [
+    {
+     "name": "Management Science BSc (UCAS N991)",
+     "teaching_languages": [
+      "en"
+     ],
+     "source": {
+      "url": "https://www.ucl.ac.uk/prospective-students/undergraduate/degrees/management-science-bsc-2026",
+      "checked": "2026-11-28"
+     }
+    }
+   ],
+   "comparison_profile": {
+    "reference_programme": "Management Science BSc (UCAS N991)",
+    "teaching_language": "English",
+    "length": "3 years, 360 UK credits",
+    "apply_through": "UCAS",
+    "application_window": "Until 13 Jan 2027, 18:00 UK time",
+    "decision_date": "Not published",
+    "diploma_accepted": "A-levels A*AA with A* in Maths; IB 39 with HL Maths 7",
+    "romanian_bacalaureat": "Not published",
+    "maths_or_subject_rule": "A* in A-level Maths or IB HL Maths 7",
+    "test": "TARA admissions test (required in the 2026 cycle; 2027 not confirmed)",
+    "how_applicants_are_ranked": "Past and predicted grades plus personal statement",
+    "english_minimum": "UCL Level 4 (scores not read)",
+    "documents_to_upload": "UCAS form only",
+    "essay_references_interview": "Personal statement; no interview",
+    "places": "Not published (\"very heavily over-subscribed\")",
+    "application_fee": "Not published (TARA test fee applies)",
+    "tuition_per_year_eu_non_eu": "GBP 42,700 for EU and non-EU; UK GBP 9,790 (2026-27; 2027-28 not published)",
+    "scholarships": "None named for EU or international students",
+    "row_labels": {
+     "reference_programme": "Reference programme",
+     "teaching_language": "Teaching language",
+     "length": "Length",
+     "apply_through": "Apply through",
+     "application_window": "Application window",
+     "decision_date": "Decision date",
+     "diploma_accepted": "Diploma accepted",
+     "romanian_bacalaureat": "Romanian Bacalaureat",
+     "maths_or_subject_rule": "Maths or subject rule",
+     "test": "Test",
+     "how_applicants_are_ranked": "How applicants are ranked",
+     "english_minimum": "English or language minimum",
+     "documents_to_upload": "Documents to upload",
+     "essay_references_interview": "Essay, references, interview",
+     "places": "Places",
+     "application_fee": "Application fee",
+     "tuition_per_year_eu_non_eu": "Tuition per year, EU / non-EU",
+     "scholarships": "Scholarships"
+    },
+    "checked": "2026-11-28",
+    "sources": [
+     {
+      "title": "UCL Management Science 2026",
+      "url": "https://www.ucl.ac.uk/prospective-students/undergraduate/degrees/management-science-bsc-2026"
+     },
+     {
+      "title": "UCL 2027 listing",
+      "url": "https://www.ucl.ac.uk/prospective-students/undergraduate/degrees/management-science-bsc/"
+     }
+    ]
+   },
+   "gaps": [
+    "Decision date",
+    "Romanian Bacalaureat",
+    "Places",
+    "Application fee"
+   ],
+   "sources": [
+    {
+     "url": "https://www.ucl.ac.uk/prospective-students/undergraduate/degrees/management-science-bsc-2026",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://www.ucl.ac.uk/prospective-students/undergraduate/degrees/management-science-bsc/",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "HEC Paris (with Bocconi)",
+   "country": "FR",
+   "city": "Paris / Milan",
+   "website": "https://www.hec.edu",
+   "application_portal": "Bocconi application portal",
+   "admission_system": "Joint HEC-Bocconi jury: full file plus video interview",
+   "programmes": [
+    {
+     "name": "BA&Sc in Data, Society and Organisations (joint HEC-Bocconi; HEC's only bachelor)",
+     "teaching_languages": [
+      "en"
+     ],
+     "source": {
+      "url": "https://www.hec.edu/en/bachelor-programs/admissions",
+      "checked": "2026-11-28"
+     }
+    }
+   ],
+   "comparison_profile": {
+    "reference_programme": "BA&Sc in Data, Society and Organisations (joint HEC-Bocconi; HEC's only bachelor)",
+    "teaching_language": "English",
+    "length": "3 years, 180 ECTS (Bocconi then HEC)",
+    "apply_through": "Bocconi application portal",
+    "application_window": "Round 1 to 29 Sep 2026; Round 2 to 26 Jan 2027; Round 3 to 27 Apr 2027",
+    "decision_date": "11 Nov 2026; mid-Mar 2027; end May 2027",
+    "diploma_accepted": "Any secondary diploma that gives access to bachelor's study",
+    "romanian_bacalaureat": "Not published (general rule applies)",
+    "maths_or_subject_rule": "None stated",
+    "test": "SAT, ACT or Bocconi online test",
+    "how_applicants_are_ranked": "Joint HEC-Bocconi jury: full file plus video interview",
+    "english_minimum": "B2 English (accepted tests listed by Bocconi)",
+    "documents_to_upload": "Transcripts (third- and second-last years), English proof, test score, motivation letter, CV",
+    "essay_references_interview": "Motivation letter and online video interview",
+    "places": "Not published",
+    "application_fee": "Not published",
+    "tuition_per_year_eu_non_eu": "EUR 23,000 (2026-27) and 25,750 (2027-28), same for all",
+    "scholarships": "Need-based aid from HEC and Bocconi, case by case",
+    "row_labels": {
+     "reference_programme": "Reference programme",
+     "teaching_language": "Teaching language",
+     "length": "Length",
+     "apply_through": "Apply through",
+     "application_window": "Application window",
+     "decision_date": "Decision date",
+     "diploma_accepted": "Diploma accepted",
+     "romanian_bacalaureat": "Romanian Bacalaureat",
+     "maths_or_subject_rule": "Maths or subject rule",
+     "test": "Test",
+     "how_applicants_are_ranked": "How applicants are ranked",
+     "english_minimum": "English or language minimum",
+     "documents_to_upload": "Documents to upload",
+     "essay_references_interview": "Essay, references, interview",
+     "places": "Places",
+     "application_fee": "Application fee",
+     "tuition_per_year_eu_non_eu": "Tuition per year, EU / non-EU",
+     "scholarships": "Scholarships"
+    },
+    "checked": "2026-11-28",
+    "sources": [
+     {
+      "title": "HEC bachelor admissions",
+      "url": "https://www.hec.edu/en/bachelor-programs/admissions"
+     },
+     {
+      "title": "HEC bachelor fees",
+      "url": "https://www.hec.edu/en/bachelor-programs/fees-and-financing"
+     },
+     {
+      "title": "HEC-Bocconi BASc",
+      "url": "https://www.hec.edu/en/basc-data-society-organisations"
+     }
+    ]
+   },
+   "gaps": [
+    "Romanian Bacalaureat",
+    "Places",
+    "Application fee"
+   ],
+   "sources": [
+    {
+     "url": "https://www.hec.edu/en/bachelor-programs/admissions",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://www.hec.edu/en/bachelor-programs/fees-and-financing",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://www.hec.edu/en/basc-data-society-organisations",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "ESSEC Business School",
+   "country": "FR",
+   "city": "Cergy",
+   "website": "https://www.essec.edu",
+   "application_portal": "ESSEC online portal",
+   "admission_system": "File review, shortlist, 30-minute interview",
+   "programmes": [
+    {
+     "name": "ESSEC Global BBA, English track (international diploma route)",
+     "teaching_languages": [
+      "en"
+     ],
+     "source": {
+      "url": "https://www.essec.edu/en/program/global-bba/global-bba-international/admission/",
+      "checked": "2026-11-28"
+     }
+    }
+   ],
+   "comparison_profile": {
+    "reference_programme": "ESSEC Global BBA, English track (international diploma route)",
+    "teaching_language": "English (French track in Rabat)",
+    "length": "4 years, 240 ECTS",
+    "apply_through": "ESSEC online portal",
+    "application_window": "Not published (dates table not readable)",
+    "decision_date": "Not published",
+    "diploma_accepted": "Any system; record must be well above average",
+    "romanian_bacalaureat": "Not published",
+    "maths_or_subject_rule": "None stated",
+    "test": "None required; SAT optional",
+    "how_applicants_are_ranked": "File review, shortlist, 30-minute interview",
+    "english_minimum": "IELTS 6.5; TOEFL iBT 90; Cambridge B2 First 175; TOEIC 850",
+    "documents_to_upload": "Last 3 years' transcripts, enrolment certificate, English test, one-page CV",
+    "essay_references_interview": "No essay; 2 academic references; 30-minute interview in English",
+    "places": "Not published",
+    "application_fee": "EUR 100",
+    "tuition_per_year_eu_non_eu": "EUR 20,900 for all (Cergy, 2027 intake), plus EUR 2,000 registration a year and EUR 2,730 one-off",
+    "scholarships": "ESSEC Scholarship EUR 10,000 (all international applicants, tick box); CROUS holders tuition exemption",
+    "row_labels": {
+     "reference_programme": "Reference programme",
+     "teaching_language": "Teaching language",
+     "length": "Length",
+     "apply_through": "Apply through",
+     "application_window": "Application window",
+     "decision_date": "Decision date",
+     "diploma_accepted": "Diploma accepted",
+     "romanian_bacalaureat": "Romanian Bacalaureat",
+     "maths_or_subject_rule": "Maths or subject rule",
+     "test": "Test",
+     "how_applicants_are_ranked": "How applicants are ranked",
+     "english_minimum": "English or language minimum",
+     "documents_to_upload": "Documents to upload",
+     "essay_references_interview": "Essay, references, interview",
+     "places": "Places",
+     "application_fee": "Application fee",
+     "tuition_per_year_eu_non_eu": "Tuition per year, EU / non-EU",
+     "scholarships": "Scholarships"
+    },
+    "checked": "2026-11-28",
+    "sources": [
+     {
+      "title": "ESSEC Global BBA international admission",
+      "url": "https://www.essec.edu/en/program/global-bba/global-bba-international/admission/"
+     },
+     {
+      "title": "ESSEC Global BBA financing",
+      "url": "https://essec.edu/en/program/global-bba-international/?tab=financing"
+     }
+    ]
+   },
+   "gaps": [
+    "Application window",
+    "Decision date",
+    "Romanian Bacalaureat",
+    "Places"
+   ],
+   "sources": [
+    {
+     "url": "https://www.essec.edu/en/program/global-bba/global-bba-international/admission/",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://essec.edu/en/program/global-bba-international/?tab=financing",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "ESCP Business School",
+   "country": "FR",
+   "city": "Paris / London / Berlin / Madrid / Turin",
+   "website": "https://lp-federal.escp.eu",
+   "application_portal": "ESCP portal, UCAS (E79 N200), Common App; Parcoursup for French bac",
+   "admission_system": "File pre-selection, then interview and test",
+   "programmes": [
+    {
+     "name": "Bachelor in Management (BSc), 3 cities",
+     "teaching_languages": [
+      "en"
+     ],
+     "source": {
+      "url": "https://lp-federal.escp.eu/en/undergraduate/bachelor-in-management-bsc",
+      "checked": "2026-11-28"
+     }
+    }
+   ],
+   "comparison_profile": {
+    "reference_programme": "Bachelor in Management (BSc), 3 cities",
+    "teaching_language": "English, some classes in French",
+    "length": "3 years, 180 ECTS",
+    "apply_through": "ESCP portal, UCAS (E79 N200), Common App; Parcoursup for French bac",
+    "application_window": "Rounds 14 Jan, 17 Feb, 23 Mar, 20 Apr, 20 May 2027",
+    "decision_date": "1 to 2 weeks after interview",
+    "diploma_accepted": "Abitur, A-levels, Bachillerato, Esame di Stato, French bac, EB, IB; others may need a foundation year",
+    "romanian_bacalaureat": "Not named; may need a foundation year or a year of university",
+    "maths_or_subject_rule": "Good level in maths (e.g. IB Maths SL 6)",
+    "test": "ESCP alpha-numerical test (waivable with SAT/ACT)",
+    "how_applicants_are_ranked": "File pre-selection, then interview and test",
+    "english_minimum": "IELTS 6.5; TOEFL 90; Cambridge C1 Advanced",
+    "documents_to_upload": "Last 3 years' records, personal statement, CV, referee details, English test, ID",
+    "essay_references_interview": "Personal statement (max 1,000 words), 1 academic reference, interview",
+    "places": "Not published",
+    "application_fee": "Charged and non-refundable; amount not published",
+    "tuition_per_year_eu_non_eu": "Not published",
+    "scholarships": "10% to 50% of tuition (merit, diversity, need)",
+    "row_labels": {
+     "reference_programme": "Reference programme",
+     "teaching_language": "Teaching language",
+     "length": "Length",
+     "apply_through": "Apply through",
+     "application_window": "Application window",
+     "decision_date": "Decision date",
+     "diploma_accepted": "Diploma accepted",
+     "romanian_bacalaureat": "Romanian Bacalaureat",
+     "maths_or_subject_rule": "Maths or subject rule",
+     "test": "Test",
+     "how_applicants_are_ranked": "How applicants are ranked",
+     "english_minimum": "English or language minimum",
+     "documents_to_upload": "Documents to upload",
+     "essay_references_interview": "Essay, references, interview",
+     "places": "Places",
+     "application_fee": "Application fee",
+     "tuition_per_year_eu_non_eu": "Tuition per year, EU / non-EU",
+     "scholarships": "Scholarships"
+    },
+    "checked": "2026-11-28",
+    "sources": [
+     {
+      "title": "ESCP Bachelor in Management",
+      "url": "https://lp-federal.escp.eu/en/undergraduate/bachelor-in-management-bsc"
+     },
+     {
+      "title": "ESCP BSc FAQ",
+      "url": "https://escp.eu/sites/default/files/PDF/Programmes/Bachelor-in-Management-BSc/Bachelor-BSc-ESCP-Europe_FAQ.pdf"
+     }
+    ]
+   },
+   "gaps": [
+    "Places",
+    "Tuition per year, EU / non-EU"
+   ],
+   "sources": [
+    {
+     "url": "https://lp-federal.escp.eu/en/undergraduate/bachelor-in-management-bsc",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://escp.eu/sites/default/files/PDF/Programmes/Bachelor-in-Management-BSc/Bachelor-BSc-ESCP-Europe_FAQ.pdf",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "Bocconi University",
+   "country": "IT",
+   "city": "Milan",
+   "website": "https://www.unibocconi.it",
+   "application_portal": "apply.unibocconi.it",
+   "admission_system": "55% test, 45% school grades",
+   "programmes": [
+    {
+     "name": "English-taught BSc (one process for all, e.g. International Economics and Management)",
+     "teaching_languages": [
+      "en"
+     ],
+     "source": {
+      "url": "https://www.unibocconi.it/en/applying-bocconi/bachelor-programs",
+      "checked": "2026-11-28"
+     }
+    }
+   ],
+   "comparison_profile": {
+    "reference_programme": "English-taught BSc (one process for all, e.g. International Economics and Management)",
+    "teaching_language": "English",
+    "length": "3 years, 180 ECTS",
+    "apply_through": "apply.unibocconi.it",
+    "application_window": "Early: 2 to 29 Sep 2026; Winter: 25 Nov 2026 to 26 Jan 2027",
+    "decision_date": "Early: 11 Nov 2026; Winter: mid-March 2027",
+    "diploma_accepted": "Last two years' grades from any upper-secondary system",
+    "romanian_bacalaureat": "Not published",
+    "maths_or_subject_rule": "None",
+    "test": "Bocconi online test, SAT or ACT",
+    "how_applicants_are_ranked": "55% test, 45% school grades",
+    "english_minimum": "IELTS 6.5 (6.0 per band), TOEFL iBT 88, Cambridge 173, Duolingo 110",
+    "documents_to_upload": "ID, last two years' transcripts, test report",
+    "essay_references_interview": "None",
+    "places": "About 3,000 across English BScs",
+    "application_fee": "EUR 100",
+    "tuition_per_year_eu_non_eu": "EUR 17,700 for all, with income-based reductions",
+    "scholarships": "Bocconi4Access (need and merit)",
+    "row_labels": {
+     "reference_programme": "Reference programme",
+     "teaching_language": "Teaching language",
+     "length": "Length",
+     "apply_through": "Apply through",
+     "application_window": "Application window",
+     "decision_date": "Decision date",
+     "diploma_accepted": "Diploma accepted",
+     "romanian_bacalaureat": "Romanian Bacalaureat",
+     "maths_or_subject_rule": "Maths or subject rule",
+     "test": "Test",
+     "how_applicants_are_ranked": "How applicants are ranked",
+     "english_minimum": "English or language minimum",
+     "documents_to_upload": "Documents to upload",
+     "essay_references_interview": "Essay, references, interview",
+     "places": "Places",
+     "application_fee": "Application fee",
+     "tuition_per_year_eu_non_eu": "Tuition per year, EU / non-EU",
+     "scholarships": "Scholarships"
+    },
+    "checked": "2026-11-28",
+    "sources": [
+     {
+      "title": "Bocconi admissions",
+      "url": "https://www.unibocconi.it/en/applying-bocconi/bachelor-programs"
+     }
+    ]
+   },
+   "gaps": [
+    "Romanian Bacalaureat"
+   ],
+   "sources": [
+    {
+     "url": "https://www.unibocconi.it/en/applying-bocconi/bachelor-programs",
+     "checked": "2026-11-28"
+    }
+   ],
+   "local_name": "Università Commerciale Luigi Bocconi",
+   "tuition": [
+    {
+     "category": "all",
+     "amount": 17700,
+     "currency": "EUR",
+     "academic_year": "2027-28",
+     "period": "year",
+     "note": "same for EU and non-EU; income-based waivers 20%-100%",
+     "source": {
+      "url": "https://www.unibocconi.it/en/fees",
+      "checked": "2026-11-27"
+     }
+    }
+   ],
+   "scholarships": [
+    {
+     "name": "Bocconi4Access to Education / Boost Your Future",
+     "provider": "Bocconi",
+     "eligibility": "merit and family economic situation; EU and non-EU",
+     "coverage": "100%, 80%, 60%, 40% or 20% tuition waiver",
+     "link": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs",
+     "checked": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "name": "IE University",
+   "country": "ES",
+   "city": "Madrid / Segovia",
+   "website": "https://www.ie.edu/university",
+   "application_portal": "IE online portal or Common App",
+   "admission_system": "Holistic review",
+   "programmes": [
+    {
+     "name": "Bachelor in Business Administration (BBA)",
+     "teaching_languages": [
+      "en"
+     ],
+     "source": {
+      "url": "https://www.ie.edu/university/studies/academic-programs/bachelor-business-administration/admissions-fees/",
+      "checked": "2026-11-28"
+     }
+    }
+   ],
+   "comparison_profile": {
+    "reference_programme": "Bachelor in Business Administration (BBA)",
+    "teaching_language": "English",
+    "length": "4 years",
+    "apply_through": "IE online portal or Common App",
+    "application_window": "Round 2: until 15 Jan 2027; Round 3: until 5 Mar 2027",
+    "decision_date": "19 Feb 2027 / 23 Apr 2027",
+    "diploma_accepted": "Bachillerato 8/10, IB 34+, A-levels AAB+, Leaving Certificate 520 points",
+    "romanian_bacalaureat": "Not published",
+    "maths_or_subject_rule": "Varies, mainly maths",
+    "test": "IE admission test, or SAT 1300 / ACT 28",
+    "how_applicants_are_ranked": "Holistic review",
+    "english_minimum": "TOEFL 100, IELTS 7.0, Duolingo 130",
+    "documents_to_upload": "Transcripts, CV, one reference, personal expression",
+    "essay_references_interview": "Personal expression, video assessment, interview",
+    "places": "No fixed quota",
+    "application_fee": "EUR 150",
+    "tuition_per_year_eu_non_eu": "EUR 29,880 for all",
+    "scholarships": "Merit-based aid and loans",
+    "row_labels": {
+     "reference_programme": "Reference programme",
+     "teaching_language": "Teaching language",
+     "length": "Length",
+     "apply_through": "Apply through",
+     "application_window": "Application window",
+     "decision_date": "Decision date",
+     "diploma_accepted": "Diploma accepted",
+     "romanian_bacalaureat": "Romanian Bacalaureat",
+     "maths_or_subject_rule": "Maths or subject rule",
+     "test": "Test",
+     "how_applicants_are_ranked": "How applicants are ranked",
+     "english_minimum": "English or language minimum",
+     "documents_to_upload": "Documents to upload",
+     "essay_references_interview": "Essay, references, interview",
+     "places": "Places",
+     "application_fee": "Application fee",
+     "tuition_per_year_eu_non_eu": "Tuition per year, EU / non-EU",
+     "scholarships": "Scholarships"
+    },
+    "checked": "2026-11-28",
+    "sources": [
+     {
+      "title": "IE BBA admissions and fees",
+      "url": "https://www.ie.edu/university/studies/academic-programs/bachelor-business-administration/admissions-fees/"
+     },
+     {
+      "title": "IE freshmen requirements",
+      "url": "https://www.ie.edu/university/admission/access-to-university/freshmen-students/"
+     },
+     {
+      "title": "IE admission rounds",
+      "url": "https://www.ie.edu/university/admission/admission-process/admissions-rounds/"
+     }
+    ]
+   },
+   "gaps": [
+    "Romanian Bacalaureat"
+   ],
+   "sources": [
+    {
+     "url": "https://www.ie.edu/university/studies/academic-programs/bachelor-business-administration/admissions-fees/",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://www.ie.edu/university/admission/access-to-university/freshmen-students/",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://www.ie.edu/university/admission/admission-process/admissions-rounds/",
+     "checked": "2026-11-28"
+    }
+   ],
+   "local_name": "IE Universidad",
+   "tuition": [
+    {
+     "category": "all",
+     "amount": 27300,
+     "currency": "EUR",
+     "academic_year": "2027-28",
+     "period": "year",
+     "note": "most bachelors; BBA 29,880; Design/Architecture 28,020; Global BBA 45,120; same for EU and non-EU",
+     "source": {
+      "url": "https://www.ie.edu/university/admission/fees-scholarships/",
+      "checked": "2026-11-27"
+     }
+    }
+   ],
+   "scholarships": [
+    {
+     "name": "IE merit-based aid and loans",
+     "provider": "IE University",
+     "eligibility": null,
+     "coverage": null,
+     "link": "https://www.ie.edu/financial-aid/undergraduate/",
+     "checked": "2026-11-27",
+     "note": "details not read"
+    }
+   ]
+  },
+  {
+   "name": "Esade (Ramon Llull University)",
+   "country": "ES",
+   "city": "Barcelona",
+   "website": "https://www.esade.edu",
+   "application_portal": "Esade online application",
+   "admission_system": "Academic record, application and test; no minimum grade",
+   "programmes": [
+    {
+     "name": "Bachelor of Business Administration (BBA), English section",
+     "teaching_languages": [
+      "en"
+     ],
+     "source": {
+      "url": "https://www.esade.edu/grados/eng/grado-direccion-empresas",
+      "checked": "2026-11-28"
+     }
+    }
+   ],
+   "comparison_profile": {
+    "reference_programme": "Bachelor of Business Administration (BBA), English section",
+    "teaching_language": "English",
+    "length": "4 years, 240 ECTS",
+    "apply_through": "Esade online application",
+    "application_window": "Until June 2027 while places remain",
+    "decision_date": "Not published",
+    "diploma_accepted": "Officially recognised secondary qualification",
+    "romanian_bacalaureat": "Not published",
+    "maths_or_subject_rule": "Not published",
+    "test": "Esade Admission Test",
+    "how_applicants_are_ranked": "Academic record, application and test; no minimum grade",
+    "english_minimum": "Not published",
+    "documents_to_upload": "Not published",
+    "essay_references_interview": "Not published",
+    "places": "475 (bilingual and English sections)",
+    "application_fee": "Registration fee; amount not published",
+    "tuition_per_year_eu_non_eu": "EUR 20,500 for all (2026-27)",
+    "scholarships": "Esade Talent Scholarship, 60 to 100% of tuition (family income up to EUR 118,000, GPA 8.5/10); lodging and living grants",
+    "row_labels": {
+     "reference_programme": "Reference programme",
+     "teaching_language": "Teaching language",
+     "length": "Length",
+     "apply_through": "Apply through",
+     "application_window": "Application window",
+     "decision_date": "Decision date",
+     "diploma_accepted": "Diploma accepted",
+     "romanian_bacalaureat": "Romanian Bacalaureat",
+     "maths_or_subject_rule": "Maths or subject rule",
+     "test": "Test",
+     "how_applicants_are_ranked": "How applicants are ranked",
+     "english_minimum": "English or language minimum",
+     "documents_to_upload": "Documents to upload",
+     "essay_references_interview": "Essay, references, interview",
+     "places": "Places",
+     "application_fee": "Application fee",
+     "tuition_per_year_eu_non_eu": "Tuition per year, EU / non-EU",
+     "scholarships": "Scholarships"
+    },
+    "checked": "2026-11-28",
+    "sources": [
+     {
+      "title": "Esade BBA",
+      "url": "https://www.esade.edu/grados/eng/grado-direccion-empresas"
+     },
+     {
+      "title": "Esade undergraduate admissions",
+      "url": "https://www.esade.edu/en/programmes/undergraduate/admissions"
+     },
+     {
+      "title": "Esade tuition",
+      "url": "https://www.esade.edu/bachelor/en/degrees/tuition-fees"
+     },
+     {
+      "title": "Esade scholarship regulations 2026-27",
+      "url": "https://www.esade.edu/itemsweb/fu/Grados/Undergrads/Scholarship%20Program%20Regulations%202026-2027_ENG.pdf"
+     }
+    ]
+   },
+   "gaps": [
+    "Decision date",
+    "Romanian Bacalaureat",
+    "Maths or subject rule",
+    "English or language minimum",
+    "Documents to upload",
+    "Essay, references, interview"
+   ],
+   "sources": [
+    {
+     "url": "https://www.esade.edu/grados/eng/grado-direccion-empresas",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://www.esade.edu/en/programmes/undergraduate/admissions",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://www.esade.edu/bachelor/en/degrees/tuition-fees",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://www.esade.edu/itemsweb/fu/Grados/Undergrads/Scholarship%20Program%20Regulations%202026-2027_ENG.pdf",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "Erasmus University Rotterdam",
+   "country": "NL",
+   "city": "Rotterdam",
+   "website": "https://www.eur.nl",
+   "application_portal": "Studielink + RSM application form",
+   "admission_system": "Fixed places: grades 75%, motivation 25%",
+   "programmes": [
+    {
+     "name": "International Business Administration",
+     "teaching_languages": [
+      "en"
+     ],
+     "source": {
+      "url": "https://www.rsm.nl/bachelor/international-business-administration/admissions/",
+      "checked": "2026-11-28"
+     }
+    }
+   ],
+   "comparison_profile": {
+    "reference_programme": "International Business Administration",
+    "teaching_language": "English",
+    "length": "3 years, 180 ECTS",
+    "apply_through": "Studielink + RSM application form",
+    "application_window": "1 Oct 2026 to 15 Jan 2027; RSM form by 31 Jan",
+    "decision_date": "15 Apr 2027",
+    "diploma_accepted": "VWO-equivalent",
+    "romanian_bacalaureat": "Accepted (theoretical track)",
+    "maths_or_subject_rule": "Maths-Informatics or Natural Sciences profile, maths 9+, else maths exam",
+    "test": "Maths exam only if maths rule not met",
+    "how_applicants_are_ranked": "Fixed places: grades 75%, motivation 25%",
+    "english_minimum": "Test required; minimum not published",
+    "documents_to_upload": "Signed grade lists, diploma statement",
+    "essay_references_interview": "2 motivation questions",
+    "places": "650",
+    "application_fee": "Not published",
+    "tuition_per_year_eu_non_eu": "EUR 2,771 / 15,200",
+    "scholarships": "RSM Entrepreneurial Spirit (EU students, merit)",
+    "row_labels": {
+     "reference_programme": "Reference programme",
+     "teaching_language": "Teaching language",
+     "length": "Length",
+     "apply_through": "Apply through",
+     "application_window": "Application window",
+     "decision_date": "Decision date",
+     "diploma_accepted": "Diploma accepted",
+     "romanian_bacalaureat": "Romanian Bacalaureat",
+     "maths_or_subject_rule": "Maths or subject rule",
+     "test": "Test",
+     "how_applicants_are_ranked": "How applicants are ranked",
+     "english_minimum": "English or language minimum",
+     "documents_to_upload": "Documents to upload",
+     "essay_references_interview": "Essay, references, interview",
+     "places": "Places",
+     "application_fee": "Application fee",
+     "tuition_per_year_eu_non_eu": "Tuition per year, EU / non-EU",
+     "scholarships": "Scholarships"
+    },
+    "checked": "2026-11-28",
+    "sources": [
+     {
+      "title": "RSM IBA admissions",
+      "url": "https://www.rsm.nl/bachelor/international-business-administration/admissions/"
+     },
+     {
+      "title": "RSM Romania",
+      "url": "https://www.rsm.nl/education/bachelor/bsc-international-business-administration-iba/admission-application/faq-item/707-romania-diploma-de-bacalaureat/"
+     }
+    ]
+   },
+   "gaps": [
+    "Application fee"
+   ],
+   "sources": [
+    {
+     "url": "https://www.rsm.nl/bachelor/international-business-administration/admissions/",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://www.rsm.nl/education/bachelor/bsc-international-business-administration-iba/admission-application/faq-item/707-romania-diploma-de-bacalaureat/",
+     "checked": "2026-11-28"
+    }
+   ],
+   "local_name": "Erasmus Universiteit Rotterdam",
+   "tuition": [
+    {
+     "category": "eu_eea",
+     "amount": 2694,
+     "currency": "EUR",
+     "academic_year": "2026-27",
+     "period": "year",
+     "note": "statutory; several faculties charge EU students an institutional 8,300 in some programmes",
+     "source": {
+      "url": "https://www.eur.nl/en/essb/tuition-fee-2026-2027",
+      "checked": "2026-11-27"
+     }
+    },
+    {
+     "category": "non_eu",
+     "amount": 13500,
+     "currency": "EUR",
+     "academic_year": "2026-27",
+     "period": "year",
+     "note": "most faculties; RSM 14,000; EUC 16,300; Erasmus MC 32,200; reported +8.8% for 2027-28",
+     "source": {
+      "url": "https://www.eur.nl/en/essb/tuition-fee-2026-2027",
+      "checked": "2026-11-27"
+     }
+    }
+   ],
+   "scholarships": [
+    {
+     "name": "RSM Entrepreneurial Spirit Scholarship",
+     "provider": "Rotterdam School of Management",
+     "eligibility": "EU/EEA nationals only, merit-based, limited",
+     "coverage": null,
+     "link": "https://www.rsm.nl/nl/education/scholarships/iba-scholarships/",
+     "checked": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "name": "Maastricht University",
+   "country": "NL",
+   "city": "Maastricht",
+   "website": "https://www.maastrichtuniversity.nl",
+   "application_portal": "Studielink + MyApplication",
+   "admission_system": "Fixed places: essay 33%, CV 33%, grades 33%",
+   "programmes": [
+    {
+     "name": "International Business",
+     "teaching_languages": [
+      "en"
+     ],
+     "source": {
+      "url": "https://www.maastrichtuniversity.nl/file/admission-requirementsinternational-business2026-2027pdf",
+      "checked": "2026-11-28"
+     }
+    }
+   ],
+   "comparison_profile": {
+    "reference_programme": "International Business",
+    "teaching_language": "English",
+    "length": "3 years, 180 ECTS",
+    "apply_through": "Studielink + MyApplication",
+    "application_window": "Until 15 Jan (2026 cycle)",
+    "decision_date": "15 Apr",
+    "diploma_accepted": "VWO-equivalent",
+    "romanian_bacalaureat": "Must be evaluated first",
+    "maths_or_subject_rule": "Maths compulsory; gaps cleared by online course and exam",
+    "test": "None",
+    "how_applicants_are_ranked": "Fixed places: essay 33%, CV 33%, grades 33%",
+    "english_minimum": "Not published",
+    "documents_to_upload": "Passport, photo, last two years' transcripts, CV, certified grades, verification form",
+    "essay_references_interview": "Essay of 6 questions (max 250 words each) and CV",
+    "places": "Not published",
+    "application_fee": "Handling fee for non-EU diplomas; amount not published",
+    "tuition_per_year_eu_non_eu": "EUR 2,771 / 13,400",
+    "scholarships": "None found",
+    "row_labels": {
+     "reference_programme": "Reference programme",
+     "teaching_language": "Teaching language",
+     "length": "Length",
+     "apply_through": "Apply through",
+     "application_window": "Application window",
+     "decision_date": "Decision date",
+     "diploma_accepted": "Diploma accepted",
+     "romanian_bacalaureat": "Romanian Bacalaureat",
+     "maths_or_subject_rule": "Maths or subject rule",
+     "test": "Test",
+     "how_applicants_are_ranked": "How applicants are ranked",
+     "english_minimum": "English or language minimum",
+     "documents_to_upload": "Documents to upload",
+     "essay_references_interview": "Essay, references, interview",
+     "places": "Places",
+     "application_fee": "Application fee",
+     "tuition_per_year_eu_non_eu": "Tuition per year, EU / non-EU",
+     "scholarships": "Scholarships"
+    },
+    "checked": "2026-11-28",
+    "sources": [
+     {
+      "title": "Maastricht IB requirements",
+      "url": "https://www.maastrichtuniversity.nl/file/admission-requirementsinternational-business2026-2027pdf"
+     }
+    ]
+   },
+   "gaps": [
+    "English or language minimum",
+    "Places"
+   ],
+   "sources": [
+    {
+     "url": "https://www.maastrichtuniversity.nl/file/admission-requirementsinternational-business2026-2027pdf",
+     "checked": "2026-11-28"
+    }
+   ],
+   "local_name": "Universiteit Maastricht",
+   "tuition": [
+    {
+     "category": "eu_eea",
+     "amount": 2771,
+     "currency": "EUR",
+     "academic_year": "2027-28",
+     "period": "year",
+     "note": "national statutory rate (not stated on Maastricht pages read)"
+    },
+    {
+     "category": "non_eu",
+     "amount": 13400,
+     "currency": "EUR",
+     "academic_year": "2027-28",
+     "period": "year",
+     "note": "International Business, Economics and Business Economics, European Studies, Psychology 13,400; Computer Science 18,700; University College Maastricht 20,471; Medicine up to 32,000",
+     "source": {
+      "url": "https://www.maastrichtuniversity.nl/file/overzicht-instellingstarieven-bachelors-en-masters-2027-28pdf",
+      "checked": "2026-11-27"
+     }
+    }
+   ],
+   "scholarships": []
+  },
+  {
+   "name": "Tilburg University",
+   "country": "NL",
+   "city": "Tilburg",
+   "website": "https://www.tilburguniversity.edu",
+   "application_portal": "Studielink + OSIRIS Aanmeld",
+   "admission_system": "No cap stated: eligibility check by committee",
+   "programmes": [
+    {
+     "name": "BSc International Business Administration",
+     "teaching_languages": [
+      "en"
+     ],
+     "source": {
+      "url": "https://www.tilburguniversity.edu/node/964",
+      "checked": "2026-11-28"
+     }
+    }
+   ],
+   "comparison_profile": {
+    "reference_programme": "BSc International Business Administration",
+    "teaching_language": "English",
+    "length": "Not published",
+    "apply_through": "Studielink + OSIRIS Aanmeld",
+    "application_window": "1 Oct 2026 to 1 May 2027 (EU); 1 Apr (non-EU)",
+    "decision_date": "4 to 6 weeks after a complete file",
+    "diploma_accepted": "VWO-equivalent; full IB 24+",
+    "romanian_bacalaureat": "Accepted: theoretical stream (humanities or sciences) only",
+    "maths_or_subject_rule": "Maths in the Bac exam, else OMPT-A maths test (70%)",
+    "test": "OMPT-A maths test only if maths missing",
+    "how_applicants_are_ranked": "No cap stated: eligibility check by committee",
+    "english_minimum": "IELTS 6.0 (5.5 writing and speaking); TOEFL iBT 80 (old scale); Cambridge 173",
+    "documents_to_upload": "ID, diploma or school statement, last two years' grade lists, English test, CV",
+    "essay_references_interview": "No essay; mandatory matching activity after conditional offer",
+    "places": "Not published",
+    "application_fee": "EUR 100 (non-Dutch diploma)",
+    "tuition_per_year_eu_non_eu": "EUR 2,694 / 13,400 (2026-27)",
+    "scholarships": "None for bachelor's students",
+    "row_labels": {
+     "reference_programme": "Reference programme",
+     "teaching_language": "Teaching language",
+     "length": "Length",
+     "apply_through": "Apply through",
+     "application_window": "Application window",
+     "decision_date": "Decision date",
+     "diploma_accepted": "Diploma accepted",
+     "romanian_bacalaureat": "Romanian Bacalaureat",
+     "maths_or_subject_rule": "Maths or subject rule",
+     "test": "Test",
+     "how_applicants_are_ranked": "How applicants are ranked",
+     "english_minimum": "English or language minimum",
+     "documents_to_upload": "Documents to upload",
+     "essay_references_interview": "Essay, references, interview",
+     "places": "Places",
+     "application_fee": "Application fee",
+     "tuition_per_year_eu_non_eu": "Tuition per year, EU / non-EU",
+     "scholarships": "Scholarships"
+    },
+    "checked": "2026-11-28",
+    "sources": [
+     {
+      "title": "Tilburg IBA admission",
+      "url": "https://www.tilburguniversity.edu/node/964"
+     },
+     {
+      "title": "Tilburg diploma requirements Europe",
+      "url": "https://www.tilburguniversity.edu/education/bachelors-programs/application-and-admission/diploma-requirements-europe-uk"
+     },
+     {
+      "title": "Tilburg maths requirements",
+      "url": "https://www.tilburguniversity.edu/education/bachelors-programs/application-and-admission/mathematics-requirements"
+     },
+     {
+      "title": "Tilburg tuition",
+      "url": "https://www.tilburguniversity.edu/education/bachelors-programs/tuition-fees-and-monthly-cost-living"
+     }
+    ]
+   },
+   "gaps": [
+    "Length",
+    "Places"
+   ],
+   "sources": [
+    {
+     "url": "https://www.tilburguniversity.edu/node/964",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://www.tilburguniversity.edu/education/bachelors-programs/application-and-admission/diploma-requirements-europe-uk",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://www.tilburguniversity.edu/education/bachelors-programs/application-and-admission/mathematics-requirements",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://www.tilburguniversity.edu/education/bachelors-programs/tuition-fees-and-monthly-cost-living",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "University of Amsterdam",
+   "country": "NL",
+   "city": "Amsterdam",
+   "website": "https://www.uva.nl",
+   "application_portal": "Studielink + selection test sign-up",
+   "admission_system": "Fixed places: top 225 by score, middle two-thirds of the rest by lottery, bottom third by score",
+   "programmes": [
+    {
+     "name": "Business Administration (English track)",
+     "teaching_languages": [
+      "en"
+     ],
+     "source": {
+      "url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/business-administration/application-and-admission/selection-procedure",
+      "checked": "2026-11-28"
+     }
+    }
+   ],
+   "comparison_profile": {
+    "reference_programme": "Business Administration (English track)",
+    "teaching_language": "English",
+    "length": "Not published",
+    "apply_through": "Studielink + selection test sign-up",
+    "application_window": "Until 15 Jan 2027",
+    "decision_date": "Ranking number 15 Apr 2027",
+    "diploma_accepted": "Not published",
+    "romanian_bacalaureat": "Not published",
+    "maths_or_subject_rule": "Selection test covers maths; first-year maths skills test",
+    "test": "Online selection test, 2.5 hours, 17 or 27 Feb 2027",
+    "how_applicants_are_ranked": "Fixed places: top 225 by score, middle two-thirds of the rest by lottery, bottom third by score",
+    "english_minimum": "Not published",
+    "documents_to_upload": "Certified diplomas and transcripts after offer, by 31 Aug 2027",
+    "essay_references_interview": "None",
+    "places": "500",
+    "application_fee": "Not published",
+    "tuition_per_year_eu_non_eu": "Not published on programme page",
+    "scholarships": "Not published",
+    "row_labels": {
+     "reference_programme": "Reference programme",
+     "teaching_language": "Teaching language",
+     "length": "Length",
+     "apply_through": "Apply through",
+     "application_window": "Application window",
+     "decision_date": "Decision date",
+     "diploma_accepted": "Diploma accepted",
+     "romanian_bacalaureat": "Romanian Bacalaureat",
+     "maths_or_subject_rule": "Maths or subject rule",
+     "test": "Test",
+     "how_applicants_are_ranked": "How applicants are ranked",
+     "english_minimum": "English or language minimum",
+     "documents_to_upload": "Documents to upload",
+     "essay_references_interview": "Essay, references, interview",
+     "places": "Places",
+     "application_fee": "Application fee",
+     "tuition_per_year_eu_non_eu": "Tuition per year, EU / non-EU",
+     "scholarships": "Scholarships"
+    },
+    "checked": "2026-11-28",
+    "sources": [
+     {
+      "title": "UvA BA selection procedure",
+      "url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/business-administration/application-and-admission/selection-procedure"
+     },
+     {
+      "title": "UvA BA new students",
+      "url": "https://www.uva.nl/en/about-the-uva/organisation/faculties/faculty-of-economics-and-business/education/new-students/bsc-business-administration"
+     }
+    ]
+   },
+   "gaps": [
+    "Length",
+    "Diploma accepted",
+    "Romanian Bacalaureat",
+    "English or language minimum",
+    "Application fee",
+    "Tuition per year, EU / non-EU",
+    "Scholarships"
+   ],
+   "sources": [
+    {
+     "url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/business-administration/application-and-admission/selection-procedure",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://www.uva.nl/en/about-the-uva/organisation/faculties/faculty-of-economics-and-business/education/new-students/bsc-business-administration",
+     "checked": "2026-11-28"
+    }
+   ],
+   "local_name": "Universiteit van Amsterdam",
+   "tuition": [
+    {
+     "category": "eu_eea",
+     "amount": 2771,
+     "currency": "EUR",
+     "academic_year": "2027-28",
+     "period": "year",
+     "source": {
+      "url": "https://www.uva.nl/en/education/fees-and-funding/tuition-fees/tuition-fees.html",
+      "checked": "2026-11-27",
+      "note": "second UvA page lists 2,694 as 2027-28; verify"
+     }
+    },
+    {
+     "category": "non_eu",
+     "amount": 15730,
+     "currency": "EUR",
+     "academic_year": "2027-28",
+     "period": "year",
+     "note": "Economics & Business; Social & Behavioural 16,670; Humanities/Law 17,600; PPLE 19,200; Science 21,900; Medicine 34,500; AUC 21,160",
+     "source": {
+      "url": "https://www.uva.nl/en/education/fees-and-funding/tuition-fees/tuition-fees.html",
+      "checked": "2026-11-27"
+     }
+    }
+   ],
+   "scholarships": []
+  },
+  {
+   "name": "University College Dublin",
+   "country": "IE",
+   "city": "Dublin",
+   "website": "https://www.ucd.ie",
+   "application_portal": "CAO (EU); ucd.ie/apply (non-EU)",
+   "admission_system": "CAO points; 554 needed in 2026",
+   "programmes": [
+    {
+     "name": "Commerce (DN650)",
+     "teaching_languages": [
+      "en"
+     ],
+     "source": {
+      "url": "https://www.ucd.ie/students/fees/eucoursefees/euundergraduatefees202627",
+      "checked": "2026-11-28"
+     }
+    }
+   ],
+   "comparison_profile": {
+    "reference_programme": "Commerce (DN650)",
+    "teaching_language": "English",
+    "length": "Not published",
+    "apply_through": "CAO (EU); ucd.ie/apply (non-EU)",
+    "application_window": "CAO for EU; non-EU rolling",
+    "decision_date": "CAO offers early July to mid-August",
+    "diploma_accepted": "2 subjects at H5 + 4 at O6/H7",
+    "romanian_bacalaureat": "Not published (converted to CAO-equivalent points)",
+    "maths_or_subject_rule": "Maths O2 or H6, plus English and a third language",
+    "test": "None",
+    "how_applicants_are_ranked": "CAO points; 554 needed in 2026",
+    "english_minimum": "Not published",
+    "documents_to_upload": "Certified transcripts, translations, English proof (non-EU)",
+    "essay_references_interview": "None for CAO",
+    "places": "Not published",
+    "application_fee": "Not published",
+    "tuition_per_year_eu_non_eu": "Not published",
+    "scholarships": "None found",
+    "row_labels": {
+     "reference_programme": "Reference programme",
+     "teaching_language": "Teaching language",
+     "length": "Length",
+     "apply_through": "Apply through",
+     "application_window": "Application window",
+     "decision_date": "Decision date",
+     "diploma_accepted": "Diploma accepted",
+     "romanian_bacalaureat": "Romanian Bacalaureat",
+     "maths_or_subject_rule": "Maths or subject rule",
+     "test": "Test",
+     "how_applicants_are_ranked": "How applicants are ranked",
+     "english_minimum": "English or language minimum",
+     "documents_to_upload": "Documents to upload",
+     "essay_references_interview": "Essay, references, interview",
+     "places": "Places",
+     "application_fee": "Application fee",
+     "tuition_per_year_eu_non_eu": "Tuition per year, EU / non-EU",
+     "scholarships": "Scholarships"
+    },
+    "checked": "2026-11-28",
+    "sources": [
+     {
+      "title": "University College Dublin official page",
+      "url": "https://www.ucd.ie/students/fees/eucoursefees/euundergraduatefees202627"
+     },
+     {
+      "title": "University College Dublin official page",
+      "url": "https://www.ucd.ie"
+     }
+    ]
+   },
+   "gaps": [
+    "Length",
+    "Romanian Bacalaureat",
+    "English or language minimum",
+    "Places",
+    "Application fee",
+    "Tuition per year, EU / non-EU"
+   ],
+   "sources": [
+    {
+     "url": "https://www.ucd.ie/students/fees/eucoursefees/euundergraduatefees202627",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://www.ucd.ie",
+     "checked": "2026-11-28"
+    }
+   ],
+   "local_name": "University College Dublin",
+   "tuition": [
+    {
+     "category": "eu_eea",
+     "amount": null,
+     "currency": "EUR",
+     "academic_year": "2026-27",
+     "period": "year",
+     "note": "fee table in UCD SIS not readable; student centre levy EUR 254",
+     "source": {
+      "url": "https://www.ucd.ie/students/fees/eucoursefees/euundergraduatefees202627",
+      "checked": "2026-11-27"
+     }
+    }
+   ],
+   "scholarships": []
+  },
+  {
+   "name": "University of St. Gallen (HSG)",
+   "country": "CH",
+   "city": "St. Gallen",
+   "website": "https://www.unisg.ch",
+   "application_portal": "HSG online application",
+   "admission_system": "Foreign applicants ranked by test score only; foreign quota capped by law",
+   "programmes": [
+    {
+     "name": "Assessment Year, then Business Administration major (BBWL)",
+     "teaching_languages": [
+      "en"
+     ],
+     "source": {
+      "url": "https://www.unisg.ch/en/studying/admission/admission-bachelor/admission-to-a-bachelors-degree-programme",
+      "checked": "2026-11-28"
+     }
+    }
+   ],
+   "comparison_profile": {
+    "reference_programme": "Assessment Year, then Business Administration major (BBWL)",
+    "teaching_language": "English or German track",
+    "length": "3 years",
+    "apply_through": "HSG online application",
+    "application_window": "1 Oct 2026 to 30 Apr 2027 (apply by 10 Jan for the February test)",
+    "decision_date": "Test result the Thursday after the test",
+    "diploma_accepted": "Must match the Swiss Matura (swissuniversities country list)",
+    "romanian_bacalaureat": "Not published",
+    "maths_or_subject_rule": "Not published",
+    "test": "Online aptitude test, 70 min, 16 Feb or 8 Jun 2027",
+    "how_applicants_are_ranked": "Foreign applicants ranked by test score only; foreign quota capped by law",
+    "english_minimum": "No proof needed; C1 recommended",
+    "documents_to_upload": "Photo, enrolment agreement, ID, CV, diploma, last 3 years' reports",
+    "essay_references_interview": "None; video interview pages conflict (currently not held)",
+    "places": "Foreign quota; number not published",
+    "application_fee": "CHF 268",
+    "tuition_per_year_eu_non_eu": "CHF 6,687 for EU and non-EU (foreign nationals); Swiss CHF 2,621 (autumn 2026 rate)",
+    "scholarships": "None found",
+    "row_labels": {
+     "reference_programme": "Reference programme",
+     "teaching_language": "Teaching language",
+     "length": "Length",
+     "apply_through": "Apply through",
+     "application_window": "Application window",
+     "decision_date": "Decision date",
+     "diploma_accepted": "Diploma accepted",
+     "romanian_bacalaureat": "Romanian Bacalaureat",
+     "maths_or_subject_rule": "Maths or subject rule",
+     "test": "Test",
+     "how_applicants_are_ranked": "How applicants are ranked",
+     "english_minimum": "English or language minimum",
+     "documents_to_upload": "Documents to upload",
+     "essay_references_interview": "Essay, references, interview",
+     "places": "Places",
+     "application_fee": "Application fee",
+     "tuition_per_year_eu_non_eu": "Tuition per year, EU / non-EU",
+     "scholarships": "Scholarships"
+    },
+    "checked": "2026-11-28",
+    "sources": [
+     {
+      "title": "HSG bachelor admission",
+      "url": "https://www.unisg.ch/en/studying/admission/admission-bachelor/admission-to-a-bachelors-degree-programme"
+     },
+     {
+      "title": "HSG selection procedure",
+      "url": "https://www.unisg.ch/en/studium/zulassung/zulassung-bachelor-studium/hsg-selection-procedure/"
+     },
+     {
+      "title": "HSG deadlines",
+      "url": "https://www.unisg.ch/en/studying/admission/application-deadlines/"
+     },
+     {
+      "title": "HSG costs",
+      "url": "https://www.unisg.ch/en/studying/studying-at-hsg/costs-of-an-hsg-degree/"
+     }
+    ]
+   },
+   "gaps": [
+    "Romanian Bacalaureat",
+    "Maths or subject rule"
+   ],
+   "sources": [
+    {
+     "url": "https://www.unisg.ch/en/studying/admission/admission-bachelor/admission-to-a-bachelors-degree-programme",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://www.unisg.ch/en/studium/zulassung/zulassung-bachelor-studium/hsg-selection-procedure/",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://www.unisg.ch/en/studying/admission/application-deadlines/",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://www.unisg.ch/en/studying/studying-at-hsg/costs-of-an-hsg-degree/",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "University of Mannheim",
+   "country": "DE",
+   "city": "Mannheim",
+   "website": "https://www.uni-mannheim.de",
+   "application_portal": "Mannheim portal + DoSV (Hochschulstart)",
+   "admission_system": "Grade average plus maths, German and language grades, work and extracurriculars (weights not published)",
+   "programmes": [
+    {
+     "name": "BSc Business Administration",
+     "teaching_languages": [
+      "en"
+     ],
+     "source": {
+      "url": "https://www.uni-mannheim.de/en/academics/before-your-studies/programs/bsc-business-administration",
+      "checked": "2026-11-28"
+     }
+    }
+   ],
+   "comparison_profile": {
+    "reference_programme": "BSc Business Administration",
+    "teaching_language": "German and English (no all-English bachelor)",
+    "length": "3 years, 180 ECTS",
+    "apply_through": "Mannheim portal + DoSV (Hochschulstart)",
+    "application_window": "1 Jun to 15 Jul 2027 (planned)",
+    "decision_date": "Not published",
+    "diploma_accepted": "Equivalent to German Abitur, else Studienkolleg",
+    "romanian_bacalaureat": "Not published",
+    "maths_or_subject_rule": "Maths, German and foreign-language grades count in selection",
+    "test": "None",
+    "how_applicants_are_ranked": "Grade average plus maths, German and language grades, work and extracurriculars (weights not published)",
+    "english_minimum": "German C1 (e.g. TestDaF 4x4, DSH-2) plus very good English",
+    "documents_to_upload": "Certificate with sworn translation, CV, optional extracurricular proof",
+    "essay_references_interview": "None",
+    "places": "Not published",
+    "application_fee": "Not published",
+    "tuition_per_year_eu_non_eu": "EUR 0 / 3,000 (non-EU EUR 1,500 a semester), plus EUR 194 semester fee",
+    "scholarships": "About 250 university scholarships a year (details not read)",
+    "row_labels": {
+     "reference_programme": "Reference programme",
+     "teaching_language": "Teaching language",
+     "length": "Length",
+     "apply_through": "Apply through",
+     "application_window": "Application window",
+     "decision_date": "Decision date",
+     "diploma_accepted": "Diploma accepted",
+     "romanian_bacalaureat": "Romanian Bacalaureat",
+     "maths_or_subject_rule": "Maths or subject rule",
+     "test": "Test",
+     "how_applicants_are_ranked": "How applicants are ranked",
+     "english_minimum": "English or language minimum",
+     "documents_to_upload": "Documents to upload",
+     "essay_references_interview": "Essay, references, interview",
+     "places": "Places",
+     "application_fee": "Application fee",
+     "tuition_per_year_eu_non_eu": "Tuition per year, EU / non-EU",
+     "scholarships": "Scholarships"
+    },
+    "checked": "2026-11-28",
+    "sources": [
+     {
+      "title": "Mannheim BSc Business Administration",
+      "url": "https://www.uni-mannheim.de/en/academics/before-your-studies/programs/bsc-business-administration"
+     },
+     {
+      "title": "Mannheim EU applicants",
+      "url": "https://www.uni-mannheim.de/en/academics/before-your-studies/applying/bachelors-program/citizens-of-the-eu-eea"
+     },
+     {
+      "title": "Mannheim deadlines",
+      "url": "https://www.uni-mannheim.de/en/academics/dates/application-deadlines"
+     },
+     {
+      "title": "Mannheim tuition",
+      "url": "https://www.uni-mannheim.de/en/academics/coming-to-mannheim/international-students/prior-to-your-arrival/tuition-fees-for-international-students/"
+     }
+    ]
+   },
+   "gaps": [
+    "Decision date",
+    "Romanian Bacalaureat",
+    "Places",
+    "Application fee"
+   ],
+   "sources": [
+    {
+     "url": "https://www.uni-mannheim.de/en/academics/before-your-studies/programs/bsc-business-administration",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://www.uni-mannheim.de/en/academics/before-your-studies/applying/bachelors-program/citizens-of-the-eu-eea",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://www.uni-mannheim.de/en/academics/dates/application-deadlines",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://www.uni-mannheim.de/en/academics/coming-to-mannheim/international-students/prior-to-your-arrival/tuition-fees-for-international-students/",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "WU Vienna",
+   "country": "AT",
+   "city": "Vienna",
+   "website": "https://www.wu.ac.at",
+   "application_portal": "WU online registration",
+   "admission_system": "Must pass the entrance exam; cut-off not published",
+   "programmes": [
+    {
+     "name": "Bachelor's Program in Business and Economics (BBE)",
+     "teaching_languages": [
+      "en"
+     ],
+     "source": {
+      "url": "https://www.wu.ac.at/en/programs/bachelors-programs/business-and-economics/overview",
+      "checked": "2026-11-28"
+     }
+    }
+   ],
+   "comparison_profile": {
+    "reference_programme": "Bachelor's Program in Business and Economics (BBE)",
+    "teaching_language": "English",
+    "length": "3 years, 180 ECTS",
+    "apply_through": "WU online registration",
+    "application_window": "Registration 1 Mar to 24 May 2027 (to confirm)",
+    "decision_date": "After the 7 Jul 2027 exam; enrol 12 Jul to 5 Sep 2027",
+    "diploma_accepted": "EU/EEA school-leaving certificate; conditions not published",
+    "romanian_bacalaureat": "Not published",
+    "maths_or_subject_rule": "Maths tested in the entrance exam",
+    "test": "Online self-assessment, then in-person multiple-choice exam in Vienna, 7 Jul 2027",
+    "how_applicants_are_ranked": "Must pass the entrance exam; cut-off not published",
+    "english_minimum": "B2 English, tested in the exam",
+    "documents_to_upload": "School certificate optional at registration",
+    "essay_references_interview": "None",
+    "places": "Not published",
+    "application_fee": "Registration fee; amount not published",
+    "tuition_per_year_eu_non_eu": "EUR 0 for EU (waived) / EUR 1,453 non-EU, plus EUR 26.20 student union dues a semester",
+    "scholarships": "WU4You (talented low-income students); WU Top League",
+    "row_labels": {
+     "reference_programme": "Reference programme",
+     "teaching_language": "Teaching language",
+     "length": "Length",
+     "apply_through": "Apply through",
+     "application_window": "Application window",
+     "decision_date": "Decision date",
+     "diploma_accepted": "Diploma accepted",
+     "romanian_bacalaureat": "Romanian Bacalaureat",
+     "maths_or_subject_rule": "Maths or subject rule",
+     "test": "Test",
+     "how_applicants_are_ranked": "How applicants are ranked",
+     "english_minimum": "English or language minimum",
+     "documents_to_upload": "Documents to upload",
+     "essay_references_interview": "Essay, references, interview",
+     "places": "Places",
+     "application_fee": "Application fee",
+     "tuition_per_year_eu_non_eu": "Tuition per year, EU / non-EU",
+     "scholarships": "Scholarships"
+    },
+    "checked": "2026-11-28",
+    "sources": [
+     {
+      "title": "WU BBE overview",
+      "url": "https://www.wu.ac.at/en/programs/bachelors-programs/business-and-economics/overview"
+     },
+     {
+      "title": "WU BBE FAQ",
+      "url": "https://www.wu.ac.at/en/programs/bachelors-programs/business-and-economics/overview/selection-procedure-bbe-1/faq-on-the-selection-procedure"
+     },
+     {
+      "title": "WU entrance exam",
+      "url": "https://www.wu.ac.at/en/programs/bachelors-programs/business-and-economics/overview/selection-procedure-bbe-1/entrance-exam"
+     },
+     {
+      "title": "WU tuition",
+      "url": "https://www.wu.ac.at/en/students/getting-organized/tuition-fees-students-union-oeh-dues"
+     },
+     {
+      "title": "WU scholarships",
+      "url": "https://www.wu.ac.at/en/corporates/wu-scholarships"
+     }
+    ]
+   },
+   "gaps": [
+    "Romanian Bacalaureat",
+    "Places"
+   ],
+   "sources": [
+    {
+     "url": "https://www.wu.ac.at/en/programs/bachelors-programs/business-and-economics/overview",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://www.wu.ac.at/en/programs/bachelors-programs/business-and-economics/overview/selection-procedure-bbe-1/faq-on-the-selection-procedure",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://www.wu.ac.at/en/programs/bachelors-programs/business-and-economics/overview/selection-procedure-bbe-1/entrance-exam",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://www.wu.ac.at/en/students/getting-organized/tuition-fees-students-union-oeh-dues",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://www.wu.ac.at/en/corporates/wu-scholarships",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "Copenhagen Business School (CBS)",
+   "country": "DK",
+   "city": "Copenhagen",
+   "website": "https://www.cbs.dk",
+   "application_portal": "Optagelse.dk",
+   "admission_system": "Quota 1 (60%) by GPA, cut-off 11.4; Quota 2 (40%) by subject grades, essay, extracurriculars",
+   "programmes": [
+    {
+     "name": "BSc in International Business",
+     "teaching_languages": [
+      "en"
+     ],
+     "source": {
+      "url": "https://www.cbs.dk/node/87150",
+      "checked": "2026-11-28"
+     }
+    }
+   ],
+   "comparison_profile": {
+    "reference_programme": "BSc in International Business",
+    "teaching_language": "English",
+    "length": "Not published",
+    "apply_through": "Optagelse.dk",
+    "application_window": "Quota 2 by 15 Mar; Quota 1 documents by 5 Jul, 12:00 CET",
+    "decision_date": "Not published",
+    "diploma_accepted": "International exam at Danish level; convertible GPA goes to Quota 1, else Quota 2",
+    "romanian_bacalaureat": "Theoretical-lyceum Bac converted to Danish GPA (2024 table)",
+    "maths_or_subject_rule": "Maths B; English A plus English B grade 6.0; one of History, International Economics or Social Studies B",
+    "test": "None; IELTS/TOEFL do not count for English B",
+    "how_applicants_are_ranked": "Quota 1 (60%) by GPA, cut-off 11.4; Quota 2 (40%) by subject grades, essay, extracurriculars",
+    "english_minimum": "English A; Cambridge C1 185 or C2 200 for grade 6.0",
+    "documents_to_upload": "Certificates and transcripts, motivational essay, verification form, Cambridge results",
+    "essay_references_interview": "Motivational essay; no interview stated",
+    "places": "218 enrolled (year not stated)",
+    "application_fee": "None for EU; non-EU fee, amount not published",
+    "tuition_per_year_eu_non_eu": "EUR 0 for EU / non-EU amount not published",
+    "scholarships": "None for undergraduates",
+    "row_labels": {
+     "reference_programme": "Reference programme",
+     "teaching_language": "Teaching language",
+     "length": "Length",
+     "apply_through": "Apply through",
+     "application_window": "Application window",
+     "decision_date": "Decision date",
+     "diploma_accepted": "Diploma accepted",
+     "romanian_bacalaureat": "Romanian Bacalaureat",
+     "maths_or_subject_rule": "Maths or subject rule",
+     "test": "Test",
+     "how_applicants_are_ranked": "How applicants are ranked",
+     "english_minimum": "English or language minimum",
+     "documents_to_upload": "Documents to upload",
+     "essay_references_interview": "Essay, references, interview",
+     "places": "Places",
+     "application_fee": "Application fee",
+     "tuition_per_year_eu_non_eu": "Tuition per year, EU / non-EU",
+     "scholarships": "Scholarships"
+    },
+    "checked": "2026-11-28",
+    "sources": [
+     {
+      "title": "CBS International Business",
+      "url": "https://www.cbs.dk/node/87150"
+     },
+     {
+      "title": "CBS selection quotas",
+      "url": "https://www.cbs.dk/en/study/bachelor/admission/how-to-apply/selection-quotas"
+     },
+     {
+      "title": "CBS international applicants",
+      "url": "https://cbs.dk/node/542990"
+     }
+    ]
+   },
+   "gaps": [
+    "Length",
+    "Decision date"
+   ],
+   "sources": [
+    {
+     "url": "https://www.cbs.dk/node/87150",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://www.cbs.dk/en/study/bachelor/admission/how-to-apply/selection-quotas",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://cbs.dk/node/542990",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "Stockholm School of Economics (SSE)",
+   "country": "SE",
+   "city": "Stockholm",
+   "website": "https://www.hhs.se",
+   "application_portal": "UniversityAdmissions.se + SSE portal (Full Fabric)",
+   "admission_system": "Test, grades and a digital interview for the shortlist (formula not published)",
+   "programmes": [
+    {
+     "name": "BSc in Business and Economics",
+     "teaching_languages": [
+      "en"
+     ],
+     "source": {
+      "url": "https://www.hhs.se/en/education/bsc/admission/international-applicant/",
+      "checked": "2026-11-28"
+     }
+    }
+   ],
+   "comparison_profile": {
+    "reference_programme": "BSc in Business and Economics",
+    "teaching_language": "English",
+    "length": "3 years",
+    "apply_through": "UniversityAdmissions.se + SSE portal (Full Fabric)",
+    "application_window": "16 Oct 2026 to 15 Jan 2027; early round 1 Nov 2026 (gap-year only)",
+    "decision_date": "8 Apr 2027 (early: 23 Dec 2026)",
+    "diploma_accepted": "Grades equal to 17.0/20 on the Swedish scale; country minimums",
+    "romanian_bacalaureat": "Gap year needed unless the school issues predicted Bac grades",
+    "maths_or_subject_rule": "Varies by country",
+    "test": "SAT 1300, ACT 28 or ITB-Business 112",
+    "how_applicants_are_ranked": "Test, grades and a digital interview for the shortlist (formula not published)",
+    "english_minimum": "English 6 level via diploma or test",
+    "documents_to_upload": "Transcripts, diploma, passport, English proof, test score, CV",
+    "essay_references_interview": "No essay; digital interview",
+    "places": "300",
+    "application_fee": "SEK 900 for non-EU (via UniversityAdmissions.se); SSE charges none",
+    "tuition_per_year_eu_non_eu": "SEK 0 for EU / SEK 120,000 non-EU",
+    "scholarships": "50% tuition waivers for non-EU students (merit and need)",
+    "row_labels": {
+     "reference_programme": "Reference programme",
+     "teaching_language": "Teaching language",
+     "length": "Length",
+     "apply_through": "Apply through",
+     "application_window": "Application window",
+     "decision_date": "Decision date",
+     "diploma_accepted": "Diploma accepted",
+     "romanian_bacalaureat": "Romanian Bacalaureat",
+     "maths_or_subject_rule": "Maths or subject rule",
+     "test": "Test",
+     "how_applicants_are_ranked": "How applicants are ranked",
+     "english_minimum": "English or language minimum",
+     "documents_to_upload": "Documents to upload",
+     "essay_references_interview": "Essay, references, interview",
+     "places": "Places",
+     "application_fee": "Application fee",
+     "tuition_per_year_eu_non_eu": "Tuition per year, EU / non-EU",
+     "scholarships": "Scholarships"
+    },
+    "checked": "2026-11-28",
+    "sources": [
+     {
+      "title": "SSE international applicants",
+      "url": "https://www.hhs.se/en/education/bsc/admission/international-applicant/"
+     },
+     {
+      "title": "SSE Business and Economics",
+      "url": "https://www.hhs.se/education/bachelor/business-economics/"
+     },
+     {
+      "title": "SSE tuition",
+      "url": "https://www.hhs.se/en/education/study-at-sse/tuition-and-fees/"
+     }
+    ]
+   },
+   "gaps": [],
+   "sources": [
+    {
+     "url": "https://www.hhs.se/en/education/bsc/admission/international-applicant/",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://www.hhs.se/education/bachelor/business-economics/",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://www.hhs.se/en/education/study-at-sse/tuition-and-fees/",
+     "checked": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "name": "Aalto University",
+   "country": "FI",
+   "city": "Espoo (Otaniemi)",
+   "website": "https://www.aalto.fi",
+   "application_portal": "Studyinfo.fi",
+   "admission_system": "Ranked by SAT or ACT score; ties broken by maths",
+   "programmes": [
+    {
+     "name": "International Business, BSc + MSc (Economics and Business Administration)",
+     "teaching_languages": [
+      "en"
+     ],
+     "source": {
+      "url": "https://www.aalto.fi/en/study-options/international-business-bachelor-of-science-and-master-of-science-economics-and-business",
+      "checked": "2026-11-28"
+     }
+    }
+   ],
+   "comparison_profile": {
+    "reference_programme": "International Business, BSc + MSc (Economics and Business Administration)",
+    "teaching_language": "English",
+    "length": "3 + 2 years, 180 + 120 ECTS",
+    "apply_through": "Studyinfo.fi",
+    "application_window": "7 to 22 Jan 2027; documents by 29 Jan",
+    "decision_date": "By 31 Mar 2027",
+    "diploma_accepted": "Any diploma giving university access in its home country",
+    "romanian_bacalaureat": "Not named; general rule applies",
+    "maths_or_subject_rule": "None for the high-school route",
+    "test": "SAT 1200+ or ACT 25+ (taken from 1 Jan 2025)",
+    "how_applicants_are_ranked": "Ranked by SAT or ACT score; ties broken by maths",
+    "english_minimum": "No separate proof; SAT/ACT counts",
+    "documents_to_upload": "ID, diploma, translations; scores sent by test body",
+    "essay_references_interview": "None",
+    "places": "About 80 a year",
+    "application_fee": "EUR 100 for non-EU",
+    "tuition_per_year_eu_non_eu": "EUR 0 for EU / EUR 12,000 non-EU",
+    "scholarships": "Excellence Scholarship (full waiver, non-EU, merit); 25% first-year discount",
+    "row_labels": {
+     "reference_programme": "Reference programme",
+     "teaching_language": "Teaching language",
+     "length": "Length",
+     "apply_through": "Apply through",
+     "application_window": "Application window",
+     "decision_date": "Decision date",
+     "diploma_accepted": "Diploma accepted",
+     "romanian_bacalaureat": "Romanian Bacalaureat",
+     "maths_or_subject_rule": "Maths or subject rule",
+     "test": "Test",
+     "how_applicants_are_ranked": "How applicants are ranked",
+     "english_minimum": "English or language minimum",
+     "documents_to_upload": "Documents to upload",
+     "essay_references_interview": "Essay, references, interview",
+     "places": "Places",
+     "application_fee": "Application fee",
+     "tuition_per_year_eu_non_eu": "Tuition per year, EU / non-EU",
+     "scholarships": "Scholarships"
+    },
+    "checked": "2026-11-28",
+    "sources": [
+     {
+      "title": "Aalto International Business",
+      "url": "https://www.aalto.fi/en/study-options/international-business-bachelor-of-science-and-master-of-science-economics-and-business"
+     },
+     {
+      "title": "Aalto high-school diploma route",
+      "url": "https://www.aalto.fi/en/admission-services/english-taught-bachelors-programmes-i-am-applying-with-a-high-school-diploma"
+     },
+     {
+      "title": "Aalto fees and scholarships",
+      "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees"
+     }
+    ]
+   },
+   "gaps": [],
+   "sources": [
+    {
+     "url": "https://www.aalto.fi/en/study-options/international-business-bachelor-of-science-and-master-of-science-economics-and-business",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://www.aalto.fi/en/admission-services/english-taught-bachelors-programmes-i-am-applying-with-a-high-school-diploma",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+     "checked": "2026-11-28"
+    }
+   ]
+  }
+ ]
+}
