@@ -1,5 +1,5 @@
 {
- "data_version": "business-top20-2026-11-28",
+ "data_version": "business-top20-2026-11-28b",
  "generated": "2026-11-28",
  "universities": [
   {
@@ -288,43 +288,43 @@
    ]
   },
   {
-   "name": "HEC Paris (with Bocconi)",
-   "country": "FR",
-   "city": "Paris / Milan",
-   "website": "https://www.hec.edu",
-   "application_portal": "Bocconi application portal",
-   "admission_system": "Joint HEC-Bocconi jury: full file plus video interview",
+   "name": "KU Leuven",
+   "country": "BE",
+   "city": "Brussels",
+   "website": "https://feb.kuleuven.be",
+   "application_portal": "KU Leuven online application (Admissions Office)",
+   "admission_system": "File review by Admissions Office and programme directors; eligibility only, no ranking published",
    "programmes": [
     {
-     "name": "BA&Sc in Data, Society and Organisations (joint HEC-Bocconi; HEC's only bachelor)",
+     "name": "Bachelor of Business Administration (Brussels campus), BSc",
      "teaching_languages": [
       "en"
      ],
      "source": {
-      "url": "https://www.hec.edu/en/bachelor-programs/admissions",
+      "url": "https://feb.kuleuven.be/eng/prospective-students/bachelors-programmes",
       "checked": "2026-11-28"
      }
     }
    ],
    "comparison_profile": {
-    "reference_programme": "BA&Sc in Data, Society and Organisations (joint HEC-Bocconi; HEC's only bachelor)",
+    "reference_programme": "Bachelor of Business Administration (Brussels campus), BSc",
     "teaching_language": "English",
-    "length": "3 years, 180 ECTS (Bocconi then HEC)",
-    "apply_through": "Bocconi application portal",
-    "application_window": "Round 1 to 29 Sep 2026; Round 2 to 26 Jan 2027; Round 3 to 27 Apr 2027",
-    "decision_date": "11 Nov 2026; mid-Mar 2027; end May 2027",
-    "diploma_accepted": "Any secondary diploma that gives access to bachelor's study",
-    "romanian_bacalaureat": "Not published (general rule applies)",
-    "maths_or_subject_rule": "None stated",
-    "test": "SAT, ACT or Bocconi online test",
-    "how_applicants_are_ranked": "Joint HEC-Bocconi jury: full file plus video interview",
-    "english_minimum": "B2 English (accepted tests listed by Bocconi)",
-    "documents_to_upload": "Transcripts (third- and second-last years), English proof, test score, motivation letter, CV",
-    "essay_references_interview": "Motivation letter and online video interview",
+    "length": "180 ECTS",
+    "apply_through": "KU Leuven online application (Admissions Office)",
+    "application_window": "Not published",
+    "decision_date": "Not published",
+    "diploma_accepted": "EU: admissible if the diploma gives access to an equivalent programme at home",
+    "romanian_bacalaureat": "Not named; EU rule applies",
+    "maths_or_subject_rule": "Free faculty online maths test for all; non-EU also SAT Maths 560, ACT Maths 23 or OMPT-A 75%",
+    "test": "No entrance exam; maths test only",
+    "how_applicants_are_ranked": "File review by Admissions Office and programme directors; eligibility only, no ranking published",
+    "english_minimum": "IELTS 6.5 (6.0 per skill); TOEFL iBT 90 (20 each); CAE or CPE",
+    "documents_to_upload": "Diploma and transcripts, translation, English test, ID, motivation letter, CV, fee receipt, maths test result",
+    "essay_references_interview": "Motivation letter (about one page); no references or interview",
     "places": "Not published",
-    "application_fee": "Not published",
-    "tuition_per_year_eu_non_eu": "EUR 23,000 (2026-27) and 25,750 (2027-28), same for all",
-    "scholarships": "Need-based aid from HEC and Bocconi, case by case",
+    "application_fee": "Charged; amount not published",
+    "tuition_per_year_eu_non_eu": "Not published",
+    "scholarships": "Not published",
     "row_labels": {
      "reference_programme": "Reference programme",
      "teaching_language": "Teaching language",
@@ -348,35 +348,45 @@
     "checked": "2026-11-28",
     "sources": [
      {
-      "title": "HEC bachelor admissions",
-      "url": "https://www.hec.edu/en/bachelor-programs/admissions"
+      "title": "KU Leuven FEB bachelor's in English",
+      "url": "https://feb.kuleuven.be/eng/prospective-students/bachelors-programmes"
      },
      {
-      "title": "HEC bachelor fees",
-      "url": "https://www.hec.edu/en/bachelor-programs/fees-and-financing"
+      "title": "KU Leuven BBA programme",
+      "url": "https://onderwijsaanbod.kuleuven.be//opleidingen/e/SC_53266472.htm"
      },
      {
-      "title": "HEC-Bocconi BASc",
-      "url": "https://www.hec.edu/en/basc-data-society-organisations"
+      "title": "KU Leuven apply",
+      "url": "https://www.kuleuven.be/english/apply"
+     },
+     {
+      "title": "KU Leuven requested documents",
+      "url": "https://www.kuleuven.be/english/apply/requested-documents"
      }
     ]
    },
    "gaps": [
-    "Romanian Bacalaureat",
+    "Application window",
+    "Decision date",
     "Places",
-    "Application fee"
+    "Tuition per year, EU / non-EU",
+    "Scholarships"
    ],
    "sources": [
     {
-     "url": "https://www.hec.edu/en/bachelor-programs/admissions",
+     "url": "https://feb.kuleuven.be/eng/prospective-students/bachelors-programmes",
      "checked": "2026-11-28"
     },
     {
-     "url": "https://www.hec.edu/en/bachelor-programs/fees-and-financing",
+     "url": "https://onderwijsaanbod.kuleuven.be//opleidingen/e/SC_53266472.htm",
      "checked": "2026-11-28"
     },
     {
-     "url": "https://www.hec.edu/en/basc-data-society-organisations",
+     "url": "https://www.kuleuven.be/english/apply",
+     "checked": "2026-11-28"
+    },
+    {
+     "url": "https://www.kuleuven.be/english/apply/requested-documents",
      "checked": "2026-11-28"
     }
    ]

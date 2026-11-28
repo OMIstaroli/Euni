@@ -11,7 +11,7 @@ Bump DATA_VERSION whenever the data should replace what is in the live database.
 import json, sys
 from urllib.parse import urlparse
 
-DATA_VERSION = "business-top20-2026-11-28"
+DATA_VERSION = "business-top20-2026-11-28b"
 
 research = json.load(open(sys.argv[1]))
 pilot = {u["name"]: u for u in json.load(open(sys.argv[2]))["universities"]}
