@@ -4,13 +4,13 @@ import { Card } from "@/components/ui";
 import { Sources } from "@/components/comparison";
 import { COMPARISON_ROWS, isMissing, rowValue } from "@/lib/comparison";
 import { COUNTRY_NAMES } from "@/lib/labels";
-import { requireStudent } from "@/lib/session";
+import { currentStudent } from "@/lib/session";
 
 export const metadata = { title: "Compare universities · Euni" };
 const MAX = 4;
 
 export default async function ComparePage({ searchParams }: { searchParams: Promise<{ u?: string | string[] }> }) {
-  const me = await requireStudent();
+  const me = await currentStudent(); // public page
   const { u } = await searchParams;
   const all = await db
     .select({ id: schema.universities.id, name: schema.universities.name, country: schema.universities.country })
@@ -20,7 +20,7 @@ export default async function ComparePage({ searchParams }: { searchParams: Prom
   let ids = (Array.isArray(u) ? u : u ? [u] : []).filter((x) => all.some((a) => a.id === x));
   if (!ids.length) {
     // Default: the universities on the student's list, else the first few.
-    const mine = await db
+    const mine = !me ? [] : await db
       .selectDistinct({ id: schema.programmes.universityId })
       .from(schema.applications)
       .innerJoin(schema.intakes, eq(schema.applications.intakeId, schema.intakes.id))

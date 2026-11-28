@@ -32,6 +32,13 @@ export default async function RootLayout({ children }: { children: React.ReactNo
                 </form>
               </>
             )}
+            {!student && (
+              <>
+                <NavLink href="/universities">Universities</NavLink>
+                <NavLink href="/compare">Compare</NavLink>
+                <NavLink href="/login">Sign in</NavLink>
+              </>
+            )}
           </nav>
         </header>
         <main id="main" className="mx-auto max-w-5xl px-4 py-8">{children}</main>

@@ -3,7 +3,7 @@ import { db, schema } from "@/db";
 import { Button, Card, Unverified } from "@/components/ui";
 import { EU_EEA } from "@/engine";
 import { COUNTRY_NAMES, SELECTION_LABELS, feeCategoryFor, feeFor, shortDate } from "@/lib/labels";
-import { requireStudent } from "@/lib/session";
+import { currentStudent } from "@/lib/session";
 import { ComparisonList } from "@/components/comparison";
 import { RequirementsProfile } from "@/components/requirements-profile";
 import { addToList } from "../actions";
@@ -13,7 +13,8 @@ const money = (n: number, c = "EUR") =>
 const CAT_LABEL = { national: "home student rate", eu_eea: "EU/EEA rate", non_eu: "non-EU rate" };
 
 export default async function UniversitiesPage({ searchParams }: { searchParams: Promise<{ country?: string }> }) {
-  const me = await requireStudent();
+  // Public page: anyone can browse. Signed-in students see their own fee rate and can add to their list.
+  const me = await currentStudent();
   const { country } = await searchParams;
   const unis = await db
     .select()
@@ -29,7 +30,7 @@ export default async function UniversitiesPage({ searchParams }: { searchParams:
       : [],
     db.select().from(schema.tuitionFees),
     ids.length ? db.select().from(schema.scholarships).where(inArray(schema.scholarships.universityId, ids)) : [],
-    db.select({ intakeId: schema.applications.intakeId, id: schema.applications.id }).from(schema.applications).where(eq(schema.applications.studentId, me.id)),
+    me ? db.select({ intakeId: schema.applications.intakeId, id: schema.applications.id }).from(schema.applications).where(eq(schema.applications.studentId, me.id)) : [],
   ]);
   const onList = new Map(mine.map((m) => [m.intakeId, m.id]));
 
@@ -45,11 +46,11 @@ export default async function UniversitiesPage({ searchParams }: { searchParams:
         </nav>
       </div>
       <p className="-mt-4 text-sm text-slate-600">
-        Fees are shown for your citizenship. No university publishes an admission rate, so we show how selection works instead.
+        {me ? "Fees are shown for your citizenship." : <>Fees shown are the EU/EEA rate. <a href="/login" className="text-brand underline">Sign in</a> to see your own rate and build your list.</>} No university publishes an admission rate, so we show how selection works instead.
       </p>
 
       {unis.map((u) => {
-        const cat = feeCategoryFor(me.citizenships, u.country, EU_EEA);
+        const cat = me ? feeCategoryFor(me.citizenships, u.country, EU_EEA) : "eu_eea";
         const uniFee = feeFor(fees, cat, null, u.id);
         const progs = programmes.filter((x) => x.p.universityId === u.id);
         const sch = scholarships.filter((s) => s.universityId === u.id);
@@ -65,7 +66,7 @@ export default async function UniversitiesPage({ searchParams }: { searchParams:
                 </div>
               </div>
               <div className="text-right text-sm">
-                <div className="text-slate-600">Tuition for you</div>
+                <div className="text-slate-600">{me ? "Tuition for you" : "Tuition"}</div>
                 <div className="font-semibold">{uniFee ? `${money(uniFee.amount, uniFee.currency)} / ${uniFee.period}` : "Not published"}</div>
                 <div className="text-xs text-slate-600">{CAT_LABEL[cat]}{uniFee?.academicYear && `, ${uniFee.academicYear}`}</div>
                 {uniFee?.note && <div className="max-w-xs text-xs text-slate-600">{uniFee.note}</div>}
@@ -106,7 +107,8 @@ export default async function UniversitiesPage({ searchParams }: { searchParams:
                         </div>
                         {p.notes && <div className="text-xs text-slate-600">{p.notes}</div>}
                       </div>
-                      {i && (appId ? (
+                      {i && !me && <a href="/login" className="rounded-md border border-slate-300 px-3 py-1.5 font-medium text-brand hover:bg-slate-50">Sign in to add</a>}
+                      {i && me && (appId ? (
                         <a href={`/my-list/${appId}`} className="rounded-md bg-green-100 px-3 py-1.5 font-medium text-green-800">On your list</a>
                       ) : (
                         <form action={addToList}><input type="hidden" name="intakeId" value={i.id} /><Button>Add to my list</Button></form>

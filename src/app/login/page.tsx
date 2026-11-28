@@ -31,6 +31,7 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
             </Field>
             <Button>Email me a sign-in link</Button>
             <p className="text-xs text-slate-500">No password needed. New here? The same link creates your account.</p>
+            <p className="text-sm"><a href="/universities" className="text-brand underline">Browse universities without signing in</a></p>
           </form>
         )}
       </Card>
