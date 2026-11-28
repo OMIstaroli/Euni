@@ -12,6 +12,7 @@ import { ageOn } from "@/engine/grades";
 import { appUrl, devPreview, sendEmail } from "@/lib/email";
 import { deleteFile, saveFile } from "@/lib/storage";
 import { newToken } from "@/lib/tokens";
+import { isCountryCode } from "@/lib/countries";
 import { MIN_AGE, redeemLoginLink, requireStudent, sendLoginLink, signOut } from "@/lib/session";
 
 // ---------- helpers ----------
@@ -57,8 +58,17 @@ export async function signOutAction() {
 
 export async function welcomeAction(fd: FormData) {
   const me = await requireStudent({ allowNotOnboarded: true });
-  const d = form({ birthDate: z.iso.date(), residenceCountry: z.string().length(2), citizenships: list, terms: checkbox }, fd);
   const fail = (m: string) => redirect("/welcome?error=" + encodeURIComponent(m));
+  const country = z.string().refine(isCountryCode);
+  const parsed = z
+    .object({ birthDate: z.iso.date(), residenceCountry: country, citizenship1: country, citizenship2: z.union([z.literal(""), country]).optional(), terms: checkbox })
+    .safeParse(Object.fromEntries(fd));
+  if (!parsed.success) {
+    const field = String(parsed.error.issues[0]?.path[0] ?? "");
+    fail(field === "birthDate" ? "Enter your date of birth" : field === "residenceCountry" ? "Choose the country you live in" : "Choose your citizenship from the list");
+  }
+  const raw = parsed.data!;
+  const d = { ...raw, citizenships: [...new Set([raw.citizenship1, raw.citizenship2].filter((c): c is string => !!c))] };
   if (!d.terms) fail("Please accept the terms and privacy notice to continue");
   if (d.citizenships.length === 0) fail("Add at least one citizenship");
   const today = new Date().toISOString().slice(0, 10);
